@@ -1,7 +1,7 @@
-import { mountTogether } from './together.mjs';
+import { mountTogether } from './together.mjs?v=164';
 /* Foreign Picks v1.5 — invitation-based collaboration.
    Only a publishable Supabase client is used. All authorization is enforced by Postgres RLS / checked RPCs.
-   The owner's or member's private fp_user_entries and fp_cortex_* data are never queried for other users. */
+   Member records are read through RLS and limited to selected collection membership. */
 export async function mountCollaboration(client, authUser) {
   const $ = id => document.getElementById(id);
   const state = { collections: [], invitations: [], members: [], items: [], verdicts: [], suggestions: [], selected: null, role: null, busy: false };
@@ -28,13 +28,12 @@ export async function mountCollaboration(client, authUser) {
   async function loadSelected(){
     if(!state.selected){state.members=[];state.items=[];state.verdicts=[];state.suggestions=[];state.role=null;return;}
     const id=state.selected;
-    const [m,it,v,s]=await Promise.all([
+    const [m,it,s]=await Promise.all([
       client.from('fp_shared_members').select('*').eq('collection_id',id),
       client.from('fp_shared_items').select('*').eq('collection_id',id).order('added_at',{ascending:false}),
-      client.from('fp_shared_verdicts').select('*').eq('collection_id',id).order('shared_at',{ascending:false}),
       client.from('fp_shared_suggestions').select('*').eq('collection_id',id).order('created_at',{ascending:false})
     ]);
-    state.members=requireOk(m,'Members');state.items=requireOk(it,'Queue');state.verdicts=requireOk(v,'Shared verdicts');state.suggestions=requireOk(s,'Suggestions');
+    state.members=requireOk(m,'Members');state.items=requireOk(it,'Queue');state.verdicts=[];if(state.members.length){state.verdicts=requireOk(await client.from('fp_user_entries').select('user_id,title_id,watch_state,personal_rating,thoughts,watched_on,liked_features,disliked_features,updated_at').in('user_id',state.members.map(m=>m.user_id)).order('updated_at',{ascending:false}),'Member activity');}state.suggestions=requireOk(s,'Suggestions');
     state.role=me()?.role||null;
   }
   async function refresh(){await loadRoot();await loadSelected();render();await window.FPTogether?.load({collectionId:state.selected,members:state.members,role:state.role,items:state.items})}
@@ -47,7 +46,7 @@ export async function mountCollaboration(client, authUser) {
     for(const i of invited){
       const card=document.createElement('div');card.className='collabItem';
       card.innerHTML=`<div><strong>Invitation to a shared collection</strong><div class="collabMeta">${html(i.role)} · expires ${html(displayTime(i.expires_at))}</div></div>`;
-      const btn=document.createElement('button');btn.className='collabBtn';btn.textContent='Accept invitation';btn.onclick=()=>act(async()=>{const r=await client.rpc('fp_accept_invitation',{p_invitation_id:i.id});requireOk(r,'Accept invitation');state.selected=r.data},'Invitation accepted; you can now open the shared library.');card.append(btn);el.append(card);
+      const btn=document.createElement('button');btn.className='collabBtn';btn.textContent='Accept invitation';btn.onclick=()=>{if(!confirm('Joining makes your viewing records, ratings, thoughts and Cortex visible to fellow collection members. Only you can edit them. Join?'))return;return act(async()=>{const r=await client.rpc('fp_accept_invitation',{p_invitation_id:i.id});requireOk(r,'Accept invitation');state.selected=r.data},'Invitation accepted; you can now open the shared library.');};card.append(btn);el.append(card);
     }
   }
   function renderCollections(){
@@ -98,19 +97,13 @@ export async function mountCollaboration(client, authUser) {
         const priority=document.createElement('button');priority.className='collabBtn secondary';priority.textContent=row.priority==='high'?'★ Priority':'☆ Prioritize';priority.onclick=()=>act(async()=>requireOk(await client.from('fp_shared_items').update({priority:row.priority==='high'?'normal':'high',updated_at:new Date().toISOString()}).eq('collection_id',state.selected).eq('title_id',row.title_id),'Change priority'),'Priority saved.');controls.append(priority);
         const remove=document.createElement('button');remove.className='collabBtn danger';remove.textContent='Remove';remove.onclick=()=>act(async()=>requireOk(await client.from('fp_shared_items').delete().eq('collection_id',state.selected).eq('title_id',row.title_id),'Remove title'),'Title removed from shared queue.');controls.append(remove);
       }
-      const already=state.verdicts.some(v=>v.title_id===row.title_id&&v.user_id===user.id);
-      const share=document.createElement('button');share.className='collabBtn secondary';share.textContent=already?'Update shared verdict':'Share my verdict';
-      const allowed=r&&(r.status==='Watched')&&(r.userRating!=null||String(r.thoughts||'').trim());share.disabled=!allowed;share.title=allowed?'Share a copy of your saved private verdict with this collection':'Mark this title watched and save a personal rating or note first.';
-      share.onclick=()=>{if(!confirm('Share your personal rating and written note for '+titleOf(row.title_id)+' with every member of this collection?'))return;act(async()=>requireOk(await client.from('fp_shared_verdicts').upsert({collection_id:state.selected,title_id:row.title_id,user_id:user.id,rating:r.userRating??null,thoughts:String(r.thoughts||'').slice(0,2500),shared_at:new Date().toISOString()},{onConflict:'collection_id,title_id,user_id'}),'Share verdict'),'You explicitly shared this verdict with collection members.');};controls.append(share);
       item.append(controls);host.append(item);
     }
   }
   function renderVerdicts(){
     const host=$('collabVerdicts');host.replaceChildren();
-    if(!state.verdicts.length){host.innerHTML='<p class="collabMuted">Nothing shared yet. Your private ratings stay private by default.</p>';return;}
-    for(const v of state.verdicts){const item=document.createElement('div');item.className='collabItem';const info=document.createElement('div');info.innerHTML=`<strong>${html(titleOf(v.title_id))}</strong><div class="collabMeta">${html(labelOf(v.user_id))} · ${v.rating==null?'No score':html(v.rating)+'/10'} · shared ${html(displayTime(v.shared_at))}</div><p>${html(v.thoughts||'No written thoughts shared.')}</p>`;item.append(info);
-      if(v.user_id===user.id){const rm=document.createElement('button');rm.className='collabBtn danger';rm.textContent='Stop sharing';rm.onclick=()=>act(async()=>requireOk(await client.from('fp_shared_verdicts').delete().eq('collection_id',state.selected).eq('title_id',v.title_id).eq('user_id',user.id),'Unshare'),'Verdict removed from shared collection. Your private copy is untouched.');item.append(rm);}host.append(item);
-    }
+    if(!state.verdicts.length){host.innerHTML='<p class="collabMuted">No member viewing records yet.</p>';return;}
+    for(const v of state.verdicts){const item=document.createElement('div');item.className='collabItem';const info=document.createElement('div');info.innerHTML=`<strong>${html(titleOf(v.title_id))}</strong><div class="collabMeta">${html(labelOf(v.user_id))} · ${html(v.watch_state)} · ${v.personal_rating==null?'No score':html(v.personal_rating)+'/10'}${v.watched_on?' · '+html(v.watched_on):''}</div><p>${html(v.thoughts||'No written thoughts.')}</p><small class="collabMeta">Liked: ${html((v.liked_features||[]).join(', ')||'—')} · Disliked: ${html((v.disliked_features||[]).join(', ')||'—')}</small>`;item.append(info);host.append(item);}
   }
   function renderGroupPicks(){
     const host=$('collabGroupPicks');host.replaceChildren();const ids=new Set(state.items.map(r=>r.title_id));
@@ -125,12 +118,12 @@ export async function mountCollaboration(client, authUser) {
   }
   function render(){renderInvitations();renderCollections();if(!state.selected)return;renderMembers();renderQueue();renderVerdicts();renderGroupPicks();renderSuggestions()}
 
-  $('openCollab').onclick=async()=>{$('collabDialog').showModal();message('Loading shared collections…');try{await refresh();message('Your private ratings are visible only to you unless explicitly shared.')}catch(e){message(e.message,true)}};
+  $('openCollab').onclick=async()=>{$('collabDialog').showModal();message('Loading shared collections…');try{await refresh();message('Your viewing records, notes and Cortex are automatically visible to fellow collection members.')}catch(e){message(e.message,true)}};
   $('collabClose').onclick=()=>$('collabDialog').close();
   $('collabRefresh').onclick=()=>act(async()=>{},'Shared library refreshed.');
   $('collabChooser').onchange=async e=>{state.selected=e.target.value||null;message('Opening collection…');try{await loadSelected();render();await window.FPTogether?.load({collectionId:state.selected,members:state.members,role:state.role,items:state.items});message('Shared collection loaded.')}catch(err){message(err.message,true)}};
   $('copyShareLink').onclick=async()=>{const url=location.origin+location.pathname;try{await navigator.clipboard.writeText(url);message('Website link copied. Your friend still needs an email invitation and sign-in.')}catch{prompt('Copy the site URL, then invite your friend by email:',url)}};
-  $('collabCreateForm').onsubmit=e=>{e.preventDefault();const name=$('collabCreateName').value.trim();if(!name)return;act(async()=>{const r=await client.from('fp_shared_collections').insert({name,owner_user_id:user.id}).select('id').single();const data=requireOk(r,'Create collection');state.selected=data.id;},'Collection created; you are its Owner.');};
+  $('collabCreateForm').onsubmit=e=>{e.preventDefault();const name=$('collabCreateName').value.trim();if(!name)return;if(!confirm('Members of this collection will be able to view your viewing records, ratings, thoughts and Cortex. Create collection?'))return;act(async()=>{const r=await client.from('fp_shared_collections').insert({name,owner_user_id:user.id}).select('id').single();const data=requireOk(r,'Create collection');state.selected=data.id;},'Collection created; you are its Owner.');};
   $('collabInviteForm').onsubmit=e=>{e.preventDefault();const invited_email=$('collabEmail').value.trim().toLowerCase();const role=$('collabInviteRole').value;act(async()=>{requireOk(await client.from('fp_shared_invitations').insert({collection_id:state.selected,invited_email,role,invited_by:user.id}),'Create invitation');$('collabEmail').value='';},'Invitation saved. Send the website link to your friend; they must sign in with that email.');};
   $('collabNameForm').onsubmit=e=>{e.preventDefault();act(async()=>requireOk(await client.rpc('fp_set_member_name',{p_collection_id:state.selected,p_name:$('collabNickname').value.trim()}),'Set display name'),'Display name updated.');};
   $('collabFind').oninput=()=>fillCatalogSelect();

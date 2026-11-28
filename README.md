@@ -1,38 +1,22 @@
-# Foreign Picks v1.6 — Dual Cortex & Shared Cinema
+# Foreign Picks v1.6.4 — Research enrichment & automatic shared visibility
 
-Production-oriented, mobile-friendly static dashboard for GitHub Pages, using Supabase for email sign-in and row-level-protected user data. This update preserves the existing 29-title research catalog and v1.5 cloud feedback.
+Mobile-friendly GitHub Pages dashboard backed by Supabase Auth and row-level security. Existing catalog, IDs, and personal feedback are retained.
 
-## New in v1.6
+## v1.6.4 behavior
+- Title imports use Wikidata lookup and initiate authenticated metadata enrichment immediately after import. Existing catalog rows load cached source-linked synopses and metadata. Unavailable or ambiguous data remains explicitly unverified.
+- Research metadata is stored in `fp_title_enrichment`. The JWT-protected `fp-research-enrich` function preserves existing sourced synopses; partial results can be enriched without discarding prior evidence.
+- Reviews list Letterboxd first, separate Rotten Tomatoes critic and audience percentages, and show source links, method and checked date. Cached aggregator mirrors are identified as such, not direct fresh ratings. Rating counts are reach proxies, not audience totals or social buzz.
+- Provisional synopsis-based intensity and compatibility estimates are labeled and excluded from core Cortex training. Unavailable fields remain unverified; no fabricated critic scores, streaming rights or social counts.
+- Sharing is automatic between authenticated current members of the same collection. Members can see each other's saved viewing status, ratings, thoughts, and Cortex information. Only the record owner can edit personal feedback. Unrelated accounts and anonymous visitors have no access to those personal records.
+- Watch Together records a session once, then each member confirms attendance and submits their own verdict. Session creation does not mark others watched. Member comparison uses independent Cortex profiles; the shared recommendation is a fairness-aware combination, not a new independently trained model.
+- Invitations and role-based shared queue management remain available. Legacy consent switches are no longer required; legacy snapshot tables may remain for compatibility.
+- Existing nightly discovery task remains enabled at 11:59 PM Toronto time, with member-scoped instructions. Scheduled database writes have not been independently observed.
 
-- **Watch Together:** A collection Owner or Editor records a viewing date, title and optional note once. Every collection member can separately open **My verdict** to confirm attendance, rate /10 and add notes. Confirming a joint session also updates that person's **private personal watch history** and queues private Cortex recalculation and cloud sync. Creating a session does NOT automatically mark other members watched.
-- **Independent ratings:** A session rating and note start **private**. A member must explicitly tick **Share this session rating and note** to allow the other member to see them. Members can reopen and change this choice. Existing v1.5 `Share my verdict` is a separate, explicit sharing mechanism for ratings on queued films.
-- **Opt-in radar chart:** Each member separately selects **Share my Cortex for comparison**. Only shared snapshots of psych/mind-bending/darkness weights, sample size and stage are displayed. Full personal history, rating notes, feature affinity and Cortex evolution events stay private. **Stop sharing** removes other members' access to the snapshot; **Refresh snapshot** updates it after other changes.
-- **Paired rating visualization:** A two-person comparison chart renders only those sessions in which both people confirmed, rated and *voluntarily shared* their verdicts. The `taste agreement` indicator is `100 – 10 × mean absolute rating gap`, and is explicitly provisional below five paired ratings; it is not a standardized personality diagnostic.
-- **Fairness-first shared ranking:** If and only if both share Cortex snapshots, scored catalog films not in the queue or joint-session history are ranked by `mean(two individually weighted fits) – 0.20 × |fit gap|`. Starting at five shared paired ratings, small evidence-shrunk feature-dependent corrections are added, bounded to ±5 points. Editorial ranking remains fallback if consent is absent. This is a cautious, explainable co-recommendation model, not an independently trained external neural network.
-
-## Existing v1.5 functionality retained
-
-Email login, Letterboxd-led research ratings, original Foreign Picks editorial curation, one-person adaptive Cortex, private notes and watched history, voluntary shared verdicts, roles, invitations, shared queue, research suggestions and data export. No new Supabase project or paid infrastructure.
-
-## Live schema (Supabase project `hefvtvzobcersixrootr`)
-
-Created with RLS enabled:
-- `public.fp_shared_watch_sessions`: one session per collection, film and date; members read, Owner/Editor create and remove.
-- `public.fp_shared_watch_feedback`: one feedback per session per user; self read/write; other collection members read **only when** `share_with_group = true`.
-- `public.fp_shared_cortex_optins`: share current Cortex weight snapshot; self write, other collection members read **only when** `is_shared = true`.
-
-All three have explicit `authenticated` grants, RLS policies invoking the existing private `fp_internal.fp_has_role` membership function, and foreign keys to existing collection/title/auth tables. A public service-role key is never used.
-
-## Deployment
-
-GitHub Pages: `https://daishmint.github.io/ForeignPicks/`, main branch root. Files: `index.html`, `app.js`, `cloud.mjs`, `collab.mjs`, `together.mjs`, `seed_catalog.json`, `.nojekyll`, `.gitignore`, documentation. Supabase Auth Site URL and Redirect URL should be the exact GitHub Pages URL.
-
-## Acceptance tests and limits
-
-A two-person simulated browser integration test passed collection creation, owner session creation, individual rating, private collection update, opt-in radar, friend-provided visible score, group ranking and opt-out. The database schema and RLS-enabled status were confirmed on the live project. The fully authenticated two-person flow has not yet been verified with two real accounts; such a test requires both users to accept a shared-collection invitation and opt in. No existing user feedback was modified in testing.
-
-An email address added under Invite does not automatically receive an email invitation; send the site's URL separately. The existing 11:59 PM research automation has not been verified to persist discoveries into Supabase automatically. Auth email delivery for non-team users may require custom SMTP.
-
+## Deployment and verification
+GitHub Pages: https://daishmint.github.io/ForeignPicks/ (main branch root). Supabase project: `hefvtvzobcersixrootr`.
+Public frontend files: index.html, app.js, cloud.mjs, collab.mjs, together.mjs, title_import.mjs, metadata.mjs, seed_catalog.json.
+Database: `fp_titles`, `fp_title_enrichment`, `fp_review_scores`, `fp_popularity_signals`, personal and shared tables. Never expose a service-role key. See DEPLOY.md for acceptance tests.
+The catalog backfill and source commits are verified; fully authenticated two-account browser acceptance testing is outstanding. This is a release candidate, not a final verified release.
 
 ## Google sign-in (v1.6.1)
 
@@ -46,21 +30,3 @@ The sign-in screen supports Google OAuth using Supabase Auth. It is available af
 6. Open Foreign Picks in Chrome/your browser, not an in-app browser (which Google can block), and choose **Continue with Google** using the same verified email as your existing magic-link account; Supabase can automatically link verified same-email identities.
 
 The Google button checks the Auth provider status and shows a setup note if Google is disabled. Existing email magic-link login remains available.
-
-
-## Foreign Picks v1.6.2 — Search & Add Title
-
-After signing in, tap **+ Add Title** in the top toolbar. Search by an English/alternate/original movie or series title, choose a Wikidata result, review/edit the sourced fields, and select **Add to My Collection**. The site imports the title into the shared canonical catalog as **Community import — unreviewed**, and adds it to the requesting user's **Not Watched Yet** list without changing anyone's ratings or watch history. Existing curated titles are reused rather than overwritten; a friend can subsequently add the imported title to the Shared Library watch queue. The API is a signed-in-only, 20-new-title-per-day Supabase RPC, and no service-role secret is exposed.
-
-Wikidata search/autofill is a public third-party browser request (CORS); availability depends on Wikimedia. Autopopulated fields include title, release year, format, country, language, original title, director, cast, runtime, genres and short sourced description *where supplied*. This is **not** a source of current Letterboxd/Rotten Tomatoes/IMDb scores, current streaming availability or personalized psychological intensity. Those values remain blank/unresearched until separately verified. No background research is triggered merely by importing a title. All user-facing imports require selection and confirmation.
-
-The Google OAuth sign-in configuration remains separate from the import feature.
-
-
-## Foreign Picks v1.6.3 — outside-catalog search repair
-
-The Add Title control initializes before the main dashboard, has a visible Search action, and accepts title plus year (such as **Hope 2026**). The search merges Wikimedia entity labels and Wikipedia disambiguation/film-year matches, then ranks the appropriate year first. An exact Wikidata Q-ID or full Wikidata URL provides a reliable fallback for ambiguous titles. On mobile browsers that block direct cross-origin Wikimedia requests, the authenticated `fp-title-metadata` Supabase Edge Function relays only read-only, allowlisted Wikimedia metadata endpoints. The function has JWT verification enabled; it does not accept arbitrary URLs or OAuth secrets. No commercial TMDB/IMDb API is required.
-
-Searching is **outside** the 29-title research pool; importing a selected Wikidata match saves a tagged, unreviewed shared research row and a private **Not Watched Yet** entry for the requesting user. A new work is not automatically scored for taste, reviews, buzz or streaming. The import RPC is unchanged, authenticated and rate-limited to 20 new entries per day.
-
-This feature depends on Wikimedia coverage/uptime. Search is not guaranteed to find every film, but now provides explicit errors and an exact-ID fallback rather than silently ignoring user input.

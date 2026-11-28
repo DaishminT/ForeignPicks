@@ -22,28 +22,42 @@ const noFeedback = r=>r.watch_state==='not_watched'&&r.personal_rating===null&&!
 const chunk = (array,size=100)=>Array.from({length:Math.ceil(array.length/size)},(_,i)=>array.slice(i*size,(i+1)*size));
 const requireData = (r,label) => {if(r.error)throw Error(`${label}: ${r.error.message}`);return r.data||[]};
 
-async function readCatalog() {
-  // A fresh server read is the source of truth for public research and for this user's own editable feedback.
-  const [titlesResult,reviewsResult,reachResult,entriesResult,cortexResult,evolutionResult] = await Promise.all([
-    supabase.from('fp_titles').select('*').order('editorial_fit',{ascending:false}),
-    supabase.from('fp_review_scores').select('*'),
-    supabase.from('fp_popularity_signals').select('*').order('created_at',{ascending:false}),
-    supabase.from('fp_user_entries').select('*').eq('user_id',user.id),
-    supabase.from('fp_cortex_state').select('*').eq('user_id',user.id).maybeSingle(),
-    supabase.from('fp_cortex_evolution').select('*').eq('user_id',user.id).order('created_at',{ascending:false}).limit(250)
-  ]);
-  const titles = requireData(titlesResult,'Titles');
-  const reviews = requireData(reviewsResult,'Review scores');
-  const footprints = requireData(reachResult,'Popularity');
-  const entries = requireData(entriesResult,'Personal watchlist');
-  if(cortexResult.error)throw Error('Bias Cortex: '+cortexResult.error.message);
-  const events = requireData(evolutionResult,'Evolution log');
-  if(!titles.length)throw Error('There are no accessible titles. Sign-in or RLS configuration may need attention.');
-  serverTitleIds = new Set(titles.map(t=>t.id));
+// Ordered, paginated snapshots detect updates even when counts and created_at do not change.
+async function readAll(client,table,key='id'){
+ const rows=[];const size=500;
+ for(let start=0;;start+=size){
+  const page=requireData(await client.from(table).select('*').order(key,{ascending:true}).range(start,start+size-1),table);
+  rows.push(...page);if(page.length<size)return rows;
+ }
+}
+const canonical=value=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(k=>[k,canonical(value[k])])):value;
+const researchSignature=snapshot=>JSON.stringify(canonical([snapshot.titles,snapshot.reviews,snapshot.footprints,snapshot.enrichment]));
+async function readResearch(){
+ const [titles,reviews,footprints,enrichment]=await Promise.all([
+  readAll(supabase,'fp_titles'),readAll(supabase,'fp_review_scores'),readAll(supabase,'fp_popularity_signals'),readAll(supabase,'fp_title_enrichment','title_id')
+ ]);
+ if(!titles.length)throw Error('No accessible research catalog');
+ return {titles,reviews,footprints,enrichment};
+}
+function runSummary(rows){
+ const latest=rows[0],synced=rows.find(r=>r.research_status==='synced'&&r.highlights?.readback_verified===true&&r.highlights?.mode==='nightly'&&Number.isInteger(r.highlights?.inserted)&&r.highlights.inserted>=0&&r.external_run_id&&Number.isFinite(Date.parse(r.run_at)));
+ let text=synced?'Last verified nightly sync '+new Date(synced.run_at).toLocaleString()+' · '+synced.highlights.inserted+' new discoveries':'No verified nightly sync recorded';
+ if(latest&&latest!==synced)text+=' · Latest recorded run: '+(latest.research_status||'unknown');
+ return text;
+}
+async function readRunSummary(){
+ const latest=await supabase.from('fp_research_runs').select('external_run_id,run_at,research_status,highlights').order('run_at',{ascending:false}).limit(1);
+ const success=await supabase.from('fp_research_runs').select('external_run_id,run_at,research_status,highlights').eq('research_status','synced').contains('highlights',{readback_verified:true,mode:'nightly'}).order('run_at',{ascending:false}).limit(1);
+ const first=requireData(latest,'Latest research run'),last=requireData(success,'Verified research run');
+ return runSummary([...first,...last.filter(r=>r.external_run_id!==first[0]?.external_run_id)]);
+}
+
+function assembleResearch(snapshot,entries=[]){
+ const {titles,reviews,footprints}=snapshot;
   const reviewsByTitle=new Map(), footprintByTitle=new Map(), userByTitle=new Map(entries.map(x=>[x.title_id,x]));
   for(const a of reviews){let v=reviewsByTitle.get(a.title_id)||[];v.push({name:a.platform==='Rotten Tomatoes'?'Rotten Tomatoes '+a.metric:a.platform,value:a.display_value,url:a.source_url||'',via:a.source_method||'',note:a.review_count||a.source_notes||'',verified_at:a.checked_on||''});reviewsByTitle.set(a.title_id,v)}
-  for(const e of footprints){const v=footprintByTitle.get(e.title_id)||{};if(!v[e.signal_type])v[e.signal_type]=e;footprintByTitle.set(e.title_id,v)}
-  const data=titles.map(t=>{
+  for(const e of footprints.slice().sort((a,b)=>String(b.created_at||'').localeCompare(String(a.created_at||'')))){const v=footprintByTitle.get(e.title_id)||{};if(!v[e.signal_type])v[e.signal_type]=e;footprintByTitle.set(e.title_id,v)}
+  const data=titles.slice().sort((a,b)=>(b.editorial_fit??-1)-(a.editorial_fit??-1)||a.id.localeCompare(b.id)).map(t=>{
     const r=Object.assign({},t.catalog_data||{}, {id:t.id,title:t.title,year:t.release_year,country:t.country||'',language:t.language||'',type:t.media_type||'Film',
       psych:t.psych_score==null?null:Number(t.psych_score),twist:t.mindbend_score==null?null:Number(t.mindbend_score),dark:t.darkness_score==null?null:Number(t.darkness_score),
       score:t.editorial_fit==null?null:Number(t.editorial_fit),origin:t.provenance,verified:t.verified_on||t.catalog_data?.verified||''});
@@ -57,11 +71,29 @@ async function readCatalog() {
     if(v.social){r.social={...r.social,platforms:[v.social.platform],window:v.social.evidence_on, sources:v.social.source_url?[{url:v.social.source_url,label:v.social.summary||v.social.platform}]:[]};}
     return r;
   });
+
+ return data;
+}
+async function readCatalog() {
+  // A fresh server read is the source of truth for public research and for this user's own editable feedback.
+  const [snapshot,entriesResult,cortexResult,evolutionResult] = await Promise.all([
+    readResearch(),
+    supabase.from('fp_user_entries').select('*').eq('user_id',user.id),
+    supabase.from('fp_cortex_state').select('*').eq('user_id',user.id).maybeSingle(),
+    supabase.from('fp_cortex_evolution').select('*').eq('user_id',user.id).order('created_at',{ascending:false}).limit(250)
+  ]);
+  const {titles}=snapshot;
+  const entries = requireData(entriesResult,'Personal watchlist');
+  if(cortexResult.error)throw Error('Bias Cortex: '+cortexResult.error.message);
+  const events = requireData(evolutionResult,'Evolution log');
+  if(!titles.length)throw Error('There are no accessible titles. Sign-in or RLS configuration may need attention.');
+  serverTitleIds = new Set(titles.map(t=>t.id));
+  const data=assembleResearch(snapshot,entries);
   saved=new Map(entries.map(r=>[r.title_id,fingerprint(r)]));
   const evolution=events.map(e=>{const base=e.feedback_snapshot;if(base&&typeof base==='object'&&base.time)return {...base,id:e.id};return {id:e.id,time:e.created_at,action:e.event_type,title:'Cortex',titleId:e.title_id,before:e.before_weights||{},after:e.after_weights||{},ratedSample:0,scoredSample:0,why:e.explanation||'',weightChanged:e.event_type==='weight_change'};}).reverse();
   knownEvents=new Set(events.map(x=>x.id));
   const baseline=JSON.parse($('seed').textContent);
-  return {...baseline,version:'1.7',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true};
+  return {...baseline,version:'1.7',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true,researchSnapshot:snapshot};
 }
 const saveStatus = text => {notify(text,false); if($('storageNotice'))$('storageNotice').textContent=text;};
 async function flush() {
@@ -106,49 +138,48 @@ async function launch(session){
   started=true;user=session.user;showGate(false);notify('Loading your library…');
   try {
     const data=await readCatalog();
+    const snapshot=data.researchSnapshot;delete data.researchSnapshot;
+    let catalogSignature=researchSignature(snapshot);
     window.FPCloudBoot={catalog:data};
-    window.FPCloud={queueSave,reload:()=>location.reload(),flush};
+    window.FPCloud={queueSave,reload:async()=>{await flush();if(busy||pending){notify('Finish saving before refreshing.',true);return false;}location.reload();return true;},flush};
     // Make the Add Title dialog available before the larger dashboard modules load.
     try { const { mountTitleImport }=await import('./title_import.mjs?v=164'); mountTitleImport(supabase); }
     catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} notify('Title search could not initialize: '+importError.message,true); }
-    await import('./app.js?v=1701');
+    await import('./app.js?v=1702');
+    for(const row of snapshot.enrichment)window.FPApp.applyEnrichment(row.title_id,row);
+    window.FPApp.refreshEnrichment();
     try {const {mountAutoMetadata}=await import('./metadata.mjs?v=164');void mountAutoMetadata(supabase);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
     try { const { mountCollaboration }=await import('./collab.mjs?v=164'); await mountCollaboration(supabase,user); }
     catch(collabError) { console.warn('Shared library could not initialize:',collabError); const b=$('openCollab'); if(b) {b.disabled=true;b.title='Collaboration currently unavailable: '+collabError.message;} }
-    $('cloudLogout').onclick=async()=>{await flush();const {error}=await supabase.auth.signOut();if(error)notify('Sign-out failed: '+error.message,true);else location.reload()};
-    $('cloudRefresh').onclick=async()=>{await flush();if(pending){notify('Resolve pending cloud changes before refreshing.',true);return}location.reload()};
+    $('cloudLogout').onclick=async()=>{await flush();if(busy||pending){notify('Resolve pending changes before signing out.',true);return;}const {error}=await supabase.auth.signOut();if(error)notify('Sign-out failed: '+error.message,true);else location.reload()};
+    $('cloudRefresh').onclick=async()=>{await flush();if(busy||pending){notify('Resolve pending cloud changes before refreshing.',true);return}location.reload()};
     $('cloudRetry').onclick=()=>flush();
     saveStatus('Connected to Supabase · '+data.data.length+' titles');
     // Bring the catalog up to date on focus; avoid interrupting an open verdict modal.
-    let catalogSignature = null, checking = false;
-    const stamp = document.createElement('span');
-    stamp.id = 'catalogLastChecked';
-    $('syncStatus').after(stamp);
-    const safe = () => !document.hidden && !busy && !pending && !document.querySelector('dialog[open]') && !document.querySelector('#detail')?.open && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
-    async function checkResearch() {
-      if(checking || !safe()) return;
-      checking = true;
-      try {
-        const results = await Promise.all(['fp_titles','fp_review_scores','fp_popularity_signals'].map(table=>supabase.from(table).select('*',{count:'exact',head:true})));
-        const run = await supabase.from('fp_research_runs').select('run_at,research_status,highlights').eq('research_status','synced').order('run_at',{ascending:false}).limit(1);
-        const latest = await supabase.from('fp_titles').select('updated_at').order('updated_at',{ascending:false}).limit(1);
-        const reviews = await supabase.from('fp_review_scores').select('created_at').order('created_at',{ascending:false}).limit(1);
-        const signals = await supabase.from('fp_popularity_signals').select('created_at').order('created_at',{ascending:false}).limit(1);
-        for(const result of [...results,latest,reviews,signals]) if(result.error) throw result.error;
-        const signature = JSON.stringify([results.map(r=>r.count),latest.data,reviews.data,signals.data]);
-        stamp.textContent = ' · Catalog checked '+new Date().toLocaleTimeString();
-        if(latest.data?.[0]?.updated_at) stamp.textContent += ' · Latest title update '+new Date(latest.data[0].updated_at).toLocaleString();
-        stamp.textContent += ' · '+results[0].count+' catalog titles';
-        if(!run.error && run.data?.[0]) { const last=run.data[0]; stamp.textContent += ' · Last research sync '+new Date(last.run_at).toLocaleString(); if(Number.isInteger(last.highlights?.inserted)) stamp.textContent += ' · '+last.highlights.inserted+' new discoveries'; } else { stamp.textContent += ' · No verified nightly sync recorded'; }
-        if(catalogSignature!==null && signature!==catalogSignature && safe()) { location.reload(); return; }
-        if(catalogSignature===null && results[0].count!==data.data.length && safe()) {location.reload();return;}
-        if(safe()) catalogSignature=signature;
-      } catch(e) { stamp.textContent=' · Catalog check failed; retrying automatically'; console.warn(e); }
-      finally { checking=false; }
+    let checking=false,failures=0,nextCheck=0;
+    const stamp=document.createElement('span');stamp.id='catalogLastChecked';stamp.setAttribute('role','status');$('syncStatus').after(stamp);
+    const sessionUser=user.id;
+    const safe=()=>user?.id===sessionUser&&!document.hidden&&!busy&&!pending&&!document.querySelector('dialog[open]')&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
+    async function checkResearch(){
+      if(checking||!safe()||Date.now()<nextCheck)return;
+      checking=true;
+      try{
+        const fresh=await readResearch();
+        if(!safe())return;
+        const signature=researchSignature(fresh);
+        if(signature!==catalogSignature){
+          window.FPApp.replaceResearch(assembleResearch(fresh),fresh.enrichment);
+          serverTitleIds=new Set(fresh.titles.map(t=>t.id));catalogSignature=signature;
+        }
+        stamp.textContent=' · Catalog checked '+new Date().toLocaleTimeString()+' · '+fresh.titles.length+' titles';
+        try{const summary=await readRunSummary();if(user?.id===sessionUser)stamp.textContent+=' · '+summary;}catch(e){stamp.textContent+=' · Research-run status unavailable';console.warn(e);}
+        failures=0;nextCheck=0;
+      }catch(e){failures++;nextCheck=Date.now()+Math.min(300000,60000*2**Math.min(failures-1,3));stamp.textContent=' · Catalog check failed; retry scheduled';console.warn(e);}
+      finally{checking=false;}
     }
     void checkResearch();
-    setInterval(checkResearch,60000);
-    document.addEventListener('visibilitychange',()=>{if(!document.hidden)void checkResearch();});
+    const pollTimer=setInterval(()=>{if(user?.id!==sessionUser){clearInterval(pollTimer);return;}void checkResearch();},60000);
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden&&user?.id===sessionUser)void checkResearch();});
   }catch(e){
     started=false;showGate(true);msg.textContent='Cloud read failed: '+e.message;msg.classList.add('errorText');
   }

@@ -188,7 +188,7 @@ export function mountTitleImport(client) {
   search.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();void findTitles();}});
   form.addEventListener('submit',async event=>{
     event.preventDefault();if(!selection||busy)return;
-    busy=true;submit.disabled=true;notify('Saving this film to your private Not Watched Yet list…');
+    busy=true;submit.disabled=true;notify('Saving this film to your Not Watched Yet list…');
     try{
       const year=value('Year');
       if(year&&!/^\d{4}$/.test(year))throw Error('Release year must be four digits.');
@@ -198,7 +198,9 @@ export function mountTitleImport(client) {
       const {data,error}=await client.rpc('fp_add_wikidata_title',payload);
       if(error)throw Error(error.message||'Supabase rejected the title.');
       if(!data)throw Error('Save did not return a confirmed title ID.');
-      notify('Title added. Refreshing Foreign Picks…');
+      notify('Title added. Checking research metadata…');
+      try{const enrichment=await client.functions.invoke('fp-research-enrich',{body:{ids:[typeof data==='string'?data:data.id||data.title_id]}});if(enrichment.error||enrichment.data?.error)console.warn('Import enrichment deferred',enrichment.error||enrichment.data.error);}catch(err){console.warn('Import enrichment deferred',err);}
+      notify('Title saved. Refreshing Foreign Picks…');
       dialog.close();window.FPCloud?.reload?.();
     }catch(err){notify('Could not save this title: '+String(err?.message||err),true);}
     finally{busy=false;submit.disabled=false;}

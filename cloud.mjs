@@ -23,7 +23,7 @@ const chunk = (array,size=100)=>Array.from({length:Math.ceil(array.length/size)}
 const requireData = (r,label) => {if(r.error)throw Error(`${label}: ${r.error.message}`);return r.data||[]};
 
 async function readCatalog() {
-  // A fresh server read is the source of truth for public research and for this user's private feedback.
+  // A fresh server read is the source of truth for public research and for this user's own editable feedback.
   const [titlesResult,reviewsResult,reachResult,entriesResult,cortexResult,evolutionResult] = await Promise.all([
     supabase.from('fp_titles').select('*').order('editorial_fit',{ascending:false}),
     supabase.from('fp_review_scores').select('*'),
@@ -41,7 +41,7 @@ async function readCatalog() {
   if(!titles.length)throw Error('There are no accessible titles. Sign-in or RLS configuration may need attention.');
   serverTitleIds = new Set(titles.map(t=>t.id));
   const reviewsByTitle=new Map(), footprintByTitle=new Map(), userByTitle=new Map(entries.map(x=>[x.title_id,x]));
-  for(const a of reviews){let v=reviewsByTitle.get(a.title_id)||[];v.push({name:a.platform,value:a.display_value,url:a.source_url||'',via:a.source_method||'',note:a.review_count||a.source_notes||'',verified_at:a.checked_on||''});reviewsByTitle.set(a.title_id,v)}
+  for(const a of reviews){let v=reviewsByTitle.get(a.title_id)||[];v.push({name:a.platform==='Rotten Tomatoes'?'Rotten Tomatoes '+a.metric:a.platform,value:a.display_value,url:a.source_url||'',via:a.source_method||'',note:a.review_count||a.source_notes||'',verified_at:a.checked_on||''});reviewsByTitle.set(a.title_id,v)}
   for(const e of footprints){const v=footprintByTitle.get(e.title_id)||{};if(!v[e.signal_type])v[e.signal_type]=e;footprintByTitle.set(e.title_id,v)}
   const data=titles.map(t=>{
     const r=Object.assign({},t.catalog_data||{}, {id:t.id,title:t.title,year:t.release_year,country:t.country||'',language:t.language||'',type:t.media_type||'Film',

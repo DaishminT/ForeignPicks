@@ -61,7 +61,7 @@ async function readCatalog() {
   const evolution=events.map(e=>{const base=e.feedback_snapshot;if(base&&typeof base==='object'&&base.time)return {...base,id:e.id};return {id:e.id,time:e.created_at,action:e.event_type,title:'Cortex',titleId:e.title_id,before:e.before_weights||{},after:e.after_weights||{},ratedSample:0,scoredSample:0,why:e.explanation||'',weightChanged:e.event_type==='weight_change'};}).reverse();
   knownEvents=new Set(events.map(x=>x.id));
   const baseline=JSON.parse($('seed').textContent);
-  return {...baseline,version:'1.6',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true};
+  return {...baseline,version:'1.6.4',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true};
 }
 const saveStatus = text => {notify(text,false); if($('storageNotice'))$('storageNotice').textContent=text;};
 async function flush() {
@@ -103,17 +103,17 @@ function queueSave(state){
 }
 async function launch(session){
   if(started)return;
-  started=true;user=session.user;showGate(false);notify('Loading your private library…');
+  started=true;user=session.user;showGate(false);notify('Loading your library…');
   try {
     const data=await readCatalog();
     window.FPCloudBoot={catalog:data};
     window.FPCloud={queueSave,reload:()=>location.reload(),flush};
     // Make the Add Title dialog available before the larger dashboard modules load.
-    try { const { mountTitleImport }=await import('./title_import.mjs?v=163'); mountTitleImport(supabase); }
+    try { const { mountTitleImport }=await import('./title_import.mjs?v=164'); mountTitleImport(supabase); }
     catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} notify('Title search could not initialize: '+importError.message,true); }
-    await import('./app.js');
+    await import('./app.js?v=164');
     try {const {mountAutoMetadata}=await import('./metadata.mjs?v=164');void mountAutoMetadata(supabase);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
-    try { const { mountCollaboration }=await import('./collab.mjs'); await mountCollaboration(supabase,user); }
+    try { const { mountCollaboration }=await import('./collab.mjs?v=164'); await mountCollaboration(supabase,user); }
     catch(collabError) { console.warn('Shared library could not initialize:',collabError); const b=$('openCollab'); if(b) {b.disabled=true;b.title='Collaboration currently unavailable: '+collabError.message;} }
     $('cloudLogout').onclick=async()=>{await flush();const {error}=await supabase.auth.signOut();if(error)notify('Sign-out failed: '+error.message,true);else location.reload()};
     $('cloudRefresh').onclick=async()=>{await flush();if(pending){notify('Resolve pending cloud changes before refreshing.',true);return}location.reload()};

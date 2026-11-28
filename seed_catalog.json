@@ -1,0 +1,2549 @@
+{
+  "version": "1.3.1",
+  "updated": "2026-11-27",
+  "automated": false,
+  "timezone": "America/Toronto",
+  "method": {
+    "taste_baseline": {
+      "psych": 0.4,
+      "twist": 0.35,
+      "dark": 0.25
+    },
+    "discovery_priority": {
+      "personal_fit": 0.65,
+      "reception": 0.15,
+      "popularity": 0.1,
+      "social_buzz": 0.1,
+      "role": "Optional secondary comparison when all evidence exists; not the main recommendation ordering"
+    },
+    "note": "Primary: original Foreign Picks cinematic compatibility; separate critics, audience, popularity, social. Optional diagnostic composite shown only with verified inputs.",
+    "dimension_explorer": {
+      "mind_bending": "round(narrative_mind_bend_subscore_0_10 / 2), 1-5 bars",
+      "dark_disturbing": "round((0.60 * psychological_disturbance + 0.40 * darkness_dread) / 2), 1-5 bars",
+      "nature": "Subjective independent intensity estimates; not user ratings or review scores",
+      "visual_reference": "User-supplied screenshot with Mind-bending and Dark / disturbing tabs",
+      "unscored_policy": "Never assign ratings to original watchlist entries without assessment"
+    },
+    "selection_philosophy": "Original Foreign Picks editorial judgment decisively guides recommendations. The numerical taste rubric is a foundation, not a rigid rule; reception, popularity and social buzz are disclosed secondary discovery signals.",
+    "learning": {
+      "strategy": "hybrid adaptive, regularized; baseline lock control",
+      "first_4_scored_ratings": "No core-weight changes",
+      "scored_ratings_5_to_9": "Tentative adjustments, max 3.5 percentage points",
+      "scored_ratings_10_to_19": "Gradual adjustments, max 7.5 percentage points",
+      "scored_ratings_20_plus": "Adaptive adjustments, max 10 percentage points",
+      "weight_bounds": {
+        "psych": [
+          0.3,
+          0.5
+        ],
+        "twist": [
+          0.25,
+          0.45
+        ],
+        "dark": [
+          0.15,
+          0.35
+        ]
+      },
+      "note": "Core-weight learning requires 5 watched, rated titles with editorial dimensions. User feature feedback may nudge recommendations slightly with small sample sizes. Original watchlist entries lacking editorial dimensions still contribute to motif feedback; no dimension scores are invented."
+    },
+    "ratings_policy": {
+      "target": "Minimum three independently sourced reception ratings per title when accessible; Letterboxd first ALWAYS when available; missing values are not fabricated",
+      "order": [
+        "Letterboxd",
+        "Rotten Tomatoes critics",
+        "Rotten Tomatoes audience",
+        "IMDb",
+        "Metacritic",
+        "Douban",
+        "TMDb",
+        "Trakt",
+        "MyDramaList",
+        "RogerEbert.com"
+      ],
+      "source_notes": "Dates/samples/links, direct vs third-party aggregation, and rating scope (series vs season) required; distinct platforms matter."
+    },
+    "popularity_policy": {
+      "display": "Sourced footprint evidence even without a normalized score; differentiate ratings/voter counts from box office, TV share, streaming and charts",
+      "statuses": [
+        "Documented reach",
+        "Partial evidence (self-selected users/votes only)",
+        "Not yet researched",
+        "Not publicly verifiable"
+      ],
+      "social": "Independent, documented TikTok/Instagram/Facebook/X, never assume absence of buzz when unsearched"
+    }
+  },
+  "data": [
+    {
+      "id": "film-confessions-2010",
+      "title": "Confessions",
+      "year": 2010,
+      "country": "Japan",
+      "language": "Japanese",
+      "type": "Film",
+      "episodes": "—",
+      "creator": "Tetsuya Nakashima",
+      "cast": "Takako Matsu",
+      "original": "告白 / Kokuhaku",
+      "runtime": "106 min",
+      "psych": 9.2,
+      "twist": 9.2,
+      "dark": 9.1,
+      "score": 92,
+      "hook": "A grieving teacher begins a tightly controlled campaign of psychological revenge.",
+      "why": "Intersecting perspectives turn revenge into a chilling ethical trap; stylish but genuinely harrowing.",
+      "compare": "Oldboy / The Handmaiden",
+      "genres": "Revenge · Psychological thriller",
+      "mood": "Cold, clinical, vicious",
+      "pace": "Deliberate, then propulsive",
+      "warnings": "Child death, bullying, violence, self-harm themes",
+      "ratings": {
+        "rt_critic": "81% · 16 critics",
+        "rt_audience": "88% · 2,500+ user ratings",
+        "letterboxd": "4.0/5 · ~78,990 ratings (aggregated snapshot)",
+        "imdb": "7.6/10 · ~46K votes",
+        "rogerebert": null
+      },
+      "availability": "Canada: not verified",
+      "sources": [
+        {
+          "label": "Rotten Tomatoes — ratings & reviews",
+          "url": "https://www.rottentomatoes.com/m/confessions_2010"
+        },
+        {
+          "label": "Japan Society — critic context",
+          "url": "https://letterboxd.com/jsfilmnyc/film/confessions/"
+        },
+        {
+          "url": "https://moviesranking.com/film/tt1590089-confessions-2010",
+          "label": "Letterboxd — The Film Index, linked Letterboxd score"
+        },
+        {
+          "url": "https://www.rottentomatoes.com/m/confessions_2010",
+          "label": "Rotten Tomatoes critics — Rotten Tomatoes direct"
+        },
+        {
+          "url": "https://www.rottentomatoes.com/m/confessions_2010",
+          "label": "Rotten Tomatoes audience — Rotten Tomatoes direct"
+        },
+        {
+          "url": "https://www.imdb.com/title/tt1590089/",
+          "label": "IMDb — IMDb direct"
+        },
+        {
+          "url": "https://moviesranking.com/film/tt1590089-confessions-2010",
+          "label": "Popularity footprint: Documented reach"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "4.0/5",
+          "url": "https://moviesranking.com/film/tt1590089-confessions-2010",
+          "note": "~78,990 ratings (aggregated snapshot)",
+          "verified_at": "2026-11-27",
+          "via": "The Film Index, linked Letterboxd score"
+        },
+        {
+          "name": "Rotten Tomatoes critics",
+          "value": "81%",
+          "url": "https://www.rottentomatoes.com/m/confessions_2010",
+          "note": "16 critics",
+          "verified_at": "2026-11-27",
+          "via": "Rotten Tomatoes direct"
+        },
+        {
+          "name": "Rotten Tomatoes audience",
+          "value": "88%",
+          "url": "https://www.rottentomatoes.com/m/confessions_2010",
+          "note": "2,500+ user ratings",
+          "verified_at": "2026-11-27",
+          "via": "Rotten Tomatoes direct"
+        },
+        {
+          "name": "IMDb",
+          "value": "7.6/10",
+          "url": "https://www.imdb.com/title/tt1590089/",
+          "note": "~46K votes",
+          "verified_at": "2026-11-27",
+          "via": "IMDb direct"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Documented reach",
+        "summary": "Worldwide box office about US$45.2M (reported); IMDb ~46K votes",
+        "url": "https://moviesranking.com/film/tt1590089-confessions-2010",
+        "note": "Box-office estimate from aggregator; IMDb votes are participation proxy",
+        "period": "2026-11-27"
+      }
+    },
+    {
+      "id": "film-spoorloos-1988",
+      "title": "The Vanishing (Spoorloos)",
+      "year": 1988,
+      "country": "Netherlands / France",
+      "language": "Dutch / French",
+      "type": "Film",
+      "episodes": "—",
+      "creator": "George Sluizer",
+      "cast": "Bernard-Pierre Donnadieu, Gene Bervoets",
+      "original": "Spoorloos",
+      "runtime": "106 min",
+      "psych": 9.2,
+      "twist": 8.8,
+      "dark": 9.7,
+      "score": 92,
+      "hook": "A disappearance becomes a years-long obsession that refuses to yield any peace.",
+      "why": "An almost clinical portrait of ordinary evil and the terror of needing an answer. Choose the 1988 original, not the 1993 remake.",
+      "compare": "Memories of Murder / Burning",
+      "genres": "Psychological thriller · Crime",
+      "mood": "Icy, existential, deeply ominous",
+      "pace": "Slow-burn, precise",
+      "warnings": "Abduction, predatory violence, existential terror",
+      "ratings": {
+        "rt_critic": "96% · 48 reviews",
+        "rt_audience": "88% · 10,000+ audience ratings",
+        "letterboxd": "4.0/5 · ~204K site ratings/interactions reported by aggregator; count semantics may differ",
+        "imdb": "7.6/10 · ~57.6K votes",
+        "rogerebert": "Roger Ebert review exists; star score not independently verified"
+      },
+      "availability": "Canada: check the linked JustWatch listing before watching",
+      "sources": [
+        {
+          "label": "Rotten Tomatoes — original film",
+          "url": "https://www.rottentomatoes.com/m/the_vanishing"
+        },
+        {
+          "label": "Criterion Collection",
+          "url": "https://www.criterion.com/films/677-the-vanishing"
+        },
+        {
+          "label": "JustWatch Canada",
+          "url": "https://www.justwatch.com/ca/movie/the-vanishing"
+        },
+        {
+          "label": "Letterboxd — film & reviews",
+          "url": "https://letterboxd.com/film/the-vanishing/"
+        },
+        {
+          "url": "https://mdblist.com/movie/4qx-the-vanishing",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.rottentomatoes.com/m/the_vanishing",
+          "label": "Rotten Tomatoes critics — Rotten Tomatoes direct"
+        },
+        {
+          "url": "https://www.rottentomatoes.com/m/the_vanishing",
+          "label": "Rotten Tomatoes audience — Rotten Tomatoes direct"
+        },
+        {
+          "url": "https://mdblist.com/movie/4qx-the-vanishing",
+          "label": "IMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/movie/4qx-the-vanishing",
+          "label": "Popularity footprint: Partial evidence"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "4.0/5",
+          "url": "https://mdblist.com/movie/4qx-the-vanishing",
+          "note": "~204K site ratings/interactions reported by aggregator; count semantics may differ",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "Rotten Tomatoes critics",
+          "value": "96%",
+          "url": "https://www.rottentomatoes.com/m/the_vanishing",
+          "note": "48 reviews",
+          "verified_at": "2026-11-27",
+          "via": "Rotten Tomatoes direct"
+        },
+        {
+          "name": "Rotten Tomatoes audience",
+          "value": "88%",
+          "url": "https://www.rottentomatoes.com/m/the_vanishing",
+          "note": "10,000+ audience ratings",
+          "verified_at": "2026-11-27",
+          "via": "Rotten Tomatoes direct"
+        },
+        {
+          "name": "IMDb",
+          "value": "7.6/10",
+          "url": "https://mdblist.com/movie/4qx-the-vanishing",
+          "note": "~57.6K votes",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Partial evidence",
+        "summary": "IMDb ~57.6K votes; Rotten Tomatoes 10,000+ audience ratings",
+        "url": "https://mdblist.com/movie/4qx-the-vanishing",
+        "note": "Review-site voting volume, not proof of streaming viewership",
+        "period": "2026-11-27"
+      }
+    },
+    {
+      "id": "series-pigs-2022",
+      "title": "The King of Pigs",
+      "year": 2022,
+      "country": "South Korea",
+      "language": "Korean",
+      "type": "Miniseries",
+      "episodes": "12 episodes",
+      "creator": "Kim Dae-jin / Kim Sang-woo",
+      "cast": "Kim Dong-wook, Kim Sung-kyu",
+      "original": "돼지의 왕",
+      "runtime": "~55 min/episode",
+      "psych": 9.5,
+      "twist": 8.5,
+      "dark": 9.6,
+      "score": 92,
+      "hook": "Two men marked by school violence reunite through a serial-murder investigation.",
+      "why": "An exceptionally bleak study of humiliation, damaged identities, vengeance and cruelty.",
+      "compare": "I Saw the Devil / Oldboy",
+      "genres": "Crime · Revenge · Psychological thriller",
+      "mood": "Punishing, furious, hopeless",
+      "pace": "Tense, escalating",
+      "warnings": "Severe bullying, violence, suicide themes",
+      "ratings": {
+        "rt_critic": null,
+        "rt_audience": null,
+        "letterboxd": "4.1/5 · ~5.9K aggregated ratings",
+        "imdb": "7.9/10 · ~2.1K votes",
+        "rogerebert": null,
+        "tmdb": "84/100 · ~30 ratings (small sample)"
+      },
+      "availability": "Canada: Tubi (free with ads), per JustWatch",
+      "sources": [
+        {
+          "label": "CJ ENM — official series",
+          "url": "https://www.cjenm.com/en/featured-contents/the-king-of-pigs/"
+        },
+        {
+          "label": "JustWatch Canada — availability & IMDb",
+          "url": "https://www.justwatch.com/ca/tv-show/the-king-of-pigs"
+        },
+        {
+          "label": "Apple TV — show overview",
+          "url": "https://tv.apple.com/ca/show/the-king-of-pigs/umc.cmc.68uy67vkp2lpl54x0ap32gge"
+        },
+        {
+          "url": "https://mdblist.com/show/2w04m-the-king-of-pigs?cache=1",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.imdb.com/title/tt19818310/",
+          "label": "IMDb — IMDb direct / MDBList"
+        },
+        {
+          "url": "https://mdblist.com/show/2w04m-the-king-of-pigs?cache=1",
+          "label": "TMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/2w04m-the-king-of-pigs?cache=1",
+          "label": "Popularity footprint: Partial evidence"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "4.1/5",
+          "url": "https://mdblist.com/show/2w04m-the-king-of-pigs?cache=1",
+          "note": "~5.9K aggregated ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "IMDb",
+          "value": "7.9/10",
+          "url": "https://www.imdb.com/title/tt19818310/",
+          "note": "~2.1K votes",
+          "verified_at": "2026-11-27",
+          "via": "IMDb direct / MDBList"
+        },
+        {
+          "name": "TMDb",
+          "value": "84/100",
+          "url": "https://mdblist.com/show/2w04m-the-king-of-pigs?cache=1",
+          "note": "~30 ratings (small sample)",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Partial evidence",
+        "summary": "IMDb ~2.1K votes and Letterboxd ~5.9K entries",
+        "url": "https://mdblist.com/show/2w04m-the-king-of-pigs?cache=1",
+        "note": "Small/niche review-audience footprint; not broadcast or streaming viewer total",
+        "period": "2026-11-27"
+      }
+    },
+    {
+      "id": "series-strangers-2019",
+      "title": "Strangers from Hell",
+      "year": 2019,
+      "country": "South Korea",
+      "language": "Korean",
+      "type": "TV Series",
+      "episodes": "10 episodes",
+      "creator": "Lee Chang-hee",
+      "cast": "Yim Si-wan, Lee Dong-wook",
+      "original": "타인은 지옥이다",
+      "runtime": "~61 min/episode",
+      "psych": 9.5,
+      "twist": 8.5,
+      "dark": 9.2,
+      "score": 91,
+      "hook": "A young writer rents a room in a deeply unsettling apartment building.",
+      "why": "A concentrated psychological suffocation piece with paranoia, isolation and toxic social dynamics.",
+      "compare": "Cure / The Wailing",
+      "genres": "Psychological horror · Crime",
+      "mood": "Claustrophobic, paranoid, sinister",
+      "pace": "Creeping, then intense",
+      "warnings": "Violence, disturbing imagery, psychological abuse",
+      "ratings": {
+        "rt_critic": null,
+        "rt_audience": null,
+        "letterboxd": "4.3/5 · ~62.5K in later cross-platform snapshot",
+        "imdb": "7.8/10 · ~11K votes",
+        "rogerebert": null,
+        "tmdb": "80/100 · ~150 ratings"
+      },
+      "availability": "Canada: Rakuten Viki (subscription / ads), per JustWatch",
+      "sources": [
+        {
+          "label": "CJ ENM — official series",
+          "url": "https://www.cjenm.com/en/featured-contents/strangers-from-hell/"
+        },
+        {
+          "label": "JustWatch Canada — availability & IMDb",
+          "url": "https://www.justwatch.com/ca/tv-show/strangers-from-hell"
+        },
+        {
+          "url": "https://mdblist.com/show/8otu-strangers-from-hell/season/1?cache=1",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/8otu-strangers-from-hell/season/1?cache=1",
+          "label": "IMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/8otu-strangers-from-hell/season/1?cache=1",
+          "label": "TMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.soompi.com/article/1349409wpp/strange",
+          "label": "Popularity footprint: Documented reach"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "4.3/5",
+          "url": "https://mdblist.com/show/8otu-strangers-from-hell/season/1?cache=1",
+          "note": "~62.5K in later cross-platform snapshot",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "IMDb",
+          "value": "7.8/10",
+          "url": "https://mdblist.com/show/8otu-strangers-from-hell/season/1?cache=1",
+          "note": "~11K votes",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "TMDb",
+          "value": "80/100",
+          "url": "https://mdblist.com/show/8otu-strangers-from-hell/season/1?cache=1",
+          "note": "~150 ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Documented reach",
+        "summary": "Nielsen Korea premiere: 3.8% nationwide average, 4.2% peak (Aug 31, 2019)",
+        "url": "https://www.soompi.com/article/1349409wpp/strange",
+        "note": "Historical South Korean television audience share, not current global popularity",
+        "period": "2019-08-31"
+      }
+    },
+    {
+      "id": "series-longnight-2020",
+      "title": "The Long Night",
+      "year": 2020,
+      "country": "China",
+      "language": "Mandarin",
+      "type": "Miniseries",
+      "episodes": "12 episodes",
+      "creator": "Chen Yifu",
+      "cast": "Liao Fan, Bai Yu, Tan Zhuo",
+      "original": "沉默的真相",
+      "runtime": "~45 min/episode",
+      "psych": 8.7,
+      "twist": 9.3,
+      "dark": 9.2,
+      "score": 90,
+      "hook": "A puzzling death exposes a long-buried injustice and a web of institutional secrecy.",
+      "why": "Multi-layered storytelling, mystery, injustice and a bleak moral core rather than gratuitous shock.",
+      "compare": "Memories of Murder / Burning",
+      "genres": "Crime · Mystery · Social thriller",
+      "mood": "Melancholic, outraged, intricate",
+      "pace": "Patient, rewarding",
+      "warnings": "Corruption, violence, death, injustice",
+      "ratings": {
+        "rt_critic": null,
+        "rt_audience": null,
+        "letterboxd": "3.7/5 · ~521 aggregated ratings",
+        "imdb": "8.2/10 · ~1.3K votes",
+        "douban": "9.2/10 (historical) · Reported during 2020 release; may differ today",
+        "rogerebert": null,
+        "tmdb": "85/100 · ~65 ratings"
+      },
+      "availability": "Canada: iQIYI, per JustWatch; English subtitles listed by distributor",
+      "sources": [
+        {
+          "label": "iQIYI — official series & English subtitles",
+          "url": "https://www.iq.com/album/the-long-night-2020-2ffkws2qmk5?lang=en_us"
+        },
+        {
+          "label": "iQIYI press release — historical Douban rating",
+          "url": "https://www.iqiyi.com/common/20200927/82e12ce9d3d211ef.html"
+        },
+        {
+          "label": "JustWatch Canada",
+          "url": "https://www.justwatch.com/ca/tv-show/the-long-night"
+        },
+        {
+          "url": "https://mdblist.com/show/j3bj-the-long-night",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.imdb.com/title/tt11298328",
+          "label": "IMDb — IMDb direct / MDBList"
+        },
+        {
+          "url": "https://mdblist.com/show/j3bj-the-long-night",
+          "label": "TMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://en.chinaculture.org/2020-09/27/content_1484700.htm",
+          "label": "Douban — Historic Chinese cultural coverage"
+        },
+        {
+          "url": "https://en.chinaculture.org/2020-09/27/content_1484700.htm",
+          "label": "Popularity footprint: Documented reach"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "3.7/5",
+          "url": "https://mdblist.com/show/j3bj-the-long-night",
+          "note": "~521 aggregated ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "IMDb",
+          "value": "8.2/10",
+          "url": "https://www.imdb.com/title/tt11298328",
+          "note": "~1.3K votes",
+          "verified_at": "2026-11-27",
+          "via": "IMDb direct / MDBList"
+        },
+        {
+          "name": "TMDb",
+          "value": "85/100",
+          "url": "https://mdblist.com/show/j3bj-the-long-night",
+          "note": "~65 ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "Douban",
+          "value": "9.2/10 (historical)",
+          "url": "https://en.chinaculture.org/2020-09/27/content_1484700.htm",
+          "note": "Reported during 2020 release; may differ today",
+          "verified_at": "2026-11-27",
+          "via": "Historic Chinese cultural coverage"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Documented reach",
+        "summary": "Ranked No. 1 Chinese-language drama on Douban in September 2020",
+        "url": "https://en.chinaculture.org/2020-09/27/content_1484700.htm",
+        "note": "Contemporaneous historical chart placement; not a current rank",
+        "period": "2020-09-27"
+      }
+    },
+    {
+      "id": "series-badkids-2020",
+      "title": "The Bad Kids",
+      "year": 2020,
+      "country": "China",
+      "language": "Mandarin",
+      "type": "Miniseries",
+      "episodes": "12 episodes",
+      "creator": "Xin Shuang",
+      "cast": "Qin Hao, Rong Zishan",
+      "original": "隐秘的角落",
+      "runtime": "~50 min/episode",
+      "psych": 8.4,
+      "twist": 9.0,
+      "dark": 8.9,
+      "score": 87,
+      "hook": "Three children accidentally record an act that changes their lives.",
+      "why": "A moral puzzle with subtext, childhood innocence against human depravity, and interpretations that reward close attention.",
+      "compare": "Memories of Murder / The Handmaiden",
+      "genres": "Crime · Psychological mystery",
+      "mood": "Uneasy, deceptively ordinary, ominous",
+      "pace": "Slow-build, twist-rich",
+      "warnings": "Murder, child endangerment, abuse themes",
+      "ratings": {
+        "rt_critic": null,
+        "rt_audience": null,
+        "letterboxd": "3.9/5 · ~1.2K aggregated ratings",
+        "imdb": "8.2/10 · ~1.9K votes",
+        "douban": "9.2/10 (Oct 2020) · Reported by distributor; 200,000+ users then; historic, may differ now",
+        "rogerebert": null,
+        "tmdb": "84/100 · ~85 ratings"
+      },
+      "availability": "Canada: streaming not independently verified for the series",
+      "sources": [
+        {
+          "label": "iQIYI — official series announcement and historical rating",
+          "url": "https://www.iqiyi.com/common/20201029/21c4f8f88316bf40.html"
+        },
+        {
+          "label": "IMDb — show & episode count",
+          "url": "https://www.imdb.com/title/tt12477942/"
+        },
+        {
+          "url": "https://mdblist.com/show/8ezv-the-bad-kids",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/8ezv-the-bad-kids",
+          "label": "IMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/8ezv-the-bad-kids",
+          "label": "TMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.iqiyi.com/common/20201029/21c4f8f88316bf40.html",
+          "label": "Douban — Distributor historical press release"
+        },
+        {
+          "url": "https://www.sixthtone.com/news/1005966",
+          "label": "Popularity footprint: Documented reach"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "Medium",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "3.9/5",
+          "url": "https://mdblist.com/show/8ezv-the-bad-kids",
+          "note": "~1.2K aggregated ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "IMDb",
+          "value": "8.2/10",
+          "url": "https://mdblist.com/show/8ezv-the-bad-kids",
+          "note": "~1.9K votes",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "TMDb",
+          "value": "84/100",
+          "url": "https://mdblist.com/show/8ezv-the-bad-kids",
+          "note": "~85 ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "Douban",
+          "value": "9.2/10 (Oct 2020)",
+          "url": "https://www.iqiyi.com/common/20201029/21c4f8f88316bf40.html",
+          "note": "Reported by distributor; 200,000+ users then; historic, may differ now",
+          "verified_at": "2026-11-27",
+          "via": "Distributor historical press release"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Documented reach",
+        "summary": "Contemporaneous reporting described hundreds of millions of streams and major online discussion in 2020",
+        "url": "https://www.sixthtone.com/news/1005966",
+        "note": "Historical qualitative streaming scale, not a current exact play count",
+        "period": "2020-07"
+      }
+    },
+    {
+      "id": "series-gannibal-2022",
+      "title": "Gannibal",
+      "year": 2022,
+      "country": "Japan",
+      "language": "Japanese",
+      "type": "TV Series",
+      "episodes": "2 seasons (2022–2025)",
+      "creator": "Shinzo Katayama and others",
+      "cast": "Yuya Yagira, Sho Kasamatsu",
+      "original": "ガンニバル",
+      "runtime": "Varies; 2 seasons",
+      "psych": 8.9,
+      "twist": 8.5,
+      "dark": 9.0,
+      "score": 88,
+      "hook": "An officer discovers that a remote village holds a terrifying communal secret.",
+      "why": "Rural paranoia, inherited secrets, folk-horror dread and severe moral rot.",
+      "compare": "The Wailing / Exhuma",
+      "genres": "Folk horror · Psychological thriller",
+      "mood": "Foreboding, violent, ritualistic",
+      "pace": "Slow mystery, rising horror",
+      "warnings": "Cannibalism themes, gore, violence, child peril",
+      "ratings": {
+        "rt_critic": null,
+        "rt_audience": "86% · Small audience sample; overall-series, not critic score",
+        "letterboxd": "3.9/5 · ~4.7K reported",
+        "imdb": "7.4/10 · ~3.2K votes",
+        "rogerebert": null,
+        "tmdb": "77/100 · ~84 ratings"
+      },
+      "availability": "Canada: Disney+, per JustWatch",
+      "sources": [
+        {
+          "label": "Disney+ — official show page",
+          "url": "https://www.disneyplus.com/browse/entity-71a78f9b-14d5-47a9-8ceb-6192d2856c41"
+        },
+        {
+          "label": "JustWatch Canada",
+          "url": "https://www.justwatch.com/ca/tv-show/gannibal"
+        },
+        {
+          "label": "Rotten Tomatoes — show page",
+          "url": "https://www.rottentomatoes.com/tv/gannibal"
+        },
+        {
+          "url": "https://mdblist.com/show/2tvpy-gannibal?cache=1",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.imdb.com/title/tt22187798/",
+          "label": "IMDb — IMDb direct"
+        },
+        {
+          "url": "https://mdblist.com/show/2tvpy-gannibal?cache=1",
+          "label": "TMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.rottentomatoes.com/tv/gannibal",
+          "label": "Rotten Tomatoes audience — Rotten Tomatoes direct"
+        },
+        {
+          "url": "https://www.imdb.com/title/tt22187798/",
+          "label": "Popularity footprint: Partial evidence"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "3.9/5",
+          "url": "https://mdblist.com/show/2tvpy-gannibal?cache=1",
+          "note": "~4.7K reported",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "IMDb",
+          "value": "7.4/10",
+          "url": "https://www.imdb.com/title/tt22187798/",
+          "note": "~3.2K votes",
+          "verified_at": "2026-11-27",
+          "via": "IMDb direct"
+        },
+        {
+          "name": "TMDb",
+          "value": "77/100",
+          "url": "https://mdblist.com/show/2tvpy-gannibal?cache=1",
+          "note": "~84 ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "Rotten Tomatoes audience",
+          "value": "86%",
+          "url": "https://www.rottentomatoes.com/tv/gannibal",
+          "note": "Small audience sample; overall-series, not critic score",
+          "verified_at": "2026-11-27",
+          "via": "Rotten Tomatoes direct"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Partial evidence",
+        "summary": "IMDb ~3.2K ratings and RT audience score 86% from a relatively small sample",
+        "url": "https://www.imdb.com/title/tt22187798/",
+        "note": "Sourced cross-platform audience engagement; no verified streaming viewership",
+        "period": "2026-11-27"
+      }
+    },
+    {
+      "id": "series-beyondevil-2021",
+      "title": "Beyond Evil",
+      "year": 2021,
+      "country": "South Korea",
+      "language": "Korean",
+      "type": "TV Series",
+      "episodes": "16 episodes",
+      "creator": "Sim Na-yeon",
+      "cast": "Shin Ha-kyun, Yeo Jin-goo",
+      "original": "괴물",
+      "runtime": "~66 min/episode",
+      "psych": 8.5,
+      "twist": 9.0,
+      "dark": 8.4,
+      "score": 86,
+      "hook": "Two detectives with concealed pasts investigate murders linked to an old case.",
+      "why": "A psychologically layered cat-and-mouse mystery where truth and guilt remain unstable.",
+      "compare": "Memories of Murder / Burning",
+      "genres": "Crime · Mystery · Psychological drama",
+      "mood": "Brooding, distrustful, tragic",
+      "pace": "Patient, character-focused",
+      "warnings": "Murder, trauma, disturbing investigations",
+      "ratings": {
+        "rt_critic": null,
+        "rt_audience": null,
+        "letterboxd": "4.2/5 · ~18.2K aggregated ratings",
+        "imdb": "8.1/10 · ~8.3K votes",
+        "rogerebert": null,
+        "tmdb": "85/100 · ~197 ratings"
+      },
+      "availability": "Canada: Netflix, Rakuten Viki and Tubi ads, per JustWatch",
+      "sources": [
+        {
+          "label": "Netflix — official series",
+          "url": "https://www.netflix.com/title/81437733"
+        },
+        {
+          "label": "JustWatch Canada — availability & IMDb",
+          "url": "https://www.justwatch.com/ca/tv-show/beyond-evil"
+        },
+        {
+          "url": "https://mdblist.com/show/1l5we-beyond-evil",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/1l5we-beyond-evil",
+          "label": "IMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/1l5we-beyond-evil",
+          "label": "TMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://mdblist.com/show/1l5we-beyond-evil",
+          "label": "Popularity footprint: Partial evidence"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "4.2/5",
+          "url": "https://mdblist.com/show/1l5we-beyond-evil",
+          "note": "~18.2K aggregated ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "IMDb",
+          "value": "8.1/10",
+          "url": "https://mdblist.com/show/1l5we-beyond-evil",
+          "note": "~8.3K votes",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "TMDb",
+          "value": "85/100",
+          "url": "https://mdblist.com/show/1l5we-beyond-evil",
+          "note": "~197 ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Partial evidence",
+        "summary": "Letterboxd ~18K reported participation, IMDb ~8.3K votes",
+        "url": "https://mdblist.com/show/1l5we-beyond-evil",
+        "note": "Self-selected rating-site counts only; not global viewership",
+        "period": "2026-11-27"
+      }
+    },
+    {
+      "id": "mini-nightof-2016",
+      "title": "The Night Of",
+      "year": 2016,
+      "country": "United States",
+      "language": "English",
+      "type": "Miniseries",
+      "episodes": "8 episodes",
+      "creator": "Steven Zaillian / Richard Price",
+      "cast": "Riz Ahmed, John Turturro",
+      "original": "",
+      "runtime": "8 episodes",
+      "psych": 8.6,
+      "twist": 8.0,
+      "dark": 9.1,
+      "score": 85,
+      "hook": "One night turns a student’s life into a nightmare of accusation and incarceration.",
+      "why": "Crushing institutional dread and moral complexity: less surreal, but exceptionally human and bleak.",
+      "compare": "Memories of Murder / Mother",
+      "genres": "Crime · Legal thriller · Drama",
+      "mood": "Oppressive, realistic, desperate",
+      "pace": "Methodical, immersive",
+      "warnings": "Sexual themes, crime-scene violence, imprisonment, drug use",
+      "ratings": {
+        "rt_critic": "94% · 88 critic reviews",
+        "rt_audience": "93% · ~1K audience ratings",
+        "letterboxd": "4.3/5 · ~60.2K aggregated ratings",
+        "imdb": "8.4/10 · ~203K votes",
+        "rogerebert": "Brian Tallerico reviewed the miniseries; star score not verified",
+        "metacritic": "90/100 · 40 critic reviews"
+      },
+      "availability": "Canada: Crave, per JustWatch",
+      "sources": [
+        {
+          "label": "Rotten Tomatoes — ratings",
+          "url": "https://www.rottentomatoes.com/tv/the_night_of"
+        },
+        {
+          "label": "RogerEbert.com — Brian Tallerico review",
+          "url": "https://www.rogerebert.com/reviews/the-night-of-2016"
+        },
+        {
+          "label": "JustWatch Canada",
+          "url": "https://www.justwatch.com/ca/tv-show/the-night-of"
+        },
+        {
+          "url": "https://mdblist.com/show/jsgm-the-night-of",
+          "label": "Letterboxd — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.rottentomatoes.com/tv/the_night_of",
+          "label": "Rotten Tomatoes critics — Rotten Tomatoes direct"
+        },
+        {
+          "url": "https://www.rottentomatoes.com/tv/the_night_of",
+          "label": "Rotten Tomatoes audience — Rotten Tomatoes direct"
+        },
+        {
+          "url": "https://mdblist.com/show/jsgm-the-night-of",
+          "label": "IMDb — MDBList cross-platform snapshot"
+        },
+        {
+          "url": "https://www.metacritic.com/tv/the-night-of/",
+          "label": "Metacritic — Metacritic direct"
+        },
+        {
+          "url": "https://mdblist.com/show/jsgm-the-night-of",
+          "label": "Popularity footprint: Documented reach"
+        }
+      ],
+      "status": "New",
+      "origin": "Discovery",
+      "confidence": "High",
+      "verified": "2026-11-27",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "ratingsRich": [
+        {
+          "name": "Letterboxd",
+          "value": "4.3/5",
+          "url": "https://mdblist.com/show/jsgm-the-night-of",
+          "note": "~60.2K aggregated ratings",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "Rotten Tomatoes critics",
+          "value": "94%",
+          "url": "https://www.rottentomatoes.com/tv/the_night_of",
+          "note": "88 critic reviews",
+          "verified_at": "2026-11-27",
+          "via": "Rotten Tomatoes direct"
+        },
+        {
+          "name": "Rotten Tomatoes audience",
+          "value": "93%",
+          "url": "https://www.rottentomatoes.com/tv/the_night_of",
+          "note": "~1K audience ratings",
+          "verified_at": "2026-11-27",
+          "via": "Rotten Tomatoes direct"
+        },
+        {
+          "name": "IMDb",
+          "value": "8.4/10",
+          "url": "https://mdblist.com/show/jsgm-the-night-of",
+          "note": "~203K votes",
+          "verified_at": "2026-11-27",
+          "via": "MDBList cross-platform snapshot"
+        },
+        {
+          "name": "Metacritic",
+          "value": "90/100",
+          "url": "https://www.metacritic.com/tv/the-night-of/",
+          "note": "40 critic reviews",
+          "verified_at": "2026-11-27",
+          "via": "Metacritic direct"
+        }
+      ],
+      "ratingsCheckedAt": "2026-11-27",
+      "reachEvidence": {
+        "status": "Documented reach",
+        "summary": "IMDb ~203K votes; nominated for and won major Emmy awards",
+        "url": "https://mdblist.com/show/jsgm-the-night-of",
+        "note": "High review-site participation and documented awards; not an official streaming-total benchmark",
+        "period": "2026-11-27"
+      }
+    },
+    {
+      "id": "seed-01",
+      "title": "Exhuma",
+      "year": 2024,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Occult horror / mystery",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-02",
+      "title": "Cure",
+      "year": 1997,
+      "country": "Japan",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Psychological horror / crime",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-03",
+      "title": "The Chaser",
+      "year": 2008,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Crime / serial-killer thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-04",
+      "title": "Forgotten",
+      "year": 2017,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Psychological thriller / mystery",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-05",
+      "title": "The Yellow Sea",
+      "year": 2010,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Crime / action thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-06",
+      "title": "Memoir of a Murderer",
+      "year": 2017,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Crime / psychological thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-07",
+      "title": "New World",
+      "year": 2013,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Gangster / crime thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-08",
+      "title": "A Tale of Two Sisters",
+      "year": 2003,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Psychological horror",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-09",
+      "title": "No Other Choice",
+      "year": 2025,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Crime / black comedy",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-10",
+      "title": "Decision to Leave",
+      "year": 2022,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Romantic / psychological mystery",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-11",
+      "title": "Bedevilled",
+      "year": 2010,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Revenge / psychological horror",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-12",
+      "title": "Sleep",
+      "year": 2023,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Psychological horror",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-13",
+      "title": "Colony",
+      "year": 2026,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Outbreak / sci-fi horror thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-14",
+      "title": "The Host",
+      "year": 2006,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Creature horror / thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-15",
+      "title": "The Medium",
+      "year": 2021,
+      "country": "Thailand",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Folk / possession horror",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-16",
+      "title": "Mother",
+      "year": 2009,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Crime / psychological mystery",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-17",
+      "title": "The Truth Beneath",
+      "year": 2016,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Psychological / crime thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-18",
+      "title": "Pietà",
+      "year": 2012,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Psychological / crime drama",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-19",
+      "title": "Moebius",
+      "year": 2013,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Transgressive psychological horror",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    },
+    {
+      "id": "seed-20",
+      "title": "Sympathy for Mr. Vengeance",
+      "year": 2002,
+      "country": "South Korea",
+      "type": "Film",
+      "language": "—",
+      "episodes": "—",
+      "creator": "Pending research",
+      "cast": "—",
+      "original": "",
+      "runtime": "—",
+      "psych": null,
+      "twist": null,
+      "dark": null,
+      "score": null,
+      "hook": "Original Foreign Picks entry; detailed research pending.",
+      "why": "Existing watchlist entry — not a new discovery.",
+      "compare": "—",
+      "genres": "Revenge / crime thriller",
+      "mood": "—",
+      "pace": "—",
+      "warnings": "To verify",
+      "ratings": {},
+      "availability": "Not verified",
+      "sources": [],
+      "status": "To Watch",
+      "origin": "Original Foreign Picks",
+      "confidence": "Unscored",
+      "verified": "2026-11-02",
+      "userRating": null,
+      "watchDate": null,
+      "thoughts": "",
+      "likedFeatures": [],
+      "dislikedFeatures": [],
+      "social": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null,
+        "platforms": []
+      },
+      "popularity": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "window": null
+      },
+      "receptionSignal": {
+        "score": null,
+        "sources": [],
+        "confidence": "Unverified",
+        "method": null
+      },
+      "userFeedbackUpdated": null,
+      "reachEvidence": {
+        "status": "Not yet researched",
+        "summary": "Popularity and voting footprint not yet researched for this watchlist title.",
+        "url": null,
+        "note": "Not a claim of low popularity.",
+        "period": null
+      }
+    }
+  ],
+  "settings": {
+    "learningMode": "adaptive"
+  },
+  "evolutionLog": []
+}

@@ -32,3 +32,16 @@ GitHub Pages: `https://daishmint.github.io/ForeignPicks/`, main branch root. Fil
 A two-person simulated browser integration test passed collection creation, owner session creation, individual rating, private collection update, opt-in radar, friend-provided visible score, group ranking and opt-out. The database schema and RLS-enabled status were confirmed on the live project. The fully authenticated two-person flow has not yet been verified with two real accounts; such a test requires both users to accept a shared-collection invitation and opt in. No existing user feedback was modified in testing.
 
 An email address added under Invite does not automatically receive an email invitation; send the site's URL separately. The existing 11:59 PM research automation has not been verified to persist discoveries into Supabase automatically. Auth email delivery for non-team users may require custom SMTP.
+
+
+## Google sign-in (v1.6.1)
+
+Foreign Picks now offers a Google OAuth button alongside email magic links. The Google provider must be enabled by the project owner; code alone cannot activate it.
+
+1. Open [Google Auth Platform](https://console.cloud.google.com/auth/overview), create/select a Cloud project and configure External audience (testing with the two users added as test users is sufficient for a private pilot).
+2. Create a **Web application** OAuth client. Authorized JavaScript origin: `https://daishmint.github.io` (no path). Authorized redirect URI: `https://hefvtvzobcersixrootr.supabase.co/auth/v1/callback` (Supabase callback, NOT the GitHub Pages path).
+3. In [Supabase Google provider settings](https://supabase.com/dashboard/project/hefvtvzobcersixrootr/auth/providers?provider=Google), enable Google and enter the Client ID and Secret in the secure Dashboard fields. **NEVER put the client secret in GitHub or chat.**
+4. Make sure [Supabase Auth URL Configuration](https://supabase.com/dashboard/project/hefvtvzobcersixrootr/auth/url-configuration) allows `https://daishmint.github.io/ForeignPicks/`.
+5. Test in Chrome, not an embedded/in-app browser. Use the **same verified Google email** as your existing Foreign Picks account to allow Supabase's automatic same-email identity linking; otherwise a different account might be created.
+
+The login screen automatically checks the public Supabase Auth provider status. When Google is disabled, it shows a setup reminder rather than redirecting to an unconfigured provider. Email login remains available as fallback.

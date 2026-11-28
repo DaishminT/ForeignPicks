@@ -1,0 +1,13 @@
+# Changelog
+## v1.7 RC — 2026-11-28
+- Prior six commits confirmed: b649801, 23ad7ae, c3e1cc7, f6c8827, 8f0c299, d08a777.
+- 07d0a52: content-based paginated research polling, first-read signature and strict ledger status.
+- d16093f: preserve personal state during in-place refresh; rating ordering and independent platform counting.
+- 750a3c8: shared library title lookup uses live catalog.
+- c7e5a79: browser asset cache revision.
+- 3b9cbd2: executable regression suite.
+- 01f4be2, 26fc8a4, 1d18f1a, 8f5621a: progressive metadata retries, stale response guard, open-dialog guard and asset cache revision 1703.
+- Manual database audit: 36 titles, 36 nonempty sourced cache rows, 152 reception records (20 new, 2 corrected, 7 legacy metric aliases normalized); source/date fields present, not a guarantee of every source's accuracy. No title IDs changed. Existing 4 personal entries preserved.
+- Manual research ledger read-back verified; nightly configuration updated, no genuine scheduled synced row yet.
+- Security advisor: pre-existing leaked-password protection warning; no newly reported RLS issue.
+Release candidate only; production and real-account acceptance remain unverified.

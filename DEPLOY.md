@@ -23,3 +23,10 @@ After signing in, tap **+ Add Title** in the top toolbar. Search by an English/a
 Wikidata search/autofill is a public third-party browser request (CORS); availability depends on Wikimedia. Autopopulated fields include title, release year, format, country, language, original title, director, cast, runtime, genres and short sourced description *where supplied*. This is **not** a source of current Letterboxd/Rotten Tomatoes/IMDb scores, current streaming availability or personalized psychological intensity. Those values remain blank/unresearched until separately verified. No background research is triggered merely by importing a title. All user-facing imports require selection and confirmation.
 
 The Google OAuth sign-in configuration remains separate from the import feature.
+
+
+### v1.6.3
+
+- GitHub Pages files changed: `index.html`, `cloud.mjs`, and `title_import.mjs` (with cache-busting module URL).
+- Supabase Edge Function `fp-title-metadata` deployed with `verify_jwt=true`. Only Wikimedia Action API read operations are allowed. The frontend invokes this only after a direct third-party API error.
+- Search a title with a year (`Hope 2026`) and check the correct 2026 movie is identified before saving.

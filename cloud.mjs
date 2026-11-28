@@ -1,4 +1,4 @@
-/* Foreign Picks v1.6 — authenticated Supabase data adapter.
+/* Foreign Picks v1.7 — authenticated Supabase data adapter.
    ONLY the project's public/publishable key is embedded. Never embed a service role key. */
 const PROJECT_URL = 'https://hefvtvzobcersixrootr.supabase.co';
 const PUBLISHABLE_KEY = 'sb_publishable_XgZVnEGEoGiluySAtXIUBQ_LhIQd3UJ';
@@ -42,7 +42,7 @@ async function readResearch(){
 function runSummary(rows){
  const latest=rows[0],synced=rows.find(r=>r.research_status==='synced'&&r.highlights?.readback_verified===true&&r.highlights?.mode==='nightly'&&Number.isInteger(r.highlights?.inserted)&&r.highlights.inserted>=0&&r.external_run_id&&Number.isFinite(Date.parse(r.run_at)));
  let text=synced?'Last verified nightly sync '+new Date(synced.run_at).toLocaleString()+' · '+synced.highlights.inserted+' new discoveries':'No verified nightly sync recorded';
- if(latest&&latest!==synced)text+=' · Latest recorded run: '+(latest.research_status||'unknown');
+ if(latest&&latest!==synced)text+=' · Latest '+(latest.highlights?.mode==='manual'?'manual research pass':'recorded run')+': '+(latest.research_status||'unknown');
  return text;
 }
 async function readRunSummary(){
@@ -55,7 +55,7 @@ async function readRunSummary(){
 function assembleResearch(snapshot,entries=[]){
  const {titles,reviews,footprints}=snapshot;
   const reviewsByTitle=new Map(), footprintByTitle=new Map(), userByTitle=new Map(entries.map(x=>[x.title_id,x]));
-  for(const a of reviews){let v=reviewsByTitle.get(a.title_id)||[];v.push({name:a.platform==='Rotten Tomatoes'?'Rotten Tomatoes '+a.metric:a.platform,value:a.display_value,url:a.source_url||'',via:a.source_method||'',note:a.review_count||a.source_notes||'',verified_at:a.checked_on||''});reviewsByTitle.set(a.title_id,v)}
+  for(const a of reviews){let v=reviewsByTitle.get(a.title_id)||[];v.push({name:/^Rotten Tomatoes$/i.test(a.platform)?'Rotten Tomatoes '+a.metric:a.platform,value:a.display_value,url:a.source_url||'',via:a.source_method||'',note:a.review_count||a.source_notes||'',verified_at:a.checked_on||''});reviewsByTitle.set(a.title_id,v)}
   for(const e of footprints.slice().sort((a,b)=>String(b.created_at||'').localeCompare(String(a.created_at||'')))){const v=footprintByTitle.get(e.title_id)||{};if(!v[e.signal_type])v[e.signal_type]=e;footprintByTitle.set(e.title_id,v)}
   const data=titles.slice().sort((a,b)=>(b.editorial_fit??-1)-(a.editorial_fit??-1)||a.id.localeCompare(b.id)).map(t=>{
     const r=Object.assign({},t.catalog_data||{}, {id:t.id,title:t.title,year:t.release_year,country:t.country||'',language:t.language||'',type:t.media_type||'Film',
@@ -65,7 +65,7 @@ function assembleResearch(snapshot,entries=[]){
     r.userRating=null;r.watchDate=null;r.thoughts='';r.likedFeatures=[];r.dislikedFeatures=[];r.userFeedbackUpdated=null;
     const u=userByTitle.get(t.id);
     if(u){r.status=u.watch_state==='watched'?'Watched':u.watch_state==='skipped'?'Skipped':'To Watch';r.userRating=u.personal_rating==null?null:Number(u.personal_rating);r.watchDate=u.watched_on||null;r.thoughts=u.thoughts||'';r.likedFeatures=u.liked_features||[];r.dislikedFeatures=u.disliked_features||[];r.userFeedbackUpdated=u.updated_at||null;}
-    if(reviewsByTitle.has(t.id))r.ratingsRich=reviewsByTitle.get(t.id);
+    r.ratingsRich=reviewsByTitle.get(t.id)||[];
     const v=footprintByTitle.get(t.id)||{};
     if(v.reach)r.reachEvidence={status:v.reach.evidence_status,summary:v.reach.summary,url:v.reach.source_url,note:v.reach.methodology,period:v.reach.evidence_on||'',confidence:v.reach.confidence};
     if(v.social){r.social={...r.social,platforms:[v.social.platform],window:v.social.evidence_on, sources:v.social.source_url?[{url:v.social.source_url,label:v.social.summary||v.social.platform}]:[]};}
@@ -145,11 +145,12 @@ async function launch(session){
     // Make the Add Title dialog available before the larger dashboard modules load.
     try { const { mountTitleImport }=await import('./title_import.mjs?v=164'); mountTitleImport(supabase); }
     catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} notify('Title search could not initialize: '+importError.message,true); }
-    await import('./app.js?v=1702');
+    await import('./app.js?v=1703');
     for(const row of snapshot.enrichment)window.FPApp.applyEnrichment(row.title_id,row);
     window.FPApp.refreshEnrichment();
-    try {const {mountAutoMetadata}=await import('./metadata.mjs?v=164');void mountAutoMetadata(supabase);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
-    try { const { mountCollaboration }=await import('./collab.mjs?v=164'); await mountCollaboration(supabase,user); }
+    const sessionUser=user.id;let enrichResearch=()=>{};
+    try {const {mountAutoMetadata}=await import('./metadata.mjs?v=1703');enrichResearch=rows=>{void mountAutoMetadata(supabase,{rows,isCurrent:()=>user?.id===sessionUser}).catch(e=>console.warn('Metadata enrichment:',e));};enrichResearch(snapshot.enrichment);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
+    try { const { mountCollaboration }=await import('./collab.mjs?v=1702'); await mountCollaboration(supabase,user); }
     catch(collabError) { console.warn('Shared library could not initialize:',collabError); const b=$('openCollab'); if(b) {b.disabled=true;b.title='Collaboration currently unavailable: '+collabError.message;} }
     $('cloudLogout').onclick=async()=>{await flush();if(busy||pending){notify('Resolve pending changes before signing out.',true);return;}const {error}=await supabase.auth.signOut();if(error)notify('Sign-out failed: '+error.message,true);else location.reload()};
     $('cloudRefresh').onclick=async()=>{await flush();if(busy||pending){notify('Resolve pending cloud changes before refreshing.',true);return}location.reload()};
@@ -158,7 +159,6 @@ async function launch(session){
     // Bring the catalog up to date on focus; avoid interrupting an open verdict modal.
     let checking=false,failures=0,nextCheck=0;
     const stamp=document.createElement('span');stamp.id='catalogLastChecked';stamp.setAttribute('role','status');$('syncStatus').after(stamp);
-    const sessionUser=user.id;
     const safe=()=>user?.id===sessionUser&&!document.hidden&&!busy&&!pending&&!document.querySelector('dialog[open]')&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
     async function checkResearch(){
       if(checking||!safe()||Date.now()<nextCheck)return;
@@ -171,6 +171,7 @@ async function launch(session){
           window.FPApp.replaceResearch(assembleResearch(fresh),fresh.enrichment);
           serverTitleIds=new Set(fresh.titles.map(t=>t.id));catalogSignature=signature;
         }
+        enrichResearch(fresh.enrichment);
         stamp.textContent=' · Catalog checked '+new Date().toLocaleTimeString()+' · '+fresh.titles.length+' titles';
         try{const summary=await readRunSummary();if(user?.id===sessionUser)stamp.textContent+=' · '+summary;}catch(e){stamp.textContent+=' · Research-run status unavailable';console.warn(e);}
         failures=0;nextCheck=0;

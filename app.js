@@ -147,6 +147,7 @@ workingFeedback=workingFeedback||{status:r.status,watchDate:r.watchDate||'',rati
 
 function applyEnrichment(id,record){
  const r=list().find(x=>x.id===id);if(!r||!record||record.title_id!==id)return false;
+ const checked=Date.parse(record.checked_at||'');if(Number.isFinite(checked)&&Number.isFinite(Date.parse(r.metadataChecked||''))&&checked<Date.parse(r.metadataChecked))return false;
  const m=record.metadata||{};r.metadataStatus=record.metadata_status||'unverified';r.metadataChecked=record.checked_at||'';
  const usable=v=>typeof v==='string'&&v.trim()&&!/^(unknown|unavailable|not yet researched|pending(?: research)?|not verified|—|n\/a)$/i.test(v.trim());
  if(['sourced','partial'].includes(r.metadataStatus)){
@@ -177,7 +178,7 @@ function replaceResearch(records,enrichment){
  for(const row of enrichment)applyEnrichment(row.title_id,row);
  render();
 }
-function refreshEnrichment(){if(!document.querySelector('#detail')?.open){render();return;}if(detailTab!=='verdict'){render();showDetail();}}
+function refreshEnrichment(){if(!document.querySelector('#detail')?.open){if(!document.querySelector('dialog[open]'))render();return;}if(detailTab!=='verdict'){render();showDetail();}}
 
 function openDetail(id,tab='analysis'){selected=id;detailTab=tab;workingFeedback=null;showDetail();el('detail').showModal()}
 function showDetail(){const r=list().find(x=>x.id===selected);if(!r)return;el('modalKicker').textContent=`${r.origin==='Discovery'?'DISCOVERY':'FOREIGN PICKS'} / ${r.type}`;el('modalTitle').textContent=r.title;el('modalSub').textContent=`${r.year} · ${r.country} · ${r.language} · ${r.original||r.genres||''}`;el('detailContent').innerHTML=detailHtml(r);document.querySelectorAll('[data-detail]').forEach(b=>b.classList.toggle('active',b.dataset.detail===detailTab));el('saveBtn').textContent=r.status==='To Watch'?'Not Watched Yet ✓':'Add to Not Watched Yet';el('watchedBtn').textContent=r.status==='Watched'?'Watched ✓':'Mark Watched';

@@ -1,4 +1,4 @@
-/* Foreign Picks v1.6 — voluntary two-person cinema sessions and consented Cortex comparison.
+/* Foreign Picks v1.6 — voluntary two-person cinema sessions and member-visible Cortex comparison.
    All data authorization comes from Supabase RLS; never place a service key in this module. */
 export async function mountTogether(client, user) {
   const $=id=>document.getElementById(id);
@@ -21,7 +21,7 @@ export async function mountTogether(client, user) {
   const status=(msg,error=false)=>{$('togetherMessage').textContent=msg;$('togetherMessage').classList.toggle('errorText',error)};
   const canManage=()=>['owner','editor'].includes(state.role);
   const ownShare=()=>state.cortices.find(c=>c.user_id===user.id);
-  const visibleShare=id=>state.cortices.find(c=>c.user_id===id&&c.is_shared);
+  const visibleShare=id=>state.cortices.find(c=>c.user_id===id);
   const pweights=id=>{
     if(id===user.id)return model()?.weights||{psych:.4,twist:.35,dark:.25};
     return visibleShare(id)?.weights||null;
@@ -29,8 +29,8 @@ export async function mountTogether(client, user) {
   const pairs=()=>{
     const people=selectedPeople();if(people.length<2)return[];
     return state.sessions.flatMap(s=>{
-      const a=state.feedback.find(f=>f.session_id===s.id&&f.user_id===people[0].user_id&&f.share_with_group&&f.watched_confirmed&&validRating(f.personal_rating));
-      const b=state.feedback.find(f=>f.session_id===s.id&&f.user_id===people[1].user_id&&f.share_with_group&&f.watched_confirmed&&validRating(f.personal_rating));
+      const a=state.feedback.find(f=>f.session_id===s.id&&f.user_id===people[0].user_id&&f.watched_confirmed&&validRating(f.personal_rating));
+      const b=state.feedback.find(f=>f.session_id===s.id&&f.user_id===people[1].user_id&&f.watched_confirmed&&validRating(f.personal_rating));
       return a&&b?[{session:s,a:Number(a.personal_rating),b:Number(b.personal_rating)}]:[];
     });
   };
@@ -72,7 +72,7 @@ export async function mountTogether(client, user) {
     if(!collectionId){state.sessions=[];state.feedback=[];state.cortices=[];render();return;}
     const [a,b,c]=await Promise.all([
       client.from('fp_shared_watch_sessions').select('*').eq('collection_id',collectionId).order('watched_on',{ascending:false}).limit(80),
-      client.from('fp_shared_cortex_optins').select('*').eq('collection_id',collectionId),
+      client.from('fp_cortex_state').select('*').in('user_id',members.map(m=>m.user_id)),
       client.from('fp_shared_watch_feedback').select('*,fp_shared_watch_sessions!inner(collection_id)').eq('fp_shared_watch_sessions.collection_id',collectionId)
     ]);
     state.sessions=req(a,'Joint sessions');state.cortices=req(b,'Shared Cortex preferences');state.feedback=req(c,'Shared viewing feedback');
@@ -102,10 +102,10 @@ export async function mountTogether(client, user) {
       for(const person of state.members){
         const f=state.feedback.find(x=>x.session_id===s.id&&x.user_id===person.user_id);
         const mine=person.user_id===user.id;
-        const visible=mine||(f?.share_with_group===true);
+        const visible=true;
         const cell=document.createElement('div');cell.className='togetherPerson';
-        const rating=visible&&f?.watched_confirmed?(validRating(f.personal_rating)?`${Number(f.personal_rating).toFixed(1)}/10`:'Confirmed · unrated'):(mine?'Awaiting your confirmation':'Private / not yet shared');
-        cell.innerHTML=`<span class="collabMeta">${esc(person.display_name)}${mine?' (you)':''}</span><strong>${esc(rating)}</strong>`;
+        const rating=visible&&f?.watched_confirmed?(validRating(f.personal_rating)?`${Number(f.personal_rating).toFixed(1)}/10`:'Confirmed · unrated'):(mine?'Awaiting your confirmation':'Awaiting confirmation');
+        cell.innerHTML=`<span class="collabMeta">${esc(person.display_name)}${mine?' (you)':''}</span><strong>${esc(rating)}</strong>${f?.thoughts?`<p>${esc(f.thoughts)}</p>`:''} `;
         roster.append(cell);
       }
       card.append(roster);
@@ -123,7 +123,7 @@ export async function mountTogether(client, user) {
     $('togetherFeedbackTitle').textContent=titles().get(session.title_id)?.title||session.title_id;
     $('togetherRating').value=f?.personal_rating??'';
     $('togetherThoughts').value=f?.thoughts||'';
-    $('togetherShareRating').checked=Boolean(f?.share_with_group);
+    
     $('togetherWatched').checked=f?.watched_confirmed??true;
     $('togetherFeedbackDialog').showModal();
   }
@@ -138,22 +138,20 @@ export async function mountTogether(client, user) {
     return `<svg viewBox="0 0 290 236" class="togetherRadar" role="img" aria-label="Three-axis Bias Cortex profile comparison of disturbance, mind-bending, and darkness; ${esc(labels.join(' versus '))}">${rings}${lines}${draw(a,'#e4ae86')}${draw(b,'#87c1d3')}${captions}</svg>`;
   }
   function renderCortex(){
-    const el=$('togetherCortex');el.replaceChildren();const own=ownShare();const btn=$('togetherShareCortex');
-    btn.textContent=own?.is_shared?'Stop sharing my Cortex':'Share my Cortex for comparison';
-    $('togetherCortexNote').textContent=own?.is_shared?'Your current weighting snapshot is visible to collection members. Select “Refresh snapshot” after changing your private preferences.':'Your private Bias Cortex remains hidden from everyone else until you explicitly share a snapshot.';
-    $('togetherRefreshCortex').classList.toggle('collabHide',!own?.is_shared);
+    const el=$('togetherCortex');el.replaceChildren();
+    $('togetherCortexNote').textContent='Current independent Cortex weights are visible to fellow collection members. Refresh the library after new feedback.';
     const people=selectedPeople();const a=people[0],b=people[1];
     if(!a){el.innerHTML='<p class="collabMuted">Create or join a shared collection to compare taste profiles.</p>';return;}
-    const w1=visibleShare(a.user_id)?.weights||null;
-    const w2=b?visibleShare(b.user_id)?.weights||null:null;
+    const w1=pweights(a.user_id);
+    const w2=b?pweights(b.user_id):null;
     const names=[a.display_name,b?.display_name||'Friend'];
-    const svg=radarSvg(w1,w2,names);const legend=`<div class="togetherLegend"><span><i style="background:#e4ae86"></i>${esc(names[0])}${w1?'':' · not sharing'}</span><span><i style="background:#87c1d3"></i>${esc(names[1])}${w2?'':' · not sharing'}</span></div>`;
+    const svg=radarSvg(w1,w2,names);const legend=`<div class="togetherLegend"><span><i style="background:#e4ae86"></i>${esc(names[0])}${w1?'':' · no profile yet'}</span><span><i style="background:#87c1d3"></i>${esc(names[1])}${w2?'':' · no profile yet'}</span></div>`;
     const rows=['psych','twist','dark'].map((key,i)=>{
       const label=['Disturbance','Mind-bending','Darkness'][i];
-      const left=w1?`${(100*w1[key]).toFixed(1)}%`:'Private',right=w2?`${(100*w2[key]).toFixed(1)}%`:'Private';
+      const left=w1?`${(100*w1[key]).toFixed(1)}%`:'Not available',right=w2?`${(100*w2[key]).toFixed(1)}%`:'Not available';
       return `<div class="togetherAxis"><span>${esc(label)}</span><strong>${esc(left)}</strong><span class="collabMuted">vs</span><strong>${esc(right)}</strong></div>`;
     }).join('');
-    const readiness=w1&&w2?`<p class="collabMuted">Both members opted in. These are relative preference weights, not film ratings. ${esc(a.display_name)}: ${visibleShare(a.user_id)?.rated_sample_size||0} scored titles; ${esc(b.display_name)}: ${visibleShare(b.user_id)?.rated_sample_size||0} scored titles.</p>`:'<p class="collabWarn">The radar becomes a complete two-person comparison after both people select “Share my Cortex.” No hidden weights are inferred.</p>';
+    const readiness=w1&&w2?`<p class="collabMuted">Both profiles are available. These are relative preference weights, not film ratings. ${esc(a.display_name)}: ${visibleShare(a.user_id)?.rated_sample_size||0} scored titles; ${esc(b.display_name)}: ${visibleShare(b.user_id)?.rated_sample_size||0} scored titles.</p>`:'<p class="collabWarn">The comparison appears when a second member has a saved Cortex. No missing weights are inferred.</p>';
     el.innerHTML=`<div class="togetherVisual">${svg}<div class="togetherAxisPanel">${legend}${rows}${readiness}</div></div>`;
   }
   function renderRatings(){
@@ -162,7 +160,7 @@ export async function mountTogether(client, user) {
     const gap=rows.length?rows.reduce((s,r)=>s+Math.abs(r.a-r.b),0)/rows.length:null;
     const overlap=gap===null?null:Math.round(clamp(100-10*gap,0,100));
     $('togetherCompatibility').textContent=overlap===null?'Awaiting two visible ratings':`${overlap}/100 taste agreement · ${rows.length} co-rated session${rows.length===1?'':'s'}${rows.length<5?' · early evidence':''}`;
-    if(!rows.length){el.innerHTML='<p class="collabMuted">Both viewers must confirm the same session, rate it and choose to share their session rating to build your taste-agreement chart.</p>';return;}
+    if(!rows.length){el.innerHTML='<p class="collabMuted">Both viewers must confirm and rate the same session to build your taste-agreement chart.</p>';return;}
     for(const row of rows.slice(0,12)){
       const card=document.createElement('div');card.className='togetherRatingRow';
       card.innerHTML=`<strong>${esc(titles().get(row.session.title_id)?.title||row.session.title_id)}</strong><div class="togetherRatingPair"><div class="collabMeta">${esc(people[0].display_name)} · ${row.a}/10</div><div class="togetherMeter"><i style="width:${row.a*10}%;background:#e4ae86"></i></div><div class="collabMeta">${esc(people[1].display_name)} · ${row.b}/10</div><div class="togetherMeter"><i style="width:${row.b*10}%;background:#87c1d3"></i></div></div>`;
@@ -171,7 +169,7 @@ export async function mountTogether(client, user) {
   }
   function renderRecommendations(){
     const out=$('collabGroupPicks');if(!out)return;
-    const people=selectedPeople();const w1=people[0]?visibleShare(people[0].user_id)?.weights:null;const w2=people[1]?visibleShare(people[1].user_id)?.weights:null;
+    const people=selectedPeople();const w1=people[0]?pweights(people[0].user_id):null;const w2=people[1]?pweights(people[1].user_id):null;
     const sample=pairs();const excluded=new Set([...state.items.map(i=>i.title_id),...state.sessions.map(s=>s.title_id)]);
     const available=catalog().filter(t=>!excluded.has(t.id)&&[t.psych,t.twist,t.dark].every(valid));
     let ranked;
@@ -181,7 +179,7 @@ export async function mountTogether(client, user) {
     }else ranked=available.sort((a,b)=>Number(b.score||0)-Number(a.score||0)).slice(0,5);
     out.replaceChildren();
     const notice=document.createElement('p');notice.className='collabMuted';
-    notice.textContent=w1&&w2?`Fairness-first dual-Cortex ranking: average predicted fit minus a disagreement penalty. ${sample.length>=5?`Modest feedback-based calibration from ${sample.length} co-rated sessions.`:`Provisional: ${sample.length}/5 jointly rated sessions for feedback calibration.`} Only voluntarily shared Cortex snapshots and session scores are used.`:'Editorial suggestions only. Both people must opt in to Cortex comparison before recommendations can become jointly personalized.';
+    notice.textContent=w1&&w2?`Fairness-first dual-Cortex ranking: average predicted fit minus a disagreement penalty. ${sample.length>=5?`Modest feedback-based calibration from ${sample.length} co-rated sessions.`:`Provisional: ${sample.length}/5 jointly rated sessions for feedback calibration.`} Only current collection members’ profiles and confirmed session scores are used.`:'Editorial suggestions only. Both members need a current Cortex profile for personalized joint recommendations.';
     out.append(notice);
     if(!ranked.length){const e=document.createElement('p');e.className='collabMuted';e.textContent='No other scored candidates are available.';out.append(e);}
     for(const t of ranked){const item=document.createElement('div');item.className='collabItem';
@@ -201,24 +199,19 @@ export async function mountTogether(client, user) {
   };
   $('togetherFeedbackClose').onclick=()=>$('togetherFeedbackDialog').close();
   $('togetherFeedbackForm').onsubmit=e=>{e.preventDefault();const session=state.sessions.find(s=>s.id===$('togetherSessionId').value);if(!session)return;
-    const confirmed=$('togetherWatched').checked,raw=$('togetherRating').value,rate=raw===''?null:Number(raw),thoughts=$('togetherThoughts').value.trim(),shared=$('togetherShareRating').checked;
+    const confirmed=$('togetherWatched').checked,raw=$('togetherRating').value,rate=raw===''?null:Number(raw),thoughts=$('togetherThoughts').value.trim(),shared=true;
     if(rate!==null&&(!valid(rate)||rate<0||rate>10)){status('Rating must be between 0 and 10.',true);return;}
     const previous=catalog().find(t=>t.id===session.title_id);
     if(confirmed&&previous?.status==='Watched'&&previous.userRating!=null&&rate!==null&&Math.abs(Number(previous.userRating)-rate)>0.001){
-      if(!confirm(`This will also update your existing private rating for ${previous.title} from ${previous.userRating} to ${rate}/10. Continue?`))return;
+      if(!confirm(`This will also update your existing personal rating for ${previous.title} from ${previous.userRating} to ${rate}/10. Continue?`))return;
     }
     run(async()=>{
       req(await client.from('fp_shared_watch_feedback').upsert({session_id:session.id,user_id:user.id,watched_confirmed:confirmed,personal_rating:confirmed?rate:null,thoughts:thoughts.slice(0,2500),share_with_group:shared,updated_at:new Date().toISOString()},{onConflict:'session_id,user_id'}),'Save session verdict');
       if(confirmed){window.FPApp?.recordJointWatch?.(session.title_id,rate,thoughts,session.watched_on);}
-      if(ownShare()?.is_shared){req(await client.from('fp_shared_cortex_optins').upsert(snapshot(),{onConflict:'collection_id,user_id'}),'Refresh Cortex snapshot');}
+      if(confirmed)await window.FPCloud?.flush?.();
       $('togetherFeedbackDialog').close();
-    },confirmed?'Your session verdict is saved; private viewing history sync is queued.':'Your session verdict is saved as unconfirmed.');
+    },confirmed?'Your session verdict is saved; account viewing history sync requested.':'Your session verdict is saved as unconfirmed.');
   };
-  $('togetherShareCortex').onclick=()=>run(async()=>{
-    if(ownShare()?.is_shared){req(await client.from('fp_shared_cortex_optins').update({is_shared:false,updated_at:new Date().toISOString()}).eq('collection_id',state.collectionId).eq('user_id',user.id),'Stop sharing Cortex');}
-    else req(await client.from('fp_shared_cortex_optins').upsert(snapshot(),{onConflict:'collection_id,user_id'}),'Share Cortex snapshot');
-  },ownShare()?.is_shared?'Cortex visibility updated.':'Cortex snapshot shared with members.');
-  $('togetherRefreshCortex').onclick=()=>run(async()=>req(await client.from('fp_shared_cortex_optins').upsert(snapshot(),{onConflict:'collection_id,user_id'}),'Update Cortex snapshot'),'Current Cortex snapshot refreshed.');
   $('togetherDate').value=new Date().toLocaleDateString('en-CA');
   return {load,render,getState:()=>state};
 }

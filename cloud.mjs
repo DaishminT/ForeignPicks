@@ -4,7 +4,7 @@ const PROJECT_URL = 'https://hefvtvzobcersixrootr.supabase.co';
 const PUBLISHABLE_KEY = 'sb_publishable_XgZVnEGEoGiluySAtXIUBQ_LhIQd3UJ';
 const SDK_URL = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/+esm';
 const $ = id => document.getElementById(id);
-const form = $('loginForm'), msg = $('gateMessage');
+const form = $('loginForm'), msg = $('gateMessage'), googleButton = $('googleLogin'), googleHelp = $('googleHelp');
 const notify = (value, error=false) => { $('syncStatus').textContent = value; $('syncStatus').classList.toggle('errorText', error); $('cloudRetry').hidden = !error; };
 const showGate = value => { $('loginGate').hidden = !value; $('fpApp').hidden = value; };
 let supabase, user, started = false, pending = null, busy = false, saveTimer = null, saved = new Map(), knownEvents = new Set();
@@ -122,6 +122,26 @@ async function launch(session){
   }
 }
 async function initialize(){
+  // Google OAuth does not send an email magic link and is not subject to the built-in SMTP rate limit.
+  // A one-time Google Cloud + Supabase provider configuration is required; never put a Google client secret in this client.
+  googleButton.addEventListener('click',async()=>{
+    googleButton.disabled=true;
+    msg.textContent='Connecting to Google…';msg.classList.remove('errorText');
+    try{
+      if(!supabase)throw new Error('Secure connection has not initialized.');
+      if(location.protocol!=='https:'&&location.hostname!=='localhost')throw new Error('Open Foreign Picks on its secure HTTPS website to sign in with Google.');
+      const redirectTo=location.origin+location.pathname;
+      const {error}=await supabase.auth.signInWithOAuth({
+        provider:'google',
+        options:{redirectTo,queryParams:{prompt:'select_account'}}
+      });
+      if(error)throw error;
+      msg.textContent='Redirecting to Google…';
+    }catch(e){
+      msg.textContent='Google sign-in could not start: '+String(e?.message||e)+'. If the provider is not enabled, complete the one-time Google Cloud and Supabase setup.';
+      msg.classList.add('errorText');
+    }finally{googleButton.disabled=false;}
+  });
   form.addEventListener('submit',async e=>{
     e.preventDefault();const email=$('emailInput').value.trim();$('loginSubmit').disabled=true;msg.textContent='Requesting a one-time link…';msg.classList.remove('errorText');
     try{
@@ -147,12 +167,24 @@ async function initialize(){
     const {createClient}=await import(SDK_URL);
     supabase=createClient(PROJECT_URL,PUBLISHABLE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
     cloudAvailable=true;
+    // Public Auth settings reveal whether the Google provider is configured, not any credentials.
+    void (async()=>{try{
+      const response=await fetch(PROJECT_URL+'/auth/v1/settings',{headers:{apikey:PUBLISHABLE_KEY}});
+      if(response.ok){
+        const settings=await response.json();
+        if(settings?.external?.google===false){
+          googleButton.disabled=true;
+          googleHelp.hidden=false;
+          googleHelp.textContent='Google sign-in is awaiting setup in Supabase → Authentication → Providers → Google. Email links still work after the hourly limit resets.';
+        }
+      }
+    }catch(_){/* Settings lookup is advisory; leave the Google button usable. */}})();
     supabase.auth.onAuthStateChange((event,session)=>{
       if(event==='SIGNED_IN'&&session&&!started)setTimeout(()=>launch(session),0);
       if(event==='SIGNED_OUT'){user=null;showGate(true);msg.textContent='Signed out.';}
     });
     const {data:{session},error}=await supabase.auth.getSession();if(error)throw error;
-    if(session){await launch(session)}else{showGate(true);msg.textContent='Enter your email to receive a secure sign-in link.';}
+    if(session){await launch(session)}else{showGate(true);msg.textContent='Choose Google or enter your email to sign in. Use the same email as your existing Foreign Picks account to keep your history.';}
   }catch(e){msg.textContent='Secure connection unavailable: '+e.message;msg.classList.add('errorText')}
 }
 initialize();

@@ -1,4 +1,4 @@
-/* Foreign Picks v1.5 — authenticated Supabase data adapter.
+/* Foreign Picks v1.6 — authenticated Supabase data adapter.
    ONLY the project's public/publishable key is embedded. Never embed a service role key. */
 const PROJECT_URL = 'https://hefvtvzobcersixrootr.supabase.co';
 const PUBLISHABLE_KEY = 'sb_publishable_XgZVnEGEoGiluySAtXIUBQ_LhIQd3UJ';
@@ -61,7 +61,7 @@ async function readCatalog() {
   const evolution=events.map(e=>{const base=e.feedback_snapshot;if(base&&typeof base==='object'&&base.time)return {...base,id:e.id};return {id:e.id,time:e.created_at,action:e.event_type,title:'Cortex',titleId:e.title_id,before:e.before_weights||{},after:e.after_weights||{},ratedSample:0,scoredSample:0,why:e.explanation||'',weightChanged:e.event_type==='weight_change'};}).reverse();
   knownEvents=new Set(events.map(x=>x.id));
   const baseline=JSON.parse($('seed').textContent);
-  return {...baseline,version:'1.5',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true};
+  return {...baseline,version:'1.6',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true};
 }
 const saveStatus = text => {notify(text,false); if($('storageNotice'))$('storageNotice').textContent=text;};
 async function flush() {

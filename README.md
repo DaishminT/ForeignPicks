@@ -1,45 +1,34 @@
-# Foreign Picks v1.5 — collaborative cinematic discovery
+# Foreign Picks v1.6 — Dual Cortex & Shared Cinema
 
-**First deploy target:** v1.5, superseding the unpublished v1.4. This application reuses the full v1.4 research dashboard and adds invitation-based collaboration without changing the original 29 imported titles or the private adaptive Bias Cortex.
+Production-oriented, mobile-friendly static dashboard for GitHub Pages, using Supabase for email sign-in and row-level-protected user data. This update preserves the existing 29-title research catalog and v1.5 cloud feedback.
 
-## What is implemented
+## New in v1.6
 
-- **Authenticated dashboard:** Supabase email magic-link sign-in, live 29-title research catalog, Letterboxd-first ratings, independently ranked **Mind-bending** and **Dark / disturbing** views, and original reviewed-discovery analysis.
-- **Private profile:** watch/not-watched checkboxes, /10 ratings, free-text notes, feature preferences, adaptive 40/35/25 Bias Cortex with cautious learning, restore-baseline control and private evolution history. Personal tables (`fp_user_entries`, `fp_cortex_state`, `fp_cortex_evolution`) remain scoped by the signed-in `auth.uid()`.
-- **Shared Library:** any signed-in member can create a collection; its creator is Owner. Only an Owner can create email-specific invitations assigning **Viewer** or **Editor**. Invitations expire in 14 days, and the invited person signs in with that verified email and accepts. Sending the website link is a *separate, manual action*; creating the database invite does **not** automatically send an email invitation.
-- **Roles:** Owner can invite, remove and change member roles and edit the shared watch queue. Editor can edit the queue and propose new titles. Viewer can browse the shared queue and share their own verdict voluntarily. All roles can set their own display nickname.
-- **Separate privacy:** members have individual watch states, ratings and Cortex learning. No private rating/note is exposed just because someone joins. Every **Share my verdict** action explicitly copies one watched title's rating/note into `fp_shared_verdicts`, visible to members; **Stop sharing** removes this copy but leaves the original private verdict untouched.
-- **Suggestions:** editors can submit as-yet-unresearched titles. Suggestions remain separate from verified catalog titles until the research process verifies them.
-- **Group suggestions:** the initial *Watch-together suggestions* display is **provisional**, ranked by existing editorial fit rather than an independently trained combined two-person Cortex. Future true group personalization requires sufficient explicitly shared ratings and a separate model.
+- **Watch Together:** A collection Owner or Editor records a viewing date, title and optional note once. Every collection member can separately open **My verdict** to confirm attendance, rate /10 and add notes. Confirming a joint session also updates that person's **private personal watch history** and queues private Cortex recalculation and cloud sync. Creating a session does NOT automatically mark other members watched.
+- **Independent ratings:** A session rating and note start **private**. A member must explicitly tick **Share this session rating and note** to allow the other member to see them. Members can reopen and change this choice. Existing v1.5 `Share my verdict` is a separate, explicit sharing mechanism for ratings on queued films.
+- **Opt-in radar chart:** Each member separately selects **Share my Cortex for comparison**. Only shared snapshots of psych/mind-bending/darkness weights, sample size and stage are displayed. Full personal history, rating notes, feature affinity and Cortex evolution events stay private. **Stop sharing** removes other members' access to the snapshot; **Refresh snapshot** updates it after other changes.
+- **Paired rating visualization:** A two-person comparison chart renders only those sessions in which both people confirmed, rated and *voluntarily shared* their verdicts. The `taste agreement` indicator is `100 – 10 × mean absolute rating gap`, and is explicitly provisional below five paired ratings; it is not a standardized personality diagnostic.
+- **Fairness-first shared ranking:** If and only if both share Cortex snapshots, scored catalog films not in the queue or joint-session history are ranked by `mean(two individually weighted fits) – 0.20 × |fit gap|`. Starting at five shared paired ratings, small evidence-shrunk feature-dependent corrections are added, bounded to ±5 points. Editorial ranking remains fallback if consent is absent. This is a cautious, explainable co-recommendation model, not an independently trained external neural network.
 
-## Security implementation
+## Existing v1.5 functionality retained
 
-Supabase private and shared tables enforce Row Level Security. The collaboration tables are `fp_shared_collections`, `fp_shared_members`, `fp_shared_invitations`, `fp_shared_items`, `fp_shared_verdicts`, `fp_shared_suggestions`. Elevated internal invitation/member-management procedures live in an unexposed `fp_internal` schema, with invoker wrappers for the authenticated API and explicit role / email-verification checks. Data never uses a secret or service-role key in the frontend; only the project's public **publishable** key.
+Email login, Letterboxd-led research ratings, original Foreign Picks editorial curation, one-person adaptive Cortex, private notes and watched history, voluntary shared verdicts, roles, invitations, shared queue, research suggestions and data export. No new Supabase project or paid infrastructure.
 
-An invitation alone does **not** create access; the friend must log in with the matching confirmed email and accept. A website link alone has no editing authorization. The research catalog can be read by signed-in users, while private user feedback cannot be read by other users.
+## Live schema (Supabase project `hefvtvzobcersixrootr`)
 
-The Supabase database was migrated **in place**; no new paid infrastructure was enabled. Source is deployable to GitHub Pages, subject to the user's repository and GitHub Pages configuration.
+Created with RLS enabled:
+- `public.fp_shared_watch_sessions`: one session per collection, film and date; members read, Owner/Editor create and remove.
+- `public.fp_shared_watch_feedback`: one feedback per session per user; self read/write; other collection members read **only when** `share_with_group = true`.
+- `public.fp_shared_cortex_optins`: share current Cortex weight snapshot; self write, other collection members read **only when** `is_shared = true`.
 
-## Files
+All three have explicit `authenticated` grants, RLS policies invoking the existing private `fp_internal.fp_has_role` membership function, and foreign keys to existing collection/title/auth tables. A public service-role key is never used.
 
-- `index.html`: restored original UI + Shared Library modal.
-- `app.js`: original research cards, watched controls, Bias Cortex.
-- `cloud.mjs`: sign-in, research loading, private feedback reads/writes.
-- `collab.mjs`: invitation, roles, shared queue, shared verdicts, suggestions.
-- `seed_catalog.json`: original research snapshot for backup, **not** account state.
-- `DEPLOY.md`: deployment and live acceptance testing.
-- `.nojekyll`: GitHub Pages static hosting setting.
+## Deployment
 
-## Important limits
+GitHub Pages: `https://daishmint.github.io/ForeignPicks/`, main branch root. Files: `index.html`, `app.js`, `cloud.mjs`, `collab.mjs`, `together.mjs`, `seed_catalog.json`, `.nojekyll`, `.gitignore`, documentation. Supabase Auth Site URL and Redirect URL should be the exact GitHub Pages URL.
 
-**No live website exists until a GitHub repository is created and deployed**, and real email login and friend acceptance must be verified after the Supabase Auth redirect URL is added. Browser integration tests use simulated Supabase sessions and do not create or overwrite any real user viewing history. The user's existing nightly research task is scheduled at 11:59 PM Toronto time, but its *actual scheduled database write* is not confirmed; a truly synchronized recurring discovery process requires an end-to-end scheduled write/read test. The dashboard loads research updates on sign-in or manual refresh, not by push notifications.
+## Acceptance tests and limits
 
-See `DEPLOY.md` for the next steps.
+A two-person simulated browser integration test passed collection creation, owner session creation, individual rating, private collection update, opt-in radar, friend-provided visible score, group ranking and opt-out. The database schema and RLS-enabled status were confirmed on the live project. The fully authenticated two-person flow has not yet been verified with two real accounts; such a test requires both users to accept a shared-collection invitation and opt in. No existing user feedback was modified in testing.
 
-## Sign-in troubleshooting (v1.5.1)
-
-- Do **not** open `index.html` directly as `file://` or a ChatGPT sandbox preview: ES module scripts can be blocked and Supabase email redirects cannot complete. Use a real HTTPS deployment.
-- Configure the exact deployed URL in Supabase **Auth → URL Configuration** for both Site URL and Redirect URLs.
-- Default Supabase SMTP delivers only to pre-authorized organization team email addresses. For a friend or a different email address, configure a transactional SMTP service; do not make your friend a Supabase organization administrator for email delivery.
-- Built-in email delivery has a low rate limit and is not recommended for a publicly shared application.
-- Check **Supabase → Logs → Auth** for `Email address not authorized`, rate-limit errors and HTTP requests.
+An email address added under Invite does not automatically receive an email invitation; send the site's URL separately. The existing 11:59 PM research automation has not been verified to persist discoveries into Supabase automatically. Auth email delivery for non-team users may require custom SMTP.

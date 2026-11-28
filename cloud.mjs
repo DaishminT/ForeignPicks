@@ -109,6 +109,8 @@ async function launch(session){
     window.FPCloudBoot={catalog:data};
     window.FPCloud={queueSave,reload:()=>location.reload(),flush};
     await import('./app.js');
+    try { const { mountTitleImport }=await import('./title_import.mjs'); mountTitleImport(supabase); }
+    catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} }
     try { const { mountCollaboration }=await import('./collab.mjs'); await mountCollaboration(supabase,user); }
     catch(collabError) { console.warn('Shared library could not initialize:',collabError); const b=$('openCollab'); if(b) {b.disabled=true;b.title='Collaboration currently unavailable: '+collabError.message;} }
     $('cloudLogout').onclick=async()=>{await flush();const {error}=await supabase.auth.signOut();if(error)notify('Sign-out failed: '+error.message,true);else location.reload()};
@@ -188,4 +190,3 @@ async function initialize(){
   }catch(e){msg.textContent='Secure connection unavailable: '+e.message;msg.classList.add('errorText')}
 }
 initialize();
-

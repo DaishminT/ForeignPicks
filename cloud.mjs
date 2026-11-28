@@ -111,7 +111,7 @@ async function launch(session){
     // Make the Add Title dialog available before the larger dashboard modules load.
     try { const { mountTitleImport }=await import('./title_import.mjs?v=164'); mountTitleImport(supabase); }
     catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} notify('Title search could not initialize: '+importError.message,true); }
-    await import('./app.js?v=164');
+    await import('./app.js?v=1701');
     try {const {mountAutoMetadata}=await import('./metadata.mjs?v=164');void mountAutoMetadata(supabase);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
     try { const { mountCollaboration }=await import('./collab.mjs?v=164'); await mountCollaboration(supabase,user); }
     catch(collabError) { console.warn('Shared library could not initialize:',collabError); const b=$('openCollab'); if(b) {b.disabled=true;b.title='Collaboration currently unavailable: '+collabError.message;} }

@@ -1,0 +1,8 @@
+# Foreign Picks v1.7 development handoff
+Date: 2026-11-28 Toronto. Status: release candidate, not stable.
+Repository: DaishminT/ForeignPicks main. Production: https://daishmint.github.io/ForeignPicks/. Supabase project hefvtvzobcersixrootr. Read AGENTS.md, BACKLOG.md, TEST_MATRIX.md, ARCHITECTURE.md before changes.
+Current source has content-aware polling, safe in-place replacement, strict research-run display, metadata progressive retry and RT ordering/count corrections. HTML/cloud cache revision 1703; collab revision 1702; tests/regression.test.mjs.
+Database independently checked: 36 titles, all 20 seeds; 36 nonempty sourced cached synopsis rows; 152 reviews; all reception URL/date fields present; 4 personal entries; 1 member. Manual audit ledger row mode manual, read-back true, 0 inserted, 10 existing titles updated, 29 review row operations. 0 verified nightly rows. Prior Chime, New Religion, The Devil's Bath reconciliation present; no exact title/year/type duplicates.
+Existing nightly automation 6b09ea5799888191b0c696fd180a7637 stays enabled at 11:59 PM America/Toronto; canonical ledger prompt updated. Do not conflate task completion with synced result.
+Outstanding: actual Pages production check, actual scheduled nightly write/read-back, signed-in browser regression and second member test, complete direct provenance and Canadian availability audit, future import review/buzz pipeline. Do not create fake historical nightly rows or overwrite user data.
+Local container has Node but DNS to production failed; connector V8 runtime assertions passed, Node checkout not available. Release remains blocked on genuine live tests. Continue without requesting unnecessary permission.

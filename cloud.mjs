@@ -61,7 +61,7 @@ async function readCatalog() {
   const evolution=events.map(e=>{const base=e.feedback_snapshot;if(base&&typeof base==='object'&&base.time)return {...base,id:e.id};return {id:e.id,time:e.created_at,action:e.event_type,title:'Cortex',titleId:e.title_id,before:e.before_weights||{},after:e.after_weights||{},ratedSample:0,scoredSample:0,why:e.explanation||'',weightChanged:e.event_type==='weight_change'};}).reverse();
   knownEvents=new Set(events.map(x=>x.id));
   const baseline=JSON.parse($('seed').textContent);
-  return {...baseline,version:'1.6.4',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true};
+  return {...baseline,version:'1.7',data,settings:{learningMode:cortexResult.data?.learning_mode||'adaptive'},evolutionLog:evolution,automated:false,cloudSync:true};
 }
 const saveStatus = text => {notify(text,false); if($('storageNotice'))$('storageNotice').textContent=text;};
 async function flush() {
@@ -120,7 +120,31 @@ async function launch(session){
     $('cloudRetry').onclick=()=>flush();
     saveStatus('Connected to Supabase · '+data.data.length+' titles');
     // Bring the catalog up to date on focus; avoid interrupting an open verdict modal.
-    document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy&&!pending&&(!document.querySelector('#detail')?.open))$('syncStatus').textContent='Connected · Refresh catalog for latest research'});
+    let catalogSignature = null, checking = false;
+    const stamp = document.createElement('span');
+    stamp.id = 'catalogLastChecked';
+    $('syncStatus').after(stamp);
+    const safe = () => !document.hidden && !busy && !pending && !document.querySelector('dialog[open]') && !document.querySelector('#detail')?.open && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
+    async function checkResearch() {
+      if(checking || !safe()) return;
+      checking = true;
+      try {
+        const results = await Promise.all(['fp_titles','fp_review_scores','fp_popularity_signals'].map(table=>supabase.from(table).select('*',{count:'exact',head:true})));
+        const latest = await supabase.from('fp_titles').select('updated_at').order('updated_at',{ascending:false}).limit(1);
+        const reviews = await supabase.from('fp_review_scores').select('created_at').order('created_at',{ascending:false}).limit(1);
+        const signals = await supabase.from('fp_popularity_signals').select('created_at').order('created_at',{ascending:false}).limit(1);
+        for(const result of [...results,latest,reviews,signals]) if(result.error) throw result.error;
+        const signature = JSON.stringify([results.map(r=>r.count),latest.data,reviews.data,signals.data]);
+        stamp.textContent = ' · Catalog checked '+new Date().toLocaleTimeString();
+        if(catalogSignature!==null && signature!==catalogSignature && safe()) { location.reload(); return; }
+        if(catalogSignature===null && results[0].count!==data.data.length && safe()) {location.reload();return;}
+        if(safe()) catalogSignature=signature;
+      } catch(e) { stamp.textContent=' · Catalog check failed; retrying automatically'; console.warn(e); }
+      finally { checking=false; }
+    }
+    void checkResearch();
+    setInterval(checkResearch,60000);
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden)void checkResearch();});
   }catch(e){
     started=false;showGate(true);msg.textContent='Cloud read failed: '+e.message;msg.classList.add('errorText');
   }

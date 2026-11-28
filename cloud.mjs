@@ -130,6 +130,7 @@ async function launch(session){
       checking = true;
       try {
         const results = await Promise.all(['fp_titles','fp_review_scores','fp_popularity_signals'].map(table=>supabase.from(table).select('*',{count:'exact',head:true})));
+        const run = await supabase.from('fp_research_runs').select('run_at,research_status,highlights').eq('research_status','synced').order('run_at',{ascending:false}).limit(1);
         const latest = await supabase.from('fp_titles').select('updated_at').order('updated_at',{ascending:false}).limit(1);
         const reviews = await supabase.from('fp_review_scores').select('created_at').order('created_at',{ascending:false}).limit(1);
         const signals = await supabase.from('fp_popularity_signals').select('created_at').order('created_at',{ascending:false}).limit(1);
@@ -138,6 +139,7 @@ async function launch(session){
         stamp.textContent = ' · Catalog checked '+new Date().toLocaleTimeString();
         if(latest.data?.[0]?.updated_at) stamp.textContent += ' · Latest title update '+new Date(latest.data[0].updated_at).toLocaleString();
         stamp.textContent += ' · '+results[0].count+' catalog titles';
+        if(!run.error && run.data?.[0]) { const last=run.data[0]; stamp.textContent += ' · Last research sync '+new Date(last.run_at).toLocaleString(); if(Number.isInteger(last.highlights?.inserted)) stamp.textContent += ' · '+last.highlights.inserted+' new discoveries'; } else { stamp.textContent += ' · No verified nightly sync recorded'; }
         if(catalogSignature!==null && signature!==catalogSignature && safe()) { location.reload(); return; }
         if(catalogSignature===null && results[0].count!==data.data.length && safe()) {location.reload();return;}
         if(safe()) catalogSignature=signature;

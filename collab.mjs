@@ -1,3 +1,4 @@
+import { mountTogether } from './together.mjs';
 /* Foreign Picks v1.5 — invitation-based collaboration.
    Only a publishable Supabase client is used. All authorization is enforced by Postgres RLS / checked RPCs.
    The owner's or member's private fp_user_entries and fp_cortex_* data are never queried for other users. */
@@ -36,7 +37,7 @@ export async function mountCollaboration(client, authUser) {
     state.members=requireOk(m,'Members');state.items=requireOk(it,'Queue');state.verdicts=requireOk(v,'Shared verdicts');state.suggestions=requireOk(s,'Suggestions');
     state.role=me()?.role||null;
   }
-  async function refresh(){await loadRoot();await loadSelected();render()}
+  async function refresh(){await loadRoot();await loadSelected();render();await window.FPTogether?.load({collectionId:state.selected,members:state.members,role:state.role,items:state.items})}
   const displayTime=t=>{try{return new Date(t).toLocaleDateString()}catch{return asText(t)}};
 
   function renderInvitations(){
@@ -127,7 +128,7 @@ export async function mountCollaboration(client, authUser) {
   $('openCollab').onclick=async()=>{$('collabDialog').showModal();message('Loading shared collections…');try{await refresh();message('Your private ratings are visible only to you unless explicitly shared.')}catch(e){message(e.message,true)}};
   $('collabClose').onclick=()=>$('collabDialog').close();
   $('collabRefresh').onclick=()=>act(async()=>{},'Shared library refreshed.');
-  $('collabChooser').onchange=async e=>{state.selected=e.target.value||null;message('Opening collection…');try{await loadSelected();render();message('Shared collection loaded.')}catch(err){message(err.message,true)}};
+  $('collabChooser').onchange=async e=>{state.selected=e.target.value||null;message('Opening collection…');try{await loadSelected();render();await window.FPTogether?.load({collectionId:state.selected,members:state.members,role:state.role,items:state.items});message('Shared collection loaded.')}catch(err){message(err.message,true)}};
   $('copyShareLink').onclick=async()=>{const url=location.origin+location.pathname;try{await navigator.clipboard.writeText(url);message('Website link copied. Your friend still needs an email invitation and sign-in.')}catch{prompt('Copy the site URL, then invite your friend by email:',url)}};
   $('collabCreateForm').onsubmit=e=>{e.preventDefault();const name=$('collabCreateName').value.trim();if(!name)return;act(async()=>{const r=await client.from('fp_shared_collections').insert({name,owner_user_id:user.id}).select('id').single();const data=requireOk(r,'Create collection');state.selected=data.id;},'Collection created; you are its Owner.');};
   $('collabInviteForm').onsubmit=e=>{e.preventDefault();const invited_email=$('collabEmail').value.trim().toLowerCase();const role=$('collabInviteRole').value;act(async()=>{requireOk(await client.from('fp_shared_invitations').insert({collection_id:state.selected,invited_email,role,invited_by:user.id}),'Create invitation');$('collabEmail').value='';},'Invitation saved. Send the website link to your friend; they must sign in with that email.');};
@@ -135,6 +136,6 @@ export async function mountCollaboration(client, authUser) {
   $('collabFind').oninput=()=>fillCatalogSelect();
   $('collabAddForm').onsubmit=e=>{e.preventDefault();const title_id=$('collabTitleSelect').value;if(!title_id)return;act(async()=>requireOk(await client.from('fp_shared_items').insert({collection_id:state.selected,title_id,added_by:user.id}),'Add to queue'),'Title added to shared queue.');};
   $('collabSuggestForm').onsubmit=e=>{e.preventDefault();const title=$('collabSuggestionTitle').value.trim(),v=$('collabSuggestionYear').value.trim();const media_type=$('collabSuggestionType').value,reason=$('collabSuggestionReason').value.trim();if(!title)return;act(async()=>{requireOk(await client.from('fp_shared_suggestions').insert({collection_id:state.selected,suggested_by:user.id,title,release_year:v?Number(v):null,media_type,reason}),'Submit suggestion');$('collabSuggestionTitle').value='';$('collabSuggestionYear').value='';$('collabSuggestionReason').value='';},'Suggestion queued for research; it is not yet a verified catalog title.');};
+  window.FPTogether=await mountTogether(client,user);
   window.FPCollab = {refresh,getState:()=>state};
 }
-

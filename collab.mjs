@@ -13,7 +13,7 @@ export async function mountCollaboration(client, authUser) {
   const requireOk = (r,context) => { if(r?.error) throw Error(context+': '+r.error.message); return r?.data ?? []; };
   const enabled = () => state.role === 'owner' || state.role === 'editor';
   const me = () => state.members.find(m => m.user_id===user.id);
-  const byId = new Map(catalog().map(r=>[r.id,r]));
+  const byId = {get:id=>catalog().find(r=>r.id===id)};
   const titleOf = id => byId.get(id)?.title || id;
   const metaOf = id => { const t=byId.get(id);return t ? `${t.year||'?'} · ${t.country||'Origin unknown'} · ${t.type||'Film'}`:'Catalog entry'; };
   const labelOf = uid => {const m=state.members.find(x=>x.user_id===uid);return m?m.display_name:('Member '+String(uid||'').slice(0,6));};

@@ -1,0 +1,51 @@
+name: v1.7 regression and production verification
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.js'
+      - '**.mjs'
+      - index.html
+      - '.github/workflows/v17-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Run Node regression tests
+        run: node --test tests/regression.test.mjs
+  production:
+    needs: regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Compare deployed public assets with this checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://daishmint.github.io/ForeignPicks
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          for attempt in 1 2 3 4 5 6; do
+            ok=true
+            for file in index.html cloud.mjs app.js collab.mjs together.mjs metadata.mjs title_import.mjs; do
+              if ! curl --fail --silent --show-error --location --max-time 15 "$base/$file?verify=$GITHUB_SHA-$attempt" -o "$tmp/$file"; then
+                ok=false
+              elif ! cmp -s "$file" "$tmp/$file"; then
+                echo "Production differs from checkout: $file"
+                ok=false
+              fi
+            done
+            if [ "$ok" = true ]; then
+              echo "Production asset bytes verified against $GITHUB_SHA"
+              exit 0
+            fi
+            if [ "$attempt" -lt 6 ]; then sleep 30; fi
+          done
+          echo "Production not verified for $GITHUB_SHA"
+          exit 1

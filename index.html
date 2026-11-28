@@ -58,7 +58,14 @@ dialog{color:var(--ink);background:#111517;border:1px solid #5b514b;border-radiu
 .gateCard h1{font:normal 41px Georgia,serif;margin:7px 0 10px}
 .gateCard p{color:#bec5c6}.gateCard input{width:100%;margin:7px 0 13px;background:#101517;color:white;padding:12px;border:1px solid #626b6d;border-radius:8px}
 .gateCard button,.cloudButton{background:#9c6b52;color:#fff;border:1px solid #ae806c;border-radius:8px;padding:10px 14px;cursor:pointer}
-.gateCard button{width:100%}.cloudBar{max-width:1500px;margin:auto;padding:10px max(3vw,15px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:#151b1d;border-bottom:1px solid #3a4548}
+.gateCard button{width:100%}
+.gateCard .googleButton{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:49px;margin:16px 0 12px;border:1px solid #d6dce0;border-radius:8px;background:#f9fafb;color:#172329;font-weight:700;box-shadow:0 2px 7px #0002}
+.gateCard .googleButton:hover:not(:disabled){background:#e8f0fe;border-color:#b5cafa}
+.gateCard .googleButton:disabled{opacity:.65;cursor:not-allowed}
+.googleButton .googleG{display:inline-flex;justify-content:center;align-items:center;width:24px;height:24px;background:#fff;border-radius:50%;font:bold 21px Arial,sans-serif;color:#4285f4}
+.gateDivider{display:flex;gap:12px;align-items:center;margin:14px 0;color:#abb8ba;font-size:12px}.gateDivider::before,.gateDivider::after{content:"";height:1px;background:#394349;flex:1}
+.gateCard .googleHelp{font-size:12px;line-height:1.5;color:#b9c6ca;margin:8px 0}.gateCard .googleHelp[hidden]{display:none}
+.cloudBar{max-width:1500px;margin:auto;padding:10px max(3vw,15px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:#151b1d;border-bottom:1px solid #3a4548}
 .cloudBar .cloudButton{font-size:12px;padding:7px 10px;background:#263137;border-color:#53626a}.cloudBar .cloudButton:focus-visible{outline:2px solid #eab595}
 #syncStatus{font-size:12px;color:#b1c6bf}.errorText{color:#ffb7a8!important}.gateMessage{min-height:25px;font-size:12px}
 @media(max-width:650px){.gateCard{padding:22px}.cloudBar{font-size:12px}}
@@ -103,7 +110,10 @@ dialog{color:var(--ink);background:#111517;border:1px solid #5b514b;border-radiu
 <body>
 <div id="loginGate"><div class="gateCard">
 <div class="kicker">FOREIGN PICKS / SECURE LIBRARY</div><h1>Welcome back.</h1>
-<p>Sign in with a one-time email link to access your private viewing history and adaptive Bias Cortex. No password required.</p>
+<p>Access your private viewing history and adaptive Bias Cortex. Continue securely with Google, or use a one-time email link.</p>
+<button id="googleLogin" type="button" class="googleButton"><span class="googleG" aria-hidden="true">G</span><span>Continue with Google</span></button>
+<p id="googleHelp" class="googleHelp" hidden></p>
+<div class="gateDivider" role="presentation">or continue with email</div>
 <form id="loginForm"><label for="emailInput">Your email address</label><input id="emailInput" type="email" autocomplete="email" required placeholder="you@example.com"/><button type="submit" id="loginSubmit">Email me a sign-in link</button></form>
 <p class="gateMessage" id="gateMessage" role="status">Initializing secure connection…</p>
 <p class="tiny">This app uses Supabase Auth. Your private ratings stay private unless you explicitly share them with a collection. The public client key is not a secret.</p>
@@ -2735,6 +2745,7 @@ window.addEventListener('DOMContentLoaded', () => {
   if (location.protocol === 'file:') {
     if (message) { message.textContent = 'This downloaded file cannot send sign-in email. Publish Foreign Picks on HTTPS (e.g., GitHub Pages), then set the exact URL in Supabase Auth → URL Configuration.'; message.classList.add('errorText'); }
     if (submit) { submit.disabled = true; submit.textContent = 'Website deployment required'; }
+    const google = document.getElementById('googleLogin'); if (google) { google.disabled = true; google.title = 'Google sign-in requires the deployed HTTPS website.'; }
     if (form) form.addEventListener('submit', event => event.preventDefault());
   }
 });

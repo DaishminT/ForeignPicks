@@ -10,3 +10,8 @@
 8. Verify five or more voluntarily shared paired ratings unlock cautious learned adjustment rather than an inflated precision claim.
 
 No testing should modify someone else's private `fp_user_entries` or `fp_cortex_state`. A locally mocked browser test is not a substitute for real Supabase two-account acceptance testing.
+
+
+### v1.6.1 Google OAuth activation
+
+The live code includes the Google button. The project owner must configure the Google Cloud OAuth client and enable the Google provider in Supabase. Use the exact callback and origin documented in README. No OAuth client secret belongs in this public repository. Until the provider is configured, email magic-link authentication remains the fallback.

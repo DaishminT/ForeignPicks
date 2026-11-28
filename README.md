@@ -55,3 +55,12 @@ After signing in, tap **+ Add Title** in the top toolbar. Search by an English/a
 Wikidata search/autofill is a public third-party browser request (CORS); availability depends on Wikimedia. Autopopulated fields include title, release year, format, country, language, original title, director, cast, runtime, genres and short sourced description *where supplied*. This is **not** a source of current Letterboxd/Rotten Tomatoes/IMDb scores, current streaming availability or personalized psychological intensity. Those values remain blank/unresearched until separately verified. No background research is triggered merely by importing a title. All user-facing imports require selection and confirmation.
 
 The Google OAuth sign-in configuration remains separate from the import feature.
+
+
+## Foreign Picks v1.6.3 — outside-catalog search repair
+
+The Add Title control initializes before the main dashboard, has a visible Search action, and accepts title plus year (such as **Hope 2026**). The search merges Wikimedia entity labels and Wikipedia disambiguation/film-year matches, then ranks the appropriate year first. An exact Wikidata Q-ID or full Wikidata URL provides a reliable fallback for ambiguous titles. On mobile browsers that block direct cross-origin Wikimedia requests, the authenticated `fp-title-metadata` Supabase Edge Function relays only read-only, allowlisted Wikimedia metadata endpoints. The function has JWT verification enabled; it does not accept arbitrary URLs or OAuth secrets. No commercial TMDB/IMDb API is required.
+
+Searching is **outside** the 29-title research pool; importing a selected Wikidata match saves a tagged, unreviewed shared research row and a private **Not Watched Yet** entry for the requesting user. A new work is not automatically scored for taste, reviews, buzz or streaming. The import RPC is unchanged, authenticated and rate-limited to 20 new entries per day.
+
+This feature depends on Wikimedia coverage/uptime. Search is not guaranteed to find every film, but now provides explicit errors and an exact-ID fallback rather than silently ignoring user input.

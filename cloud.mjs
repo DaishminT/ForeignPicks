@@ -136,6 +136,8 @@ async function launch(session){
         for(const result of [...results,latest,reviews,signals]) if(result.error) throw result.error;
         const signature = JSON.stringify([results.map(r=>r.count),latest.data,reviews.data,signals.data]);
         stamp.textContent = ' · Catalog checked '+new Date().toLocaleTimeString();
+        if(latest.data?.[0]?.updated_at) stamp.textContent += ' · Latest title update '+new Date(latest.data[0].updated_at).toLocaleString();
+        stamp.textContent += ' · '+results[0].count+' catalog titles';
         if(catalogSignature!==null && signature!==catalogSignature && safe()) { location.reload(); return; }
         if(catalogSignature===null && results[0].count!==data.data.length && safe()) {location.reload();return;}
         if(safe()) catalogSignature=signature;

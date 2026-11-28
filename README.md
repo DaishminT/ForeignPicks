@@ -36,12 +36,22 @@ An email address added under Invite does not automatically receive an email invi
 
 ## Google sign-in (v1.6.1)
 
-Foreign Picks now offers a Google OAuth button alongside email magic links. The Google provider must be enabled by the project owner; code alone cannot activate it.
+The sign-in screen supports Google OAuth using Supabase Auth. It is available after the project owner configures Google's OAuth provider; the website cannot turn on a disabled Supabase provider on its own.
 
-1. Open [Google Auth Platform](https://console.cloud.google.com/auth/overview), create/select a Cloud project and configure External audience (testing with the two users added as test users is sufficient for a private pilot).
-2. Create a **Web application** OAuth client. Authorized JavaScript origin: `https://daishmint.github.io` (no path). Authorized redirect URI: `https://hefvtvzobcersixrootr.supabase.co/auth/v1/callback` (Supabase callback, NOT the GitHub Pages path).
-3. In [Supabase Google provider settings](https://supabase.com/dashboard/project/hefvtvzobcersixrootr/auth/providers?provider=Google), enable Google and enter the Client ID and Secret in the secure Dashboard fields. **NEVER put the client secret in GitHub or chat.**
-4. Make sure [Supabase Auth URL Configuration](https://supabase.com/dashboard/project/hefvtvzobcersixrootr/auth/url-configuration) allows `https://daishmint.github.io/ForeignPicks/`.
-5. Test in Chrome, not an embedded/in-app browser. Use the **same verified Google email** as your existing Foreign Picks account to allow Supabase's automatic same-email identity linking; otherwise a different account might be created.
+1. In Google Cloud's [Auth Platform](https://console.cloud.google.com/auth/overview), set an External audience (test mode with both viewers as test users is sufficient for a two-person private pilot), add the `openid`, `userinfo.email`, and `userinfo.profile` scopes, and create a Web application OAuth client.
+2. Set Authorized JavaScript origins to `https://daishmint.github.io` (origin only, no path).
+3. Set Authorized redirect URI to `https://hefvtvzobcersixrootr.supabase.co/auth/v1/callback` (Supabase's callback URL, **not** the GitHub Pages page).
+4. In [Supabase Google provider settings](https://supabase.com/dashboard/project/hefvtvzobcersixrootr/auth/providers?provider=Google), enable Google and paste the Google Client ID and Client Secret into the secure admin form. **Never commit the secret or share it in chat.**
+5. Ensure [Supabase URL Configuration](https://supabase.com/dashboard/project/hefvtvzobcersixrootr/auth/url-configuration) includes `https://daishmint.github.io/ForeignPicks/` as a redirect.
+6. Open Foreign Picks in Chrome/your browser, not an in-app browser (which Google can block), and choose **Continue with Google** using the same verified email as your existing magic-link account; Supabase can automatically link verified same-email identities.
 
-The login screen automatically checks the public Supabase Auth provider status. When Google is disabled, it shows a setup reminder rather than redirecting to an unconfigured provider. Email login remains available as fallback.
+The Google button checks the Auth provider status and shows a setup note if Google is disabled. Existing email magic-link login remains available.
+
+
+## Foreign Picks v1.6.2 — Search & Add Title
+
+After signing in, tap **+ Add Title** in the top toolbar. Search by an English/alternate/original movie or series title, choose a Wikidata result, review/edit the sourced fields, and select **Add to My Collection**. The site imports the title into the shared canonical catalog as **Community import — unreviewed**, and adds it to the requesting user's **Not Watched Yet** list without changing anyone's ratings or watch history. Existing curated titles are reused rather than overwritten; a friend can subsequently add the imported title to the Shared Library watch queue. The API is a signed-in-only, 20-new-title-per-day Supabase RPC, and no service-role secret is exposed.
+
+Wikidata search/autofill is a public third-party browser request (CORS); availability depends on Wikimedia. Autopopulated fields include title, release year, format, country, language, original title, director, cast, runtime, genres and short sourced description *where supplied*. This is **not** a source of current Letterboxd/Rotten Tomatoes/IMDb scores, current streaming availability or personalized psychological intensity. Those values remain blank/unresearched until separately verified. No background research is triggered merely by importing a title. All user-facing imports require selection and confirmation.
+
+The Google OAuth sign-in configuration remains separate from the import feature.

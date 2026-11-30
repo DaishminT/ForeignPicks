@@ -7,7 +7,7 @@
 - Four initial Node regression groups passed. Expanded suite: 16 tests pass. Chromium: 12 desktop/mobile cases pass. Fixtures block unexpected external network and contain no live accounts.
 - Baseline production asset bytes matched all seven modules/HTML. [Regression run](https://github.com/DaishminT/ForeignPicks/actions/runs/46153982407) and [Pages deployment](https://github.com/DaishminT/ForeignPicks/actions/runs/46153980679) succeeded.
 - Initial browser test failures were test-harness issues (clock installed after intervals, hidden desktop selector on mobile, HTTPS-only Google control on 127.0.0.1); corrected harness and reran to 12/12. No failures suppressed.
-- Metadata function source imported from production v2 at `b17a487` to make rollback concrete. Version 4 deployed and exact source/JWT flag read back. Final metadata read-back comparison hardening encountered an MCP internal deployment error; verify current version before retrying.
+- Metadata function source imported from production v2 at `b17a487` to make rollback concrete. Version 4 deployed and exact source/JWT flag read back. Final metadata read-back hardening initially encountered MCP internal errors. Project/function-list reads then succeeded; bounded deployment retry produced v5. Exact deployed files and JWT=true were independently read back.
 - Deno 2.9.6 type check passed. Import reception parser tests verify canonical IDs, title/year agreement, correct original scales/populations, ambiguous/review rejection, bounded redirects, failed-source status, idempotent upserts and independent reads.
 
 ## Database and research evidence

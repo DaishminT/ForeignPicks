@@ -18,7 +18,7 @@
 | Canadian availability | Three dated JustWatch reports; provider rights not independently confirmed | PARTIAL |
 | RLS/import isolation | tests/rls-rollback.sql: outsider denied; co-member reads; other-owner INSERT/UPDATE denied; removal revokes reads; repeated import preserves verdict; all mutations rolled back | PASS (role simulation only) |
 | Security advisor | Existing leaked-password-protection warning; no reported RLS warnings | WARN |
-| Final function deployment | Version 4 deployed with JWT=true and exact source read-back; final metadata comparison hardening pending confirmation | PARTIAL |
+| Final function deployment | Version 5 deployed with JWT=true; all deployed source files equal checkout, including final metadata comparison hardening | PASS |
 | Scheduled nightly | Enabled existing schedule; latest occurrence recorded completed; zero verified nightly ledger rows | FAIL / OPEN |
 | Actual owner/member sessions | Owner agreed to run DEPLOY.md acceptance; no agent-owned real sessions | OPEN |
 

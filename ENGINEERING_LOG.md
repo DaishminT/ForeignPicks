@@ -40,3 +40,8 @@ The reception parser was exercised against actual retrieved RT/Metacritic HTML, 
 - Actual Chromium production login smoke at desktop/mobile sizes passed at `19:50:17Z`: cloud revision 1704, real CDN SDK, Google enabled, no page errors or horizontal overflow. See evidence/2026-11-30-production-browser.json. No authenticated account acceptance is implied.
 - Live public access retested at `19:49:13Z`; see evidence/2026-11-30-public-access.json. Function v6 source/JWT read-back verified. Feedback/Cortex digests still equal baseline; 4 entries, 7 evolution rows, 1 member, 1 collection, 36 titles and 152 reviews. Verified nightly count remains zero.
 - Release is deployed as v1.7 RC, not accepted stable. Owner/two-member checklist, genuine scheduled sync and unresolved direct source/provider/social coverage remain explicit gates. No v1.8 work started.
+
+## Visible version correction — 20:01 UTC
+
+- Owner reported v1.6.3 in the UI. A fresh production HTML fetch confirmed the hero label was hard-coded to v1.6.3 even though the deployed assets matched the v1.7 implementation. Prior byte checks proved delivery but missed this stale content.
+- Updated hero, footer and collaboration heading to v1.7 RC, matching the pending acceptance status. Existing desktop/mobile catalog browser cases passed (2/2); no database changes. Deployment must pass PR/main CI, Pages and served-byte verification before reporting this correction live.

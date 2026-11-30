@@ -19,3 +19,5 @@
 - Allowlisted direct rating extraction can support imports; it cannot manufacture independent social research or guarantee that three accessible platforms exist.
 
 - Validate reception parsers against real page structure: recommendation tiles contain other films’ scores. Restrict extraction to the unique main scorecard and test distracting scores.
+
+- Asset byte equality proves that the intended files were served, not that visible release labels are accurate. Inspect the hero, footer and dialog labels as part of release review.

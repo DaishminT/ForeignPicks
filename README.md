@@ -1,11 +1,11 @@
-# Foreign Picks v1.6.4 — Research enrichment & automatic shared visibility
+# Foreign Picks v1.7 — Research Synchronization
 
 Mobile-friendly GitHub Pages dashboard backed by Supabase Auth and row-level security. Existing catalog, IDs, and personal feedback are retained.
 
-## v1.6.4 behavior
+## Current behavior
 - Title imports use Wikidata lookup and initiate authenticated metadata enrichment immediately after import. Existing catalog rows load cached source-linked synopses and metadata. Unavailable or ambiguous data remains explicitly unverified.
 - Research metadata is stored in `fp_title_enrichment`. The JWT-protected `fp-research-enrich` function preserves existing sourced synopses; partial results can be enriched without discarding prior evidence.
-- Reviews list Letterboxd first, separate Rotten Tomatoes critic and audience percentages, and show source links, method and checked date. Cached aggregator mirrors are identified as such, not direct fresh ratings. Rating counts are reach proxies, not audience totals or social buzz.
+- Imports attempt identity-linked direct Letterboxd, Rotten Tomatoes and Metacritic reception, with explicit source failures and read-back. Reviews list Letterboxd first, separate Rotten Tomatoes critic and audience percentages, and show source links, method and checked date. Cached aggregator mirrors are identified as such, not direct fresh ratings. Rating counts are reach proxies, not audience totals or social buzz.
 - Provisional synopsis-based intensity and compatibility estimates are labeled and excluded from core Cortex training. Unavailable fields remain unverified; no fabricated critic scores, streaming rights or social counts.
 - Sharing is automatic between authenticated current members of the same collection. Members can see each other's saved viewing status, ratings, thoughts, and Cortex information. Only the record owner can edit personal feedback. Unrelated accounts and anonymous visitors have no access to those personal records.
 - Watch Together records a session once, then each member confirms attendance and submits their own verdict. Session creation does not mark others watched. Member comparison uses independent Cortex profiles; the shared recommendation is a fairness-aware combination, not a new independently trained model.
@@ -29,4 +29,9 @@ The sign-in screen supports Google OAuth using Supabase Auth. It is available af
 5. Ensure [Supabase URL Configuration](https://supabase.com/dashboard/project/hefvtvzobcersixrootr/auth/url-configuration) includes `https://daishmint.github.io/ForeignPicks/` as a redirect.
 6. Open Foreign Picks in Chrome/your browser, not an in-app browser (which Google can block), and choose **Continue with Google** using the same verified email as your existing magic-link account; Supabase can automatically link verified same-email identities.
 
-The Google button checks the Auth provider status and shows a setup note if Google is disabled. Existing email magic-link login remains available.
+Google and email providers were confirmed enabled on 2026-11-30; real-account delivery/sign-in acceptance remains open. The Google button checks provider status and shows a setup note if disabled. Existing email magic-link login remains available.
+
+
+## Engineering
+
+Use Node 24. `npm ci && npm test` runs the regression suite; install Chromium with `npx playwright install chromium`, then `npm run test:browser` runs desktop/mobile fixtures. See DEPLOY.md for production verification, rollback and the owner acceptance checklist. ENGINEERING_LOG.md records evidence and unresolved release gates. This is still a release candidate.

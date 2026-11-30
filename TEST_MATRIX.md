@@ -1,19 +1,25 @@
-# v1.7 test matrix — 2026-11-28
-| Gate | Evidence | Status |
+# v1.7 test matrix — 2026-11-30
+
+| Gate | Actual evidence | Status |
 |---|---|---|
-| Historical commits | All six fetched by SHA | PASS |
-| JS syntax | Six current modules parsed in executable V8 isolate, stripping ESM declarations for syntax parse | PASS (isolate) |
-| App runtime | 10 synthetic DOM assertions: boot, joint rating, core baseline, new/existing title refresh, personal feedback/history, enrichment, provisional exclusion, baseline reset | PASS (mock DOM) |
-| Sync helpers | 11 executable assertions: rating and synopsis content updates, stable canonical key order, manual/empty/invalid/valid ledger, pagination 1101 rows, RT order/dedup/count, third-platform export helper | PASS (mock data) |
-| Database integrity | 36 titles incl. 20 original, 36 nonempty sourced cached summaries, 152 rating records with source/date, no exact title/year/type duplicates, 0 legacy RT aliases | PASS (coverage, not complete source revalidation) |
-| Manual research ledger | manual:2026-11-28:v17-reception-metadata-audit, mode manual, read-back; 0 new titles, 10 titles updated, 29 review rows written incl 7 normalized aliases | PASS (manual) |
-| Research permissions | authenticated SELECT; anon SELECT denied; authenticated INSERT denied | PASS |
-| SQL role isolation | Simulated outsider 0 personal/Cortex/evolution/collections/members, could read ledger; simulated owner 4 entries/1 Cortex/1 collection | PASS (read-only role simulation) |
-| RLS write isolation | Self-only insert/update policies inspected; real two-user attempted writes not performed | PARTIAL |
-| Supabase advisor | Existing leaked password protection disabled warning | WARN |
-| Scheduled nightly data write | Last known scheduled run executed, but 0 verified nightly ledger rows | FAIL / OPEN |
-| Production asset response | Web fetch failed; container DNS/network blocked | UNVERIFIED |
-| Real sign-in / refresh / import / export / mobile | No authenticated browser environment | UNVERIFIED |
-| Real two-member access/session tests | Only one member confirmed | UNVERIFIED |
-| Node checkout test suite | tests/regression.test.mjs committed; actual remote checkout unavailable here | UNVERIFIED |
-Run from a network-enabled checkout: node --test tests/regression.test.mjs. Verify production URL and compare asset versions. Use genuine owner/friend test accounts, not invented live data. Before declaring stable, observe the next real scheduled run and independently query its ledger and changed rows.
+| Development environment | Local clone of main 8514a4d; Node v24.22.3, Chromium; dependencies locked | PASS |
+| Existing regression | Four original Node groups passed before edits | PASS |
+| Expanded Node suite | `npm test`: 16 passing tests, including import validation, metadata completeness, source identity/scale/ambiguity, reception idempotency/read-back, strict ledger, availability labels | PASS |
+| Browser regression | `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/usr/bin/chromium npm run test:browser`: 12 cases, desktop 1440x1000 and mobile 390x844 | PASS (fixtures) |
+| Browser coverage | Actual HTML/JS: rendering, metadata, ratings, layout overflow, sign-out, polling deferral during unsaved verdict, preserved feedback/history, failed save/retry, JSON/CSV, exact-ID title import, sign-in errors | PASS (fixtures) |
+| Edge Function type check | Deno 2.9.6 `check --node-modules-dir=auto index.ts` | PASS |
+| Original production assets | Seven public application assets equal main 8514a4d byte-for-byte; Actions runs 46153982407 and 46153980679 successful | PASS |
+| Updated Pages release | Pending merge and new byte comparison | OPEN |
+| Live signed-out browser | Production login gate renders, Google enabled, no page errors, actual CDN SDK loaded | PASS |
+| Live public access | Auth settings HTTP 200; Google/email enabled; seven anonymous table reads HTTP 401; function without session HTTP 401 at 12:22 UTC | PASS |
+| Data preservation | 36 titles, 152 reviews, 4 entries, 7 evolution events, 1 collection/member; personal and Cortex hashes unchanged | PASS |
+| Manual research write/read-back | manual:2026-11-30:v17-release-evidence at 12:14:52 UTC; 22 review, 5 metadata and 3 availability rows independently read back | PASS (manual) |
+| Research source coverage | 23/55 URLs retrieved; 32 returned 403/429. Only explicitly parsed/checked values updated. Four additional direct Letterboxd pages blocked | PARTIAL |
+| Canadian availability | Three dated JustWatch reports; provider rights not independently confirmed | PARTIAL |
+| RLS/import isolation | tests/rls-rollback.sql: outsider denied; co-member reads; other-owner INSERT/UPDATE denied; removal revokes reads; repeated import preserves verdict; all mutations rolled back | PASS (role simulation only) |
+| Security advisor | Existing leaked-password-protection warning; no reported RLS warnings | WARN |
+| Final function deployment | Version 6 deployed with JWT=true; all deployed source files equal checkout, including final metadata comparison hardening | PASS |
+| Scheduled nightly | Enabled existing schedule; latest occurrence recorded completed; zero verified nightly ledger rows | FAIL / OPEN |
+| Actual owner/member sessions | Owner agreed to run DEPLOY.md acceptance; no agent-owned real sessions | OPEN |
+
+Fixture and SQL-role tests do not prove actual authentication, email delivery, two-account UI behavior, or a scheduled run. Release remains a candidate.

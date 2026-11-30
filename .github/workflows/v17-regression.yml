@@ -7,45 +7,50 @@ on:
       - '**.mjs'
       - index.html
       - '.github/workflows/v17-regression.yml'
+      - 'package*.json'
+      - 'supabase/**'
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   regression:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
       - name: Run Node regression tests
-        run: node --test tests/regression.test.mjs
+        run: npm test
+      - run: npx playwright install --with-deps chromium
+      - name: Browser regressions (isolated fixtures, desktop and mobile)
+        run: npm run test:browser
   production:
+    if: github.event_name != 'pull_request'
     needs: regression
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
       - name: Compare deployed public assets with this checkout
         shell: bash
         run: |
           set -euo pipefail
-          base=https://daishmint.github.io/ForeignPicks
-          tmp=$(mktemp -d)
-          trap 'rm -rf "$tmp"' EXIT
           for attempt in 1 2 3 4 5 6; do
-            ok=true
-            for file in index.html cloud.mjs app.js collab.mjs together.mjs metadata.mjs title_import.mjs; do
-              if ! curl --fail --silent --show-error --location --max-time 15 "$base/$file?verify=$GITHUB_SHA-$attempt" -o "$tmp/$file"; then
-                ok=false
-              elif ! cmp -s "$file" "$tmp/$file"; then
-                echo "Production differs from checkout: $file"
-                ok=false
-              fi
-            done
-            if [ "$ok" = true ]; then
-              echo "Production asset bytes verified against $GITHUB_SHA"
+            if node scripts/verify-production.mjs; then
               exit 0
             fi
             if [ "$attempt" -lt 6 ]; then sleep 30; fi
           done
           echo "Production not verified for $GITHUB_SHA"
           exit 1
+      - name: Verify anonymous access boundaries
+        run: node scripts/verify-public-access.mjs

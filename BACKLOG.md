@@ -1,23 +1,35 @@
-# Prioritized engineering backlog — 2026-11-28
-## P0 release gates still open
-- [ ] Confirm production GitHub Pages serves the actual latest asset revisions, not just repository main.
-- [ ] Observe a genuine scheduled nightly research run with canonical ledger mode=nightly, readback_verified=true and accurate counts. Manual audit is NOT a nightly run.
-- [ ] Test actual signed-in browser: Google/email authentication, automatic refresh during a real DB change, open feedback/unsaved changes, add/import, exports, watch history and mobile layout.
-- [ ] Test real second member: read each other's verdicts/Cortex, neither can edit other's records; unrelated account denied; invitation and joint session regression.
-- [ ] Run repository Node regression suite in actual checkout/CI; JS isolate tests passed, local network checkout blocked.
-## P0 implementation completed
-- [x] First-poll and in-place change detection, including review/popularity/enrichment.
-- [x] Safe in-place catalog refresh preserving personal verdicts, history and mode; defer while forms/dialogs or pending writes are active.
-- [x] Read-run ledger permissions; strict verified-nightly contract with inserted count and actual read-back timestamp.
-- [x] Cache versions for changed JS modules and HTML; source checks completed, production propagation unverified.
-- [x] Three previous discoveries found and historical reconciliation confirmed, no duplicate title/year/type group.
-- [x] Simulated outsider and existing owner read-policy tests, anonymous grants restricted.
-## P1
-- [x] Audit metadata/reception coverage across all 36 titles; repair Chime synopsis; 152 rating rows, source URL/date present, normalize legacy RT aliases.
-- [ ] Independently revalidate older reception/metadata source URLs and values; do not treat URL presence as validation. Complete 3+ independent platforms where available; Letterboxd priority. Distinguish cached mirror from direct.
-- [ ] Automatic independently verified reviews/buzz for newly imported films; Wikipedia/Wikidata metadata only does not supply external review or social evidence.
-- [ ] Validate Canadian streaming with dated region-specific provider evidence; older snapshots not current availability.
-- [ ] Improve per-title metadata coverage beyond synopsis; provisional editorial scores must not train core Cortex.
+# Prioritized engineering backlog — 2026-11-30
+
+## P0 release gates
+- [x] Functioning checkout and local Node regression suite (16 tests).
+- [x] Automated Chromium regression suite (12 cases at desktop/mobile sizes); isolated API fixtures.
+- [x] Original production main `8514a4d` served identical application bytes; Actions regression and Pages deployment successful.
+- [ ] Publish current branch, pass PR CI, merge and independently verify updated Pages bytes/versioned URLs.
+- [x] Final metadata/reception function v6 deployed; exact source and JWT=true read back.
+- [ ] Observe a genuine scheduled nightly research write/read-back and canonical ledger. Completed automation status is insufficient; zero verified nightly rows at audit.
+- [ ] Owner + second member real browser acceptance, including sign-in, import, automatic refresh during real DB change, unsaved feedback, exports, invitation, independent verdicts/Cortex and Watch Together. Owner agreed; see DEPLOY.md.
+- [ ] Real unrelated-account isolation acceptance. Rollback-only SQL role tests passed; not a substitute for actual sessions.
+
+## P0 implementation and preservation
+- [x] Existing content-aware refresh/pagination and safe-dialog guards verified in browser fixtures.
+- [x] Feedback imports validate before mutation, preserve research/history, and append a truthful import event.
+- [x] Strict nightly counts and separate manual status.
+- [x] Newer enrichment updates earlier cache-derived fields; stale replies rejected.
+- [x] Original title IDs, personal data and Cortex preserved; counts/hashes verified.
+- [x] Public anonymous REST access denied; JWT-required function returns 401 without session. No RLS/schema changes.
+- [x] Rollback-only role simulation: outsider denied, member reads allowed, cross-owner writes denied, removal revokes access, repeated import preserves verdict.
+
+## P1 research and imports
+- [x] Implement direct identity-linked Letterboxd/RT/Metacritic reception attempts after import, with bounded downloads, explicit source failures, original scales, idempotent writes and read-back. Authenticated production execution remains part of the owner gate.
+- [x] Improve metadata completeness policy beyond synopsis; preserve sourced summaries and fill missing fields.
+- [x] Manual source revalidation: 22 review rows across 12 titles; five metadata records improved; Chime MUBI scale corrected.
+- [ ] Complete source revalidation across all titles, especially direct Letterboxd and three independent platforms where available. 32/55 existing source URLs blocked by 403/429; four direct Letterboxd pages also blocked. URL presence is not verification.
+- [ ] Independently source social/buzz evidence for imports via genuine nightly research. Automatic rating extraction does not establish social research.
+- [ ] Complete metadata fields still absent; missing/unavailable values remain unknown.
+- [ ] Verify Canadian providers directly; three dated JustWatch reports added, labeled as aggregator reports. Historical availability is explicitly not current confirmation.
+
 ## P2
-- [ ] Mobile/browser performance, accessibility and import reliability against actual accounts.
-- [ ] Improve sync efficiency and error recovery at scale. Preserve stable IDs and all personal/shared data.
+- [ ] Authenticated mobile/performance/accessibility follow-up after owner acceptance.
+- [ ] Scale snapshot synchronization only when measurements justify changes.
+
+v1.8 remains blocked until release-critical v1.7 acceptance is resolved.

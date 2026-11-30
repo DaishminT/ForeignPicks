@@ -1,0 +1,639 @@
+{
+  "checked_on": "2026-11-30",
+  "mode": "manual",
+  "limitations": "HTTP success alone is not score validation. 32 of 55 existing URLs returned 403/429. Four additional direct Letterboxd title pages returned 403; search verified identity but did not expose aggregate scores. No unavailable score was invented. Canadian listings are aggregator reports, not independently confirmed provider rights.",
+  "source_responses": [
+    {
+      "url": "https://en.chinaculture.org/2020-09/27/content_1484700.htm",
+      "status": 200,
+      "final_url": "https://en.chinaculture.org/2020-09/27/content_1484700.htm",
+      "bytes": 18753
+    },
+    {
+      "url": "https://mdblist.com/movie/1exl-memoir-of-a-murderer",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/1h9j-forgotten",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/1hd0-satan-s-slaves?cache=1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/20r-the-host",
+      "status": 200,
+      "final_url": "https://mdblist.com/movie/20r-the-host",
+      "bytes": 209164
+    },
+    {
+      "url": "https://mdblist.com/movie/2dr-the-wailing",
+      "status": 200,
+      "final_url": "https://mdblist.com/movie/2dr-the-wailing",
+      "bytes": 220297
+    },
+    {
+      "url": "https://mdblist.com/movie/2vbj0-the-devil-s-bath",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/2w9ez-sleep",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/2xy-sympathy-for-mr-vengeance",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/2ygqn-hope",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/31s-a-tale-of-two-sisters",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/34c-the-chaser",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/3l4-mother",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/3nzfk-colony",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/3vl5v-no-other-choice",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/4qx-the-vanishing",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/4r8-new-world?cache=1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/6ge-bedevilled",
+      "status": 200,
+      "final_url": "https://mdblist.com/movie/6ge-bedevilled",
+      "bytes": 183114
+    },
+    {
+      "url": "https://mdblist.com/movie/7fs-cure",
+      "status": 200,
+      "final_url": "https://mdblist.com/movie/7fs-cure",
+      "bytes": 205122
+    },
+    {
+      "url": "https://mdblist.com/movie/a9w-moebius?cache=1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/ih0-the-truth-beneath",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/keai-decision-to-leave",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/movie/keb0-the-medium",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/show/1l5we-beyond-evil",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/show/2tvpy-gannibal?cache=1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/show/2w04m-the-king-of-pigs?cache=1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/show/8ezv-the-bad-kids",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/show/8otu-strangers-from-hell/season/1?cache=1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/show/j3bj-the-long-night",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://mdblist.com/show/jsgm-the-night-of",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://moviesranking.com/film/tt1590089-confessions-2010",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://moviesranking.com/film/tt27802490-exhuma-2024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://mubi.com/en/in/films/chime",
+      "status": 200,
+      "final_url": "https://mubi.com/en/in/films/chime",
+      "bytes": 135351
+    },
+    {
+      "url": "https://thehorrormovietracker.com/movie/572468",
+      "status": 200,
+      "final_url": "https://thehorrormovietracker.com/movie/572468",
+      "bytes": 59415
+    },
+    {
+      "url": "https://www.imdb.com/title/tt11298328",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt1590089/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt19818310/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt22187798/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt30516366/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.iqiyi.com/common/20201029/21c4f8f88316bf40.html",
+      "status": 200,
+      "final_url": "https://www.iqiyi.com/common/20201029/21c4f8f88316bf40.html",
+      "bytes": 55688
+    },
+    {
+      "url": "https://www.justwatch.com/ca/movie/new-religion",
+      "status": 200,
+      "final_url": "https://www.justwatch.com/ca/movie/new-religion",
+      "bytes": 693028
+    },
+    {
+      "url": "https://www.justwatch.com/ca/movie/pieta-2012",
+      "status": 200,
+      "final_url": "https://www.justwatch.com/ca/movie/pieta-2012",
+      "bytes": 627408
+    },
+    {
+      "url": "https://www.justwatch.com/ca/movie/the-yellow-sea",
+      "status": 200,
+      "final_url": "https://www.justwatch.com/ca/movie/the-yellow-sea",
+      "bytes": 652915
+    },
+    {
+      "url": "https://www.metacritic.com/tv/the-night-of/",
+      "status": 200,
+      "final_url": "https://www.metacritic.com/tv/the-night-of/",
+      "bytes": 611414
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/confessions_2010",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/confessions_2010",
+      "bytes": 201108
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/impetigore",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/impetigore",
+      "bytes": 231112
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/new_religion",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/new_religion",
+      "bytes": 199152
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/pieta_2013",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/pieta_2013",
+      "bytes": 224874
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/satans_slaves",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/satans_slaves",
+      "bytes": 230472
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/the_devils_bath",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/the_devils_bath",
+      "bytes": 242344
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/the_vanishing",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/the_vanishing",
+      "bytes": 214617
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/the_wailing",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/the_wailing",
+      "bytes": 218507
+    },
+    {
+      "url": "https://www.rottentomatoes.com/m/the_yellow_sea",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/m/the_yellow_sea",
+      "bytes": 227531
+    },
+    {
+      "url": "https://www.rottentomatoes.com/tv/gannibal",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/tv/gannibal",
+      "bytes": 156869
+    },
+    {
+      "url": "https://www.rottentomatoes.com/tv/the_night_of",
+      "status": 200,
+      "final_url": "https://www.rottentomatoes.com/tv/the_night_of",
+      "bytes": 155696
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "film-chime-2024",
+      "platform": "MUBI",
+      "metric": "overall",
+      "display_value": "3.4/5",
+      "source_url": "https://mubi.com/en/in/films/chime",
+      "checked_on": "2026-11-30",
+      "source_method": "MUBI direct page structured aggregate",
+      "review_count": "298 ratings",
+      "source_notes": "Original /5 scale from matching Chime (2024) page. India page is reception evidence only, not Canadian availability.",
+      "previous_value": "6.9/10"
+    },
+    {
+      "title_id": "mini-nightof-2016",
+      "platform": "Metacritic",
+      "metric": "overall",
+      "source_url": "https://www.metacritic.com/tv/the-night-of/",
+      "display_value": "90/100",
+      "checked_on": "2026-11-30",
+      "source_method": "Metacritic direct page Metascore",
+      "review_count": "40 critic reviews",
+      "source_notes": "Matching The Night Of (2016) structured aggregate; not user score.",
+      "previous_value": "90/100"
+    },
+    {
+      "title_id": "film-confessions-2010",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "81%",
+      "source_url": "https://www.rottentomatoes.com/m/confessions_2010",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "16 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "81%"
+    },
+    {
+      "title_id": "film-confessions-2010",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "88%",
+      "source_url": "https://www.rottentomatoes.com/m/confessions_2010",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "88%"
+    },
+    {
+      "title_id": "wikidata-Q65212218",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "92%",
+      "source_url": "https://www.rottentomatoes.com/m/impetigore",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "38 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "92%"
+    },
+    {
+      "title_id": "wikidata-Q65212218",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "80%",
+      "source_url": "https://www.rottentomatoes.com/m/impetigore",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "80%"
+    },
+    {
+      "title_id": "film-new-religion-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "89%",
+      "source_url": "https://www.rottentomatoes.com/m/new_religion",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "9 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "89%"
+    },
+    {
+      "title_id": "seed-18",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "73%",
+      "source_url": "https://www.rottentomatoes.com/m/pieta_2013",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "55 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "73%"
+    },
+    {
+      "title_id": "seed-18",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "72%",
+      "source_url": "https://www.rottentomatoes.com/m/pieta_2013",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "72%"
+    },
+    {
+      "title_id": "wikidata-Q41850450",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "91%",
+      "source_url": "https://www.rottentomatoes.com/m/satans_slaves",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "23 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "91%"
+    },
+    {
+      "title_id": "wikidata-Q41850450",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "80%",
+      "source_url": "https://www.rottentomatoes.com/m/satans_slaves",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "80%"
+    },
+    {
+      "title_id": "film-the-devils-bath-2024",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "91%",
+      "source_url": "https://www.rottentomatoes.com/m/the_devils_bath",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "77 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "91%"
+    },
+    {
+      "title_id": "film-the-devils-bath-2024",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "62%",
+      "source_url": "https://www.rottentomatoes.com/m/the_devils_bath",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "62%"
+    },
+    {
+      "title_id": "film-spoorloos-1988",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "96%",
+      "source_url": "https://www.rottentomatoes.com/m/the_vanishing",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "48 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "96%"
+    },
+    {
+      "title_id": "film-spoorloos-1988",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "88%",
+      "source_url": "https://www.rottentomatoes.com/m/the_vanishing",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "88%"
+    },
+    {
+      "title_id": "wikidata-Q22972803",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "99%",
+      "source_url": "https://www.rottentomatoes.com/m/the_wailing",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "87 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "99%"
+    },
+    {
+      "title_id": "wikidata-Q22972803",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "81%",
+      "source_url": "https://www.rottentomatoes.com/m/the_wailing",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "81%"
+    },
+    {
+      "title_id": "seed-05",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "88%",
+      "source_url": "https://www.rottentomatoes.com/m/the_yellow_sea",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "24 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "88%"
+    },
+    {
+      "title_id": "seed-05",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "78%",
+      "source_url": "https://www.rottentomatoes.com/m/the_yellow_sea",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "78%"
+    },
+    {
+      "title_id": "series-gannibal-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "86%",
+      "source_url": "https://www.rottentomatoes.com/tv/gannibal",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "86%"
+    },
+    {
+      "title_id": "mini-nightof-2016",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "94%",
+      "source_url": "https://www.rottentomatoes.com/tv/the_night_of",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": "88 critic reviews",
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "94%"
+    },
+    {
+      "title_id": "mini-nightof-2016",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "93%",
+      "source_url": "https://www.rottentomatoes.com/tv/the_night_of",
+      "checked_on": "2026-11-30",
+      "source_method": "Rotten Tomatoes direct page scorecard",
+      "review_count": null,
+      "source_notes": "Retrieved page snapshot; critic and audience populations kept separate. Upstream freshness beyond retrieval is not guaranteed.",
+      "previous_value": "93%"
+    }
+  ],
+  "metadata": [
+    {
+      "title_id": "wikidata-Q65212218",
+      "metadata": {
+        "runtime": "106 min"
+      },
+      "sources": [
+        {
+          "name": "Horror Movie Tracker metadata mirror",
+          "url": "https://thehorrormovietracker.com/movie/572468",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title_id": "film-new-religion-2022",
+      "metadata": {
+        "cast": "Kaho Seto, Satoshi Oka, Ryuseigun Saionji, Daiki Nunami, Ruby Nakamura",
+        "runtime": "100 min"
+      },
+      "sources": [
+        {
+          "name": "Rotten Tomatoes title metadata",
+          "url": "https://www.rottentomatoes.com/m/new_religion",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "JustWatch Canada title metadata",
+          "url": "https://www.justwatch.com/ca/movie/new-religion",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title_id": "seed-18",
+      "metadata": {
+        "cast": "Lee Jung-jin, Jo Min-soo, Woo Gi-hong, Kang Eun-jin, Jo Jae-ryong"
+      },
+      "sources": [
+        {
+          "name": "Rotten Tomatoes title metadata",
+          "url": "https://www.rottentomatoes.com/m/pieta_2013",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title_id": "film-spoorloos-1988",
+      "metadata": {
+        "cast": "Bernard-Pierre Donnadieu, Gene Bervoets, Johanna ter Steege, Gwen Eckhaus, Bernadette Le Saché"
+      },
+      "sources": [
+        {
+          "name": "Rotten Tomatoes title metadata",
+          "url": "https://www.rottentomatoes.com/m/the_vanishing",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "title_id": "series-gannibal-2022",
+      "metadata": {
+        "cast": "Yûya Yagira, Sho Kasamatsu, Riho Yoshioka, Mitsuko Baishô, Seiji Rokkaku",
+        "creator": "Shinzo Katayama"
+      },
+      "sources": [
+        {
+          "name": "Rotten Tomatoes title metadata",
+          "url": "https://www.rottentomatoes.com/tv/gannibal",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "availability": [
+    {
+      "title_id": "film-new-religion-2022",
+      "region": "CA",
+      "checked_on": "2026-11-30",
+      "status": "Reported by JustWatch; provider not independently checked",
+      "summary": "Fandor subscription; AsianCrush, Plex and Midnight Pulp with ads; Apple TV Store rental/purchase; Hoopla library access. Availability depends on provider and location.",
+      "source_url": "https://www.justwatch.com/ca/movie/new-religion"
+    },
+    {
+      "title_id": "seed-18",
+      "region": "CA",
+      "checked_on": "2026-11-30",
+      "status": "Reported by JustWatch; provider not independently checked",
+      "summary": "Tubi TV with ads.",
+      "source_url": "https://www.justwatch.com/ca/movie/pieta-2012"
+    },
+    {
+      "title_id": "seed-05",
+      "region": "CA",
+      "checked_on": "2026-11-30",
+      "status": "Reported by JustWatch; provider not independently checked",
+      "summary": "Plex with ads.",
+      "source_url": "https://www.justwatch.com/ca/movie/the-yellow-sea"
+    }
+  ]
+}

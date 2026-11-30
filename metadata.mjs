@@ -1,6 +1,7 @@
 /* Foreign Picks v1.7 — progressive, bounded metadata enrichment. */
 let active=false;
 const attempts=new Map();
+export const metadataComplete = row => row?.metadata_status==='sourced' && !!row.synopsis && ['creator','cast','runtime','genres','country','language'].every(k=>typeof row.metadata?.[k]==='string'&&row.metadata[k].trim());
 export async function mountAutoMetadata(client,{rows=[],isCurrent=()=>true}={}){
  if(active||!isCurrent())return;
  active=true;
@@ -13,7 +14,9 @@ export async function mountAutoMetadata(client,{rows=[],isCurrent=()=>true}={}){
    const pending=(app()?.getState?.()?.data||[]).filter(r=>{
      if((attempts.get(r.id)||0)>Date.now())return false;
      const hit=existing.get(r.id);if(!hit)return true;
-     if(hit.metadata_status==='sourced'&&hit.synopsis)return false;
+     const receptionDate=Date.parse(hit.metadata?.reception?.checked_at||'');
+     if(/import/i.test(r.origin||'')&&(!Number.isFinite(receptionDate)||Date.now()-receptionDate>4*86400000))return true;
+     if(metadataComplete(hit))return false;
      const age=(Date.now()-new Date(hit.checked_at).getTime())/86400000;
      return !Number.isFinite(age)||age>4;
    }).sort((a,b)=>Number(/import/i.test(b.origin||''))-Number(/import/i.test(a.origin||'')));

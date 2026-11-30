@@ -21,4 +21,4 @@ Release candidate only; production and real-account acceptance remain unverified
 - Tightened nightly ledger count validation; manual passes remain distinct.
 - Established locked Node/Playwright toolchain, desktop/mobile browser regression, PR CI and recursive production asset verification.
 - Manual research evidence: 22 review records checked, five metadata rows improved, three Canadian aggregator reports. Preserved personal feedback/Cortex hashes and stable title IDs.
-- v1.7 remains a release candidate pending genuine nightly sync, real-account acceptance, remaining source coverage and final deployment verification.
+- v1.7 remains a release candidate pending genuine nightly sync, real-account acceptance, remaining source coverage. PR #1 merged as 4ea3bfb; Pages and main CI passed, all eight runtime assets verified, and function v6 source/JWT read back.

@@ -6,3 +6,5 @@ Improve evidence coverage and freshness, Canadian availability, title search, ac
 No unrelated major features until release-critical gates are resolved.
 
 2026-11-30 checkpoint: browser/Node regression, safe imports, metadata completion and direct import reception are implemented; genuine nightly read-back, owner/member acceptance and remaining source/provider validation still gate v1.7. See BACKLOG.md and ENGINEERING_LOG.md. No v1.8 work started.
+
+Deployment checkpoint: v1.7 RC fixes are live from 4ea3bfb (PR #1); all runtime asset bytes, Pages and CI verified. Acceptance status remains unchanged until the outstanding real-account/nightly gates pass.

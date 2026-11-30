@@ -1,0 +1,38 @@
+{
+  "verified_at": "2026-11-30T19:50:15.768Z",
+  "base": "https://daishmint.github.io/ForeignPicks/",
+  "assets": [
+    {
+      "file": "index.html",
+      "sha256": "a4f3336781badf401dfe6a9d2f0eec279629b8873b25ebada320e2915b864930"
+    },
+    {
+      "file": "cloud.mjs",
+      "sha256": "013001d93e6f380edc4bac7252ca5d7b418f44e151e18d96639b5ddada514b21"
+    },
+    {
+      "file": "title_import.mjs",
+      "sha256": "776078e9fc64e23a16845deee3454de2aeb3cd448ebee2e2c990c3ca6e6b1bc9"
+    },
+    {
+      "file": "app.js",
+      "sha256": "b495bd518f1c378ea10af0d5ee7b58073574c8e5fa86874cdb871adfbbdce17d"
+    },
+    {
+      "file": "metadata.mjs",
+      "sha256": "8d5dfafb3071223a7eb3d2065dc21cb3909d899ab2ecc7e4861c94b5448899a0"
+    },
+    {
+      "file": "collab.mjs",
+      "sha256": "7c95f0c8d1e21619f76279a51fb859fe73aa719bd352bad75331963aede5057d"
+    },
+    {
+      "file": "feedback.mjs",
+      "sha256": "0c82d0943aef9e44c7726c759a594f311edf8daccbd00eeb856d0f1a04844097"
+    },
+    {
+      "file": "together.mjs",
+      "sha256": "a3d4644cd4bfb9c3a92a81df1928b99ab67b2de30e764470b147ca4e9ee952c6"
+    }
+  ]
+}

@@ -22,7 +22,7 @@
 
 ## Remaining release gates
 
-- Updated PR/main/Pages verification pending; append exact commits, run URLs and served hashes after completion.
+- Updated PR/main/Pages verification completed; see deployment evidence below.
 - Genuine scheduled nightly sync absent. Automation `6b09ea5799888191b0c696fd180a7637` enabled; latest occurrence scheduled 2026-11-30T04:59:00Z recorded completed, but result content unavailable and verified nightly ledger count zero. Next 2026-12-01T04:59:00Z. Schedule unchanged.
 - Owner agreed to actual two-account acceptance in their browsers; checklist in DEPLOY.md. Headless production signed-out load succeeded with actual CDN SDK, Google enabled and no page errors. Authenticated invocation, delivery, shared-session UI, live automatic refresh and unrelated-account checks remain open.
 - Full direct reception/social/Canadian-provider coverage remains blocked or incomplete; evidence presence is not proof of truth. Do not mark v1.7 stable or begin v1.8.
@@ -30,3 +30,13 @@
 ## Direct-page parser verification before merge
 
 The reception parser was exercised against actual retrieved RT/Metacritic HTML, not only synthetic snippets. Recommendation tiles also contained score slots, initially making otherwise valid pages appear ambiguous. Scoped RT extraction to its unique main media-scorecard and added outside-card distraction scores to regression fixtures. It now extracts 19 verified metrics from the retained source pages; The Vanishing is conservatively skipped because title/release-year evidence needs reconciliation. Node tests remain 16/16. Deployed function v6 and independently confirmed exact files plus JWT=true.
+
+## Final deployment evidence — 19:50 UTC
+
+- [PR #1](https://github.com/DaishminT/ForeignPicks/pull/1) merged as `4ea3bfb8bd1469b18301930e9f1d434e5f0f600e`. Final source head `b686fff3bd0d50b2236566ff692124a22bf15758` passed [PR CI](https://github.com/DaishminT/ForeignPicks/actions/runs/46499258928).
+- [Pages build/deployment](https://github.com/DaishminT/ForeignPicks/actions/runs/46499421702) completed successfully for the merge.
+- [Main regression and production verification](https://github.com/DaishminT/ForeignPicks/actions/runs/46499424695) passed both jobs: Node/browser tests, deployed-byte/versioned-asset checks and anonymous access checks.
+- Independent local production comparison passed at `2026-11-30T19:50:15.768Z`: eight files (index.html, cloud.mjs, title_import.mjs, app.js, metadata.mjs, collab.mjs, feedback.mjs, together.mjs), including all actual versioned references. SHA-256 evidence is in evidence/2026-11-30-production-assets.json.
+- Actual Chromium production login smoke at desktop/mobile sizes passed at `19:50:17Z`: cloud revision 1704, real CDN SDK, Google enabled, no page errors or horizontal overflow. See evidence/2026-11-30-production-browser.json. No authenticated account acceptance is implied.
+- Live public access retested at `19:49:13Z`; see evidence/2026-11-30-public-access.json. Function v6 source/JWT read-back verified. Feedback/Cortex digests still equal baseline; 4 entries, 7 evolution rows, 1 member, 1 collection, 36 titles and 152 reviews. Verified nightly count remains zero.
+- Release is deployed as v1.7 RC, not accepted stable. Owner/two-member checklist, genuine scheduled sync and unresolved direct source/provider/social coverage remain explicit gates. No v1.8 work started.

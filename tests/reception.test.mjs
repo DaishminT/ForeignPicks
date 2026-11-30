@@ -4,7 +4,7 @@ import { receptionSources, parseReception, collectReception } from '../supabase/
 const claim=value=>({mainsnak:{datavalue:{value}}});
 const entity={labels:{en:{value:'Fixture Film'}},claims:{P6127:[claim('fixture-film')],P1258:[claim('m/fixture_film')],P1712:[claim('movie/fixture-film')]}};
 const jsonld=(platform,override={})=>'<script type="application/ld+json">'+JSON.stringify({'@type':'Movie',name:'Fixture Film',datePublished:'2024-01-01',aggregateRating:{name:platform==='Metacritic'?'Metascore':'Tomatometer',bestRating:platform==='Letterboxd'?5:100,ratingValue:platform==='Letterboxd'?4:81,ratingCount:16},...override})+'</script>';
-const rt=jsonld('Rotten Tomatoes')+'<rt-text slot="critics-score">81%</rt-text><rt-text slot="audience-score">88%</rt-text>';
+const rt=jsonld('Rotten Tomatoes')+'<media-scorecard><rt-text slot="critics-score">81%</rt-text><rt-text slot="audience-score">88%</rt-text></media-scorecard><rt-text slot="critics-score">99%</rt-text><rt-text slot="audience-score">97%</rt-text>';
 test('reception sources allow only unambiguous structured identifiers',()=>{
  assert.deepEqual(receptionSources(entity).map(x=>x.platform),['Letterboxd','Rotten Tomatoes','Metacritic']);
  assert.equal(receptionSources({claims:{P1258:[claim('https://evil.test')],P6127:[claim('../private')]}}).length,0);

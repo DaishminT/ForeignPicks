@@ -26,3 +26,7 @@
 - Genuine scheduled nightly sync absent. Automation `6b09ea5799888191b0c696fd180a7637` enabled; latest occurrence scheduled 2026-11-30T04:59:00Z recorded completed, but result content unavailable and verified nightly ledger count zero. Next 2026-12-01T04:59:00Z. Schedule unchanged.
 - Owner agreed to actual two-account acceptance in their browsers; checklist in DEPLOY.md. Headless production signed-out load succeeded with actual CDN SDK, Google enabled and no page errors. Authenticated invocation, delivery, shared-session UI, live automatic refresh and unrelated-account checks remain open.
 - Full direct reception/social/Canadian-provider coverage remains blocked or incomplete; evidence presence is not proof of truth. Do not mark v1.7 stable or begin v1.8.
+
+## Direct-page parser verification before merge
+
+The reception parser was exercised against actual retrieved RT/Metacritic HTML, not only synthetic snippets. Recommendation tiles also contained score slots, initially making otherwise valid pages appear ambiguous. Scoped RT extraction to its unique main media-scorecard and added outside-card distraction scores to regression fixtures. It now extracts 19 verified metrics from the retained source pages; The Vanishing is conservatively skipped because title/release-year evidence needs reconciliation. Node tests remain 16/16. Deployed function v6 and independently confirmed exact files plus JWT=true.

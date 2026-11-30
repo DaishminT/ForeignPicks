@@ -5,7 +5,7 @@
 - [x] Automated Chromium regression suite (12 cases at desktop/mobile sizes); isolated API fixtures.
 - [x] Original production main `8514a4d` served identical application bytes; Actions regression and Pages deployment successful.
 - [ ] Publish current branch, pass PR CI, merge and independently verify updated Pages bytes/versioned URLs.
-- [x] Final metadata/reception function v5 deployed; exact source and JWT=true read back.
+- [x] Final metadata/reception function v6 deployed; exact source and JWT=true read back.
 - [ ] Observe a genuine scheduled nightly research write/read-back and canonical ledger. Completed automation status is insufficient; zero verified nightly rows at audit.
 - [ ] Owner + second member real browser acceptance, including sign-in, import, automatic refresh during real DB change, unsaved feedback, exports, invitation, independent verdicts/Cortex and Watch Together. Owner agreed; see DEPLOY.md.
 - [ ] Real unrelated-account isolation acceptance. Rollback-only SQL role tests passed; not a substitute for actual sessions.

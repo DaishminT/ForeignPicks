@@ -33,8 +33,11 @@ export function parseReception(html,source,identity){
  const aggregate=work.aggregateRating;
  const validScore=(v,max)=>v!==null&&v!==undefined&&String(v).trim()!==''&&Number.isFinite(Number(v))&&Number(v)>=0&&Number(v)<=max;
  if(source.platform==='Rotten Tomatoes'){
+  // Recommendation tiles also contain score slots. Only the title's main scorecard is evidence.
+  const cards=[...html.matchAll(/<media-scorecard\b[^>]*>([\s\S]*?)<\/media-scorecard>/gi)];
+  if(cards.length!==1)return [];
   return ['critics','audience'].flatMap(metric=>{
-   const values=[...html.matchAll(new RegExp('<rt-text\\b[^>]*slot=["\\\']'+metric+'-score["\\\'][^>]*>\\s*(\\d{1,3})%\\s*</rt-text>','gi'))];
+   const values=[...cards[0][1].matchAll(new RegExp('<rt-text\\b[^>]*slot=["\\\']'+metric+'-score["\\\'][^>]*>\\s*(\\d{1,3})%\\s*</rt-text>','gi'))];
    if(values.length!==1||!validScore(values[0][1],100))return [];
    // Verify the structured aggregate agrees when it describes this population.
    const kind=aggregate?.name==='Tomatometer'?'critics':aggregate?.name==='AudienceScore'?'audience':null;

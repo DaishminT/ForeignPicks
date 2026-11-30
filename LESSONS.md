@@ -17,3 +17,5 @@
 - Preserve rating scales: the retrieved Chime MUBI aggregate is 3.4/5, not a rescaled or stale /10 value.
 - Source HTTP success is not score verification. Match identity and score population; log blocked sources without inventing values.
 - Allowlisted direct rating extraction can support imports; it cannot manufacture independent social research or guarantee that three accessible platforms exist.
+
+- Validate reception parsers against real page structure: recommendation tiles contain other films’ scores. Restrict extraction to the unique main scorecard and test distracting scores.

@@ -1,7 +1,8 @@
-/* Foreign Picks v1.6.4: signed-in, sourced Wikipedia/Wikidata metadata enrichment.
+/* Foreign Picks v1.7: signed-in, sourced Wikipedia/Wikidata metadata enrichment.
    Writes only public research enrichment rows, never personal ratings, and never invents reviews.
    SUPABASE_SERVICE_ROLE_KEY stays in Supabase's server runtime, never exposed to clients. */
 import { createClient } from 'npm:@supabase/supabase-js@2.57.0';
+import { collectReception } from './reception.mjs';
 const ORIGIN = 'https://daishmint.github.io';
 const CORS = {'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Headers':'authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version','Access-Control-Allow-Methods':'POST,OPTIONS','Vary':'Origin'};
 const json=(value:unknown,status=200)=>new Response(JSON.stringify(value),{status,headers:{...CORS,'Content-Type':'application/json','Cache-Control':'no-store'}});
@@ -14,9 +15,17 @@ const claims=(e:any,p:string):any[]=> (e?.claims?.[p]||[]).filter((v:any)=>v.ran
 const qids=(e:any,p:string,n=8):string[]=>claims(e,p).map((v:any)=>v?.id).filter((v:any)=>typeof v==='string'&&/^Q\d+$/.test(v)).slice(0,n);
 const release=(e:any)=>yearOf(claims(e,'P577')[0]?.time)||yearOf(claims(e,'P580')[0]?.time);
 const filmLike=(d:string)=>/film|movie|motion picture|television|series|mini.?series|drama|documentary|anime|cinema/i.test(d);
+const metadataComplete=(row:any)=>row?.metadata_status==='sourced'&&!!row.synopsis&&['creator','cast','runtime','genres','country','language'].every(k=>typeof row.metadata?.[k]==='string'&&row.metadata[k].trim());
+const cacheFresh=(row:any)=>row&&Number.isFinite(Date.parse(row.checked_at))&&Date.now()-Date.parse(row.checked_at)<4*86400000;
+const canonical=(value:any):any=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(k=>[k,canonical(value[k])])):value;
 async function matchEntity(row:any){
   const direct=/^wikidata-(Q\d+)$/i.exec(row.id)?.[1];
-  if(direct){const obj=await fetchAPI(wdUrl({action:'wbgetentities',ids:direct,props:'labels|descriptions|claims|sitelinks',languages:'en'}));return {qid:direct,entity:obj.entities?.[direct],quality:'direct'};}
+  if(direct){
+    const obj=await fetchAPI(wdUrl({action:'wbgetentities',ids:direct,props:'labels|descriptions|claims|sitelinks',languages:'en'}));const e=obj.entities?.[direct];
+    if(!e||e.missing||(!filmLike(e.descriptions?.en?.value||'')&&!qids(e,'P31').some(v=>['Q11424','Q5398426','Q1259759','Q506240','Q24856'].includes(v))))return null;
+    const year=release(e);if(year&&row.release_year&&Math.abs(year-row.release_year)>1)return null;
+    return {qid:direct,entity:e,quality:'direct'};
+  }
   const title=clean(row.title,160).replace(/\s*\([^)]*\)\s*$/,'').trim();const expectedYear=Number(row.release_year||0);if(!title)return null;
   const search=await fetchAPI(wdUrl({action:'wbsearchentities',search:title,language:'en',limit:'40',type:'item'}));
   const results=(search.search||[]).filter((x:any)=>/^Q\d+$/.test(x.id)).slice(0,25);
@@ -39,8 +48,8 @@ async function matchEntity(row:any){
   if(candidates[1]&&Math.abs(best.score-candidates[1].score)<15)return null;
   return {qid:best.qid,entity:best.entity,quality:best.matchingYear?'year-verified':'title-and-type'};
 }
-async function describe(row:any){
-  const matched=await matchEntity(row);
+async function describe(row:any,matched:any=undefined){
+  if(matched===undefined)matched=await matchEntity(row);
   if(!matched?.entity)return {title_id:row.id,metadata_status:'ambiguous',metadata:{},sources:[],synopsis:'',checked_at:new Date().toISOString()};
   const {qid,entity:e,quality}=matched;
   const related=[...new Set(['P57','P161','P136','P495','P364','P58'].flatMap(p=>qids(e,p,p==='P161'?8:5)))].slice(0,45);
@@ -73,23 +82,31 @@ Deno.serve(async(req:Request)=>{
     const {data:identity,error:userError}=await server.auth.getUser(auth.slice(7));if(userError||!identity.user)return json({error:'Invalid authentication session'},401);
     const body=await req.json();const ids=Array.isArray(body?.ids)?body.ids:[];
     if(ids.length<1||ids.length>3||ids.some((id:unknown)=>typeof id!=='string'||id.length>150))return json({error:'Provide one to three valid catalog IDs'},400);
-    const {data:rows,error:readError}=await server.from('fp_titles').select('id,title,release_year,media_type').in('id',ids);
+    const {data:rows,error:readError}=await server.from('fp_titles').select('id,title,release_year,media_type,provenance').in('id',ids);
     if(readError)throw readError;
     const output=[];
     for(const row of rows||[]){try{
       const {data:prior,error:cacheError}=await server.from('fp_title_enrichment').select('*').eq('title_id',row.id).maybeSingle();
       if(cacheError)throw cacheError;
-      if(prior?.metadata_status==='sourced'&&prior.synopsis){
+      const receptionDate=Date.parse(prior?.metadata?.reception?.checked_at||'');
+      const needsReception=/import/i.test(row.provenance||'')&&(!Number.isFinite(receptionDate)||Date.now()-receptionDate>4*86400000);
+      const needsMetadata=!(metadataComplete(prior)||cacheFresh(prior));
+      if(!needsMetadata&&!needsReception){
         output.push({id:row.id,status:prior.metadata_status,record:prior});continue;
       }
-      const fresh=await describe(row);
+      const matched=await matchEntity(row);
+      const fresh=needsMetadata?await describe(row,matched):{...prior,checked_at:new Date().toISOString()};
       const retained=Object.fromEntries(Object.entries(prior?.metadata||{}).filter(([,v])=>v!==null&&v!==''&&v!==undefined));
       const additions=Object.fromEntries(Object.entries(fresh.metadata||{}).filter(([,v])=>v!==null&&v!==''&&v!==undefined));
       const sources=Array.from(new Map([...(prior?.sources||[]),...(fresh.sources||[])].filter((x:any)=>x?.url).map((x:any)=>[x.url,x])).values());
-      const value={...fresh,source_qid:('source_qid' in fresh?fresh.source_qid:null)||prior?.source_qid||null,metadata:{...retained,...additions},synopsis:fresh.synopsis||prior?.synopsis||'',sources,metadata_status:fresh.metadata_status==='ambiguous'&&prior?.metadata_status==='partial'?'partial':fresh.metadata_status};
+      const synopsis=prior?.synopsis||fresh.synopsis||'';
+      const value={...fresh,source_qid:('source_qid' in fresh?fresh.source_qid:null)||prior?.source_qid||null,metadata:{...retained,...additions},synopsis,sources,metadata_status:prior?.metadata_status==='sourced'&&prior.synopsis?'sourced':fresh.metadata_status==='ambiguous'&&prior?.metadata_status==='partial'?'partial':fresh.metadata_status};
+      if(needsReception)value.metadata.reception=await collectReception(server,row,matched?.entity);
       const {error:writeError}=await server.from('fp_title_enrichment').upsert(value,{onConflict:'title_id'});
       if(writeError)throw writeError;
-      output.push({id:row.id,status:value.metadata_status,record:value});
+      const {data:verified,error:verifyError}=await server.from('fp_title_enrichment').select('*').eq('title_id',row.id).single();
+      if(verifyError||!verified||Date.parse(verified.checked_at)!==Date.parse(value.checked_at)||verified.synopsis!==value.synopsis||JSON.stringify(canonical(verified.metadata))!==JSON.stringify(canonical(value.metadata))||JSON.stringify(canonical(verified.sources))!==JSON.stringify(canonical(value.sources)))throw Error('Metadata read-back failed');
+      output.push({id:row.id,status:verified.metadata_status,record:verified});
     }catch(e){output.push({id:row.id,status:'error',error:clean((e as Error).message,180)});}}
     return json({results:output});
   }catch(error){return json({error:clean((error as Error).message,160)},500)}

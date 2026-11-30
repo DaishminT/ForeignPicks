@@ -40,14 +40,14 @@ async function readResearch(){
  return {titles,reviews,footprints,enrichment};
 }
 function runSummary(rows){
- const latest=rows[0],synced=rows.find(r=>r.research_status==='synced'&&r.highlights?.readback_verified===true&&r.highlights?.mode==='nightly'&&Number.isInteger(r.highlights?.inserted)&&r.highlights.inserted>=0&&r.external_run_id&&Number.isFinite(Date.parse(r.run_at)));
+ const latest=rows[0],synced=rows.find(r=>r.research_status==='synced'&&r.highlights?.readback_verified===true&&r.highlights?.mode==='nightly'&&['inserted','updated','skipped'].every(k=>Number.isInteger(r.highlights?.[k])&&r.highlights[k]>=0)&&typeof r.external_run_id==='string'&&r.external_run_id.trim()&&Number.isFinite(Date.parse(r.run_at)));
  let text=synced?'Last verified nightly sync '+new Date(synced.run_at).toLocaleString()+' · '+synced.highlights.inserted+' new discoveries':'No verified nightly sync recorded';
  if(latest&&latest!==synced)text+=' · Latest '+(latest.highlights?.mode==='manual'?'manual research pass':'recorded run')+': '+(latest.research_status||'unknown');
  return text;
 }
 async function readRunSummary(){
  const latest=await supabase.from('fp_research_runs').select('external_run_id,run_at,research_status,highlights').order('run_at',{ascending:false}).limit(1);
- const success=await supabase.from('fp_research_runs').select('external_run_id,run_at,research_status,highlights').eq('research_status','synced').contains('highlights',{readback_verified:true,mode:'nightly'}).order('run_at',{ascending:false}).limit(1);
+ const success=await supabase.from('fp_research_runs').select('external_run_id,run_at,research_status,highlights').eq('research_status','synced').contains('highlights',{readback_verified:true,mode:'nightly'}).order('run_at',{ascending:false}).limit(100);
  const first=requireData(latest,'Latest research run'),last=requireData(success,'Verified research run');
  return runSummary([...first,...last.filter(r=>r.external_run_id!==first[0]?.external_run_id)]);
 }
@@ -143,13 +143,13 @@ async function launch(session){
     window.FPCloudBoot={catalog:data};
     window.FPCloud={queueSave,reload:async()=>{await flush();if(busy||pending){notify('Finish saving before refreshing.',true);return false;}location.reload();return true;},flush};
     // Make the Add Title dialog available before the larger dashboard modules load.
-    try { const { mountTitleImport }=await import('./title_import.mjs?v=164'); mountTitleImport(supabase); }
+    try { const { mountTitleImport }=await import('./title_import.mjs?v=1704'); mountTitleImport(supabase); }
     catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} notify('Title search could not initialize: '+importError.message,true); }
-    await import('./app.js?v=1703');
+    await import('./app.js?v=1704');
     for(const row of snapshot.enrichment)window.FPApp.applyEnrichment(row.title_id,row);
     window.FPApp.refreshEnrichment();
     const sessionUser=user.id;let enrichResearch=()=>{};
-    try {const {mountAutoMetadata}=await import('./metadata.mjs?v=1703');enrichResearch=rows=>{void mountAutoMetadata(supabase,{rows,isCurrent:()=>user?.id===sessionUser}).catch(e=>console.warn('Metadata enrichment:',e));};enrichResearch(snapshot.enrichment);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
+    try {const {mountAutoMetadata}=await import('./metadata.mjs?v=1704');enrichResearch=rows=>{void mountAutoMetadata(supabase,{rows,isCurrent:()=>user?.id===sessionUser}).catch(e=>console.warn('Metadata enrichment:',e));};enrichResearch(snapshot.enrichment);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
     try { const { mountCollaboration }=await import('./collab.mjs?v=1702'); await mountCollaboration(supabase,user); }
     catch(collabError) { console.warn('Shared library could not initialize:',collabError); const b=$('openCollab'); if(b) {b.disabled=true;b.title='Collaboration currently unavailable: '+collabError.message;} }
     $('cloudLogout').onclick=async()=>{await flush();if(busy||pending){notify('Resolve pending changes before signing out.',true);return;}const {error}=await supabase.auth.signOut();if(error)notify('Sign-out failed: '+error.message,true);else location.reload()};

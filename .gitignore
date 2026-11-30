@@ -1,6 +1,9 @@
-*.env
-.env*
 node_modules/
+test-results/
+playwright-report/
+.auth/
+.env*
+*.env
 *.log
 private-feedback*.json
 **/.DS_Store

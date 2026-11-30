@@ -1,0 +1,48 @@
+{
+  "verified_at": "2026-11-30T19:49:13.091Z",
+  "checks": [
+    {
+      "auth_settings": 200,
+      "google_enabled": true,
+      "email_enabled": true
+    },
+    {
+      "table": "fp_titles",
+      "status": 401,
+      "anonymous_rows_visible": 0
+    },
+    {
+      "table": "fp_research_runs",
+      "status": 401,
+      "anonymous_rows_visible": 0
+    },
+    {
+      "table": "fp_user_entries",
+      "status": 401,
+      "anonymous_rows_visible": 0
+    },
+    {
+      "table": "fp_cortex_state",
+      "status": 401,
+      "anonymous_rows_visible": 0
+    },
+    {
+      "table": "fp_cortex_evolution",
+      "status": 401,
+      "anonymous_rows_visible": 0
+    },
+    {
+      "table": "fp_shared_collections",
+      "status": 401,
+      "anonymous_rows_visible": 0
+    },
+    {
+      "table": "fp_shared_members",
+      "status": 401,
+      "anonymous_rows_visible": 0
+    },
+    {
+      "enrichment_without_session": 401
+    }
+  ]
+}

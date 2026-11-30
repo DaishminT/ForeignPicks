@@ -1,0 +1,31 @@
+{
+  "verified_at": "2026-11-30T19:50:17.515Z",
+  "commit": "4ea3bfb8bd1469b18301930e9f1d434e5f0f600e",
+  "mode": "live signed-out Chromium; no account session",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "loginGate": true,
+      "message": "Choose Google or enter your email to sign in. Use the same email as your existing Foreign Picks account to keep your history.",
+      "googleEnabled": true,
+      "cloudModule": "./cloud.mjs?v=1704",
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "loginGate": true,
+      "message": "Choose Google or enter your email to sign in. Use the same email as your existing Foreign Picks account to keep your history.",
+      "googleEnabled": true,
+      "cloudModule": "./cloud.mjs?v=1704",
+      "overflow": false,
+      "pageErrors": []
+    }
+  ]
+}

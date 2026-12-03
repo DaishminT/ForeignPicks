@@ -23,7 +23,7 @@ export async function mountTogether(client, user) {
   const ownShare=()=>state.cortices.find(c=>c.user_id===user.id);
   const visibleShare=id=>state.cortices.find(c=>c.user_id===id);
   const pweights=id=>{
-    if(id===user.id)return model()?.weights||{psych:.4,twist:.35,dark:.25};
+    if(id===user.id)return model()?.weights||{psych:1/3,twist:1/3,dark:1/3};
     return visibleShare(id)?.weights||null;
   };
   const pairs=()=>{
@@ -38,16 +38,17 @@ export async function mountTogether(client, user) {
     if(!weights||![t.psych,t.twist,t.dark].every(valid))return null;
     return clamp(10*(t.psych*Number(weights.psych)+t.twist*Number(weights.twist)+t.dark*Number(weights.dark)),0,100);
   };
+  const jointFit=(a,b)=>clamp((a+b)/2-.20*Math.abs(a-b),0,100);
   const jointScore=(t,w1,w2)=>{
     const a=scoreFor(t,w1),b=scoreFor(t,w2);
     if(a===null||b===null)return null;
-    return {a,b,score:clamp((a+b)/2-.20*Math.abs(a-b),0,100)};
+    return {a,b,score:jointFit(a,b)};
   };
   function learnedBoost(t,training,w1,w2){
     if(training.length<5)return 0;
     const samples=training.map(p=>{
       const movie=titles().get(p.session.title_id),pred=movie&&jointScore(movie,w1,w2);
-      return movie&&pred?[movie,.65*Math.min(p.a,p.b)*10+.35*(p.a+p.b)*5-pred.score]:null;
+      return movie&&pred?[movie,jointFit(10*p.a,10*p.b)-pred.score]:null;
     }).filter(Boolean);
     if(samples.length<5)return 0;
     const shrink=samples.length/(samples.length+15);
@@ -151,7 +152,7 @@ export async function mountTogether(client, user) {
       const left=w1?`${(100*w1[key]).toFixed(1)}%`:'Not available',right=w2?`${(100*w2[key]).toFixed(1)}%`:'Not available';
       return `<div class="togetherAxis"><span>${esc(label)}</span><strong>${esc(left)}</strong><span class="collabMuted">vs</span><strong>${esc(right)}</strong></div>`;
     }).join('');
-    const readiness=w1&&w2?`<p class="collabMuted">Both profiles are available. These are relative preference weights, not film ratings. ${esc(a.display_name)}: ${visibleShare(a.user_id)?.rated_sample_size||0} scored titles; ${esc(b.display_name)}: ${visibleShare(b.user_id)?.rated_sample_size||0} scored titles.</p>`:'<p class="collabWarn">The comparison appears when a second member has a saved Cortex. No missing weights are inferred.</p>';
+    const readiness=w1&&w2?`<p class="collabMuted">Both profiles are available. These are relative preference weights, not film ratings. ${esc(a.display_name)}: ${model()?.rated??0} rated titles; ${esc(b.display_name)}: ${visibleShare(b.user_id)?.rated_sample_size||0} rated titles.</p>`:'<p class="collabWarn">The comparison appears when a second member has a saved Cortex. No missing weights are inferred.</p>';
     el.innerHTML=`<div class="togetherVisual">${svg}<div class="togetherAxisPanel">${legend}${rows}${readiness}</div></div>`;
   }
   function renderRatings(){
@@ -190,7 +191,7 @@ export async function mountTogether(client, user) {
   function render(){if(!state.collectionId)return;fillTitles();renderSessions();renderCortex();renderRatings();renderRecommendations();}
   function snapshot(){
     const m=model();if(!m)throw Error('Your personal Cortex has not initialized.');
-    return {collection_id:state.collectionId,user_id:user.id,is_shared:true,weights:m.weights,rated_sample_size:m.dimRated||0,stage:m.stage||'Foundation / collecting',updated_at:new Date().toISOString()};
+    return {collection_id:state.collectionId,user_id:user.id,is_shared:true,weights:m.weights,rated_sample_size:m.rated||0,stage:m.stage||'Foundation / collecting',updated_at:new Date().toISOString()};
   }
   $('togetherCreateForm').onsubmit=e=>{e.preventDefault();if(!canManage())return;
     const title_id=$('togetherTitle').value, watched_on=$('togetherDate').value,note=$('togetherNote').value.trim();

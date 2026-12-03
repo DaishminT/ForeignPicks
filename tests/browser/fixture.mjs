@@ -36,7 +36,10 @@ export async function boot(page, { signedIn=true }={}) {
         return {data:structuredClone(this.singleResult?rows[0]||null:rows),error:null};
       }).then(resolve,reject);}
     }
-    fixture.client={from:table=>new Query(table),auth:{
+    fixture.client={channel:()=>({on(event,filter,handler){
+      if(filter.table==='fp_research_runs')fixture.notifyNightly=handler;
+      return this;
+    },subscribe(){return this;}}),removeChannel(){},from:table=>new Query(table),auth:{
       onAuthStateChange(){},getSession:async()=>({data:{session:signedIn&&!sessionStorage.getItem('fixtureSignedOut')?{user:{id:'fixture-user'}}:null},error:null}),
       signOut:async()=>{sessionStorage.setItem('fixtureSignedOut','1');return {error:null}},
       signInWithOAuth:async()=>({error:{message:'Fixture provider unavailable'}}),signInWithOtp:async()=>({error:{message:'Fixture email failure'}})

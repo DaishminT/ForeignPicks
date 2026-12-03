@@ -148,11 +148,11 @@ dialog{color:var(--ink);background:#111517;border:1px solid #5b514b;border-radiu
 <div class="subtabs" id="collectionTabs"><button class="chip active" data-status="To Watch">Not Watched Yet</button><button class="chip" data-status="Watched">Marked Watched</button><button class="chip" data-status="Skipped">Skipped</button></div>
 <div class="tools"><input id="collectionSearch" class="search" placeholder="Search your collection…" aria-label="Search your collection"><select id="collectionType" class="filter"><option value="All">All formats</option><option>Film</option><option>TV Series</option><option>Miniseries</option></select></div><div class="stats" id="collectionStats"></div><div class="tablewrap" id="collectionTable"></div></section>
 <section id="cortex" class="hidden"><h2 class="sectiontitle">Personal Bias Cortex</h2><p class="lede">An explainable hybrid feedback model. It learns cautiously from titles you explicitly mark watched, your optional /10 scores, and what you write about the experience. It never treats social consensus as your personal opinion.</p>
-<div class="stats" id="cortexStats"></div><div class="grid2"><article class="info"><h3>Your current psychological weighting</h3><div class="modeControl"><span id="cortexMode" class="pill success"></span><div class="commands"><button id="modeAdaptive" type="button">Resume adaptive learning</button><button id="modeBaseline" type="button">Restore 40/35/25 baseline</button></div></div><p class="tipline" id="cortexState"></p><div id="cortexWeights"></div><p class="tiny">Baseline 40% disturbance / 35% mind-bend / 25% darkness. The first four scored ratings do not change these weights. After five, adaptation is gradual and each weight remains within ±10 percentage points of the original.</p></article>
+<div class="stats" id="cortexStats"></div><div class="grid2"><article class="info"><h3>Your current psychological weighting</h3><div class="modeControl"><span id="cortexMode" class="pill success"></span><div class="commands"><button id="modeAdaptive" type="button">Resume adaptive learning</button><button id="modeBaseline" type="button">Restore equal-thirds baseline</button></div></div><p class="tipline" id="cortexState"></p><div id="cortexWeights"></div><p class="tiny">Baseline one third each for disturbance, mind-bend and darkness. The first four scored ratings do not change these weights. After five, adaptation is gradual and each weight remains within ±10 percentage points of the original.</p></article>
 <article class="info"><h3>What you're responding to</h3><p class="tipline">Feature affinities are learned from scores, your liked/disliked selections and explicitly worded opinions. They can change a candidate's personal-fit estimate slightly, but not external ratings.</p><div id="cortexSignals" class="cortexFeatures"></div></article></div>
 <div class="grid2"><article class="info"><h3>Your recent verdicts</h3><div id="cortexVerdicts"></div></article><article class="info"><h3>How the learning works</h3><p>Only <strong>Watched</strong> titles with personal ratings or explicit feedback contribute. Written comments are scanned for clearly positive/negative phrases about named traits (for example, “loved the twists” or “too much gore”). Ambiguous thoughts remain notes and aren't automatically interpreted.</p><p>Newly rated titles update your predicted compatibility. Rating changes, notes changes and watch-status reversals trigger recalculation. You can inspect and correct every explicit feature selection.</p><p class="noteWarn">This is an explainable, lightweight personalization model, not a trained neural network. The model derives recommendations from feedback stored in your Supabase account.</p></article></div><article class="info evolutionPanel"><h3>Cortex Evolution Log</h3><p class="muted">Review your own feedback history: what changed, why it changed, the rated sample size, and the model weights before and after. These are private account audit entries, not evidence of an independently trained AI.</p><div id="cortexEvolution"></div></article></section>
 <section id="method" class="hidden"><h2 class="sectiontitle">Method, sources &amp; backup</h2><p class="lede">Separate taste, expert reception, overall popularity, and social trends. Don't mistake the popularity of a work for your likelihood of enjoying it.</p>
-<div class="grid2"><article class="info"><h3>Original Foreign Picks DNA + controlled learning</h3><p><strong>Editorial selection comes first:</strong> match distinctive psychological experiences rather than simply chasing scores. Start from 40% disturbance + 35% mind-bend + 25% darkness, then adapt cautiously after at least five rated dimension-scored watched titles. Preserve independent 1–5 Mind-bending and Dark / disturbing scales.</p>
+<div class="grid2"><article class="info"><h3>Original Foreign Picks DNA + controlled learning</h3><p><strong>Editorial selection comes first:</strong> match distinctive psychological experiences rather than simply chasing scores. Start from equal weights for disturbance, mind-bend and darkness, then adapt cautiously after at least five rated dimension-scored watched titles. Preserve independent 1–5 Mind-bending and Dark / disturbing scales.</p>
 <p><strong>Supporting intelligence:</strong> professional reviews, audience reception, mainstream popularity and social buzz help discover and evaluate works, but <em>never override the original editorial preference model</em>. The prior 65/15/10/10 blended index remains an optional diagnostic only when all evidence is independently verified.</p>
 <div class="formula"><span>Primary · editorial compatibility</span><span>Secondary · critics/audience</span><span>Discovery · popularity and social buzz</span></div><p class="tiny">A fresh social spike might prompt research but cannot manufacture a 90/100 taste fit.</p></article>
 <article class="info"><h3>Your portable database</h3><p>Your watched states, ratings, written thoughts, and Cortex feedback are saved securely to <strong>Supabase</strong> under your signed-in account. Local storage is a temporary backup only. Export JSON for portability or import a v1.3.x backup to migrate older feedback.</p>
@@ -224,9 +224,9 @@ dialog{color:var(--ink);background:#111517;border:1px solid #5b514b;border-radiu
   "timezone": "America/Toronto",
   "method": {
     "taste_baseline": {
-      "psych": 0.4,
-      "twist": 0.35,
-      "dark": 0.25
+      "psych": 0.3333333333333333,
+      "twist": 0.3333333333333333,
+      "dark": 0.3333333333333333
     },
     "discovery_priority": {
       "personal_fit": 0.65,
@@ -251,18 +251,9 @@ dialog{color:var(--ink);background:#111517;border:1px solid #5b514b;border-radiu
       "scored_ratings_10_to_19": "Gradual adjustments, max 7.5 percentage points",
       "scored_ratings_20_plus": "Adaptive adjustments, max 10 percentage points",
       "weight_bounds": {
-        "psych": [
-          0.3,
-          0.5
-        ],
-        "twist": [
-          0.25,
-          0.45
-        ],
-        "dark": [
-          0.15,
-          0.35
-        ]
+        "psych": [0.2333333333333333, 0.4333333333333333],
+        "twist": [0.2333333333333333, 0.4333333333333333],
+        "dark": [0.2333333333333333, 0.4333333333333333]
       },
       "note": "Core-weight learning requires 5 watched, rated titles with editorial dimensions. User feature feedback may nudge recommendations slightly with small sample sizes. Original watchlist entries lacking editorial dimensions still contribute to motif feedback; no dimension scores are invented."
     },
@@ -2780,5 +2771,5 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 });
 </script>
-<script type="module" src="./cloud.mjs?v=1704"></script>
+<script type="module" src="./cloud.mjs?v=1705"></script>
 </body></html>

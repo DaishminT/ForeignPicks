@@ -14,7 +14,7 @@ function runAppTest(source){
  check(window.FPApp.getState().data.length===1,"full app boots with synthetic DOM");
  window.FPApp.recordJointWatch("test-a",9,"Loved the twists","2026-11-28");
  check(window.FPApp.getState().data[0].userRating===9&&window.FPApp.getModel().rated===1,"joint verdict updates own rating");
- check(window.FPApp.getModel().weights.psych===.4,"one rating does not change core weights");
+ check(Object.values(window.FPApp.getModel().weights).every(weight=>weight===1/3),"one rating does not change core weights");
  let before=window.FPApp.getState().evolutionLog.length;
  window.FPApp.replaceResearch([{...sample,title:"Fixture A updated"},{...sample,id:"test-b",title:"Fixture B",psych:null,twist:null,dark:null,score:null}], [{title_id:"test-b",metadata_status:"sourced",metadata:{creator:"Fixture director",provisional_intensity:{psych:8,twist:7,dark:8}},synopsis:"Fixture synopsis",sources:[],checked_at:"2026-11-28"}]);
  const records=window.FPApp.getState().data;check(records.length===2&&records[0].title==="Fixture A updated","live new title and updated existing title");

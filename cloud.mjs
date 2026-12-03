@@ -111,8 +111,8 @@ async function flush() {
     const rated=(state.data||[]).filter(r=>r.status==='Watched'&&typeof r.userRating==='number'&&Number.isFinite(r.userRating));
     const scored=rated.filter(r=>[r.psych,r.twist,r.dark].every(x=>typeof x==='number'&&Number.isFinite(x)));
     const learn=state.settings?.learningMode==='baseline'?'baseline':'adaptive';
-    const weights=window.FPApp?.getModel?.()?.weights || {psych:.40,twist:.35,dark:.25};
-    const policyState={user_id:user.id,learning_mode:learn,weights,rated_sample_size:scored.length,stage:scored.length<5?'foundation':scored.length<10?'tentative':scored.length<20?'gradual':'mature',updated_at:new Date().toISOString()};
+    const weights=window.FPApp?.getModel?.()?.weights || {psych:1/3,twist:1/3,dark:1/3};
+    const policyState={user_id:user.id,learning_mode:learn,weights,rated_sample_size:rated.length,stage:scored.length<5?'foundation':scored.length<10?'tentative':scored.length<20?'gradual':'mature',updated_at:new Date().toISOString()};
     requireData(await supabase.from('fp_cortex_state').upsert(policyState,{onConflict:'user_id'}),'Save learning mode');
     if(newEvents.length){const rows=newEvents.map(e=>({id:e.id,user_id:user.id,title_id:serverTitleIds.has(e.titleId)?e.titleId:null,
       event_type:e.action?.includes('Restore')?'reset':e.action?.includes('Resume')?'resume':'feedback',
@@ -145,12 +145,12 @@ async function launch(session){
     // Make the Add Title dialog available before the larger dashboard modules load.
     try { const { mountTitleImport }=await import('./title_import.mjs?v=1704'); mountTitleImport(supabase); }
     catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} notify('Title search could not initialize: '+importError.message,true); }
-    await import('./app.js?v=1704');
+    await import('./app.js?v=1705');
     for(const row of snapshot.enrichment)window.FPApp.applyEnrichment(row.title_id,row);
     window.FPApp.refreshEnrichment();
     const sessionUser=user.id;let enrichResearch=()=>{};
     try {const {mountAutoMetadata}=await import('./metadata.mjs?v=1704');enrichResearch=rows=>{void mountAutoMetadata(supabase,{rows,isCurrent:()=>user?.id===sessionUser}).catch(e=>console.warn('Metadata enrichment:',e));};enrichResearch(snapshot.enrichment);}catch(metaError){console.warn('Metadata enrichment unavailable:',metaError);}
-    try { const { mountCollaboration }=await import('./collab.mjs?v=1702'); await mountCollaboration(supabase,user); }
+    try { const { mountCollaboration }=await import('./collab.mjs?v=1705'); await mountCollaboration(supabase,user); }
     catch(collabError) { console.warn('Shared library could not initialize:',collabError); const b=$('openCollab'); if(b) {b.disabled=true;b.title='Collaboration currently unavailable: '+collabError.message;} }
     $('cloudLogout').onclick=async()=>{await flush();if(busy||pending){notify('Resolve pending changes before signing out.',true);return;}const {error}=await supabase.auth.signOut();if(error)notify('Sign-out failed: '+error.message,true);else location.reload()};
     $('cloudRefresh').onclick=async()=>{await flush();if(busy||pending){notify('Resolve pending cloud changes before refreshing.',true);return}location.reload()};
@@ -176,8 +176,23 @@ async function launch(session){
         try{const summary=await readRunSummary();if(user?.id===sessionUser)stamp.textContent+=' · '+summary;}catch(e){stamp.textContent+=' · Research-run status unavailable';console.warn(e);}
         failures=0;nextCheck=0;
       }catch(e){failures++;nextCheck=Date.now()+Math.min(300000,60000*2**Math.min(failures-1,3));stamp.textContent=' · Catalog check failed; retry scheduled';console.warn(e);}
-      finally{checking=false;}
+      finally{checking=false;if(refreshPending&&safe())requestRefresh();}
     }
+    // A verified ledger commit signals that all nightly research rows are ready.
+    let refreshPending=false;
+    function requestRefresh(){
+      refreshPending=true;
+      if(!safe()||checking)return;
+      refreshPending=false;
+      void checkResearch();
+    }
+    const channel=supabase.channel?.('nightly-research-commits')
+      .on('postgres_changes',{event:'*',schema:'public',table:'fp_research_runs'},requestRefresh)
+      .subscribe();
+    document.addEventListener('close',()=>{if(refreshPending)setTimeout(requestRefresh,0);},true);
+    document.addEventListener('focusout',()=>{if(refreshPending)setTimeout(requestRefresh,0);});
+    window.addEventListener('focus',requestRefresh);
+    window.addEventListener('pagehide',event=>{if(channel&&!event.persisted)supabase.removeChannel(channel);});
     void checkResearch();
     const pollTimer=setInterval(()=>{if(user?.id!==sessionUser){clearInterval(pollTimer);return;}void checkResearch();},60000);
     document.addEventListener('visibilitychange',()=>{if(!document.hidden&&user?.id===sessionUser)void checkResearch();});

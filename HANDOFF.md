@@ -13,3 +13,7 @@ Manual audit `manual:2026-11-30:v17-release-evidence` read back at 12:14:52.2972
 Existing nightly automation `6b09ea5799888191b0c696fd180a7637` remains enabled at 23:59 America/Toronto. Latest recorded occurrence was 2026-11-30 04:59 UTC, recorded completed, with no result content exposed by the automation tool and zero verified nightly database rows. Next occurrence: 2026-12-01 04:59 UTC. Do not rewrite manual evidence as nightly. Do not change scheduling to manufacture acceptance.
 
 Deployment verified at 19:50 UTC: Pages run 46499421702 and main regression/production run 46499424695 passed. All eight served runtime assets and versioned URLs match the merged checkout; live desktop/mobile login screens have no page errors or overflow. Evidence JSON is committed under evidence/. Next: complete owner acceptance in DEPLOY.md and observe genuine scheduled research writes. Owner agreed to run the two-account browser steps after deployment. Do not begin v1.8.
+
+## December 3 scheduled execution
+
+The December 2 Toronto occurrence synced at 05:00:25 UTC on December 3. Verified five catalog inserts, three editorial profile updates, 18 reception rows and five reach rows, then reselected the canonical ledger. The catalog now contains 41 titles including the 20 originals. Public research export is in evidence/2026-12-03-nightly.json. Outstanding acceptance includes observing delivery in an already-open authenticated browser and member-account checks.

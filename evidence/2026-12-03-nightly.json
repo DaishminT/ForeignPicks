@@ -1,0 +1,443 @@
+{
+  "run_id": "nightly:2026-12-02:23:59",
+  "verified_at": "2026-12-03T05:00:25.880909Z",
+  "titles": [
+    {
+      "id": "imdb-tt3108158",
+      "title": "The World of Kanako",
+      "original_title": "渇き。",
+      "release_year": 2014,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "editorial_fit": 93,
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 10,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-03",
+      "catalog_data": {
+        "original": "渇き。",
+        "creator": "Tetsuya Nakashima",
+        "cast": "Koji Yakusho, Nana Komatsu",
+        "runtime": "118 min",
+        "hook": "A missing teenager’s father follows accounts that contradict the daughter he remembers.",
+        "why": "The fractured testimony and a father’s own cruelty give the search the moral vertigo of Oldboy.",
+        "genres": "Frantic, abrasive crime mystery",
+        "warnings": "Violence against minors, sexual violence, gore",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Identity and synopsis",
+            "url": "https://www.gaga.co.jp/intls/the-world-of-kanako/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "imdb-tt3089778",
+      "title": "The Treatment",
+      "original_title": "De behandeling",
+      "release_year": 2014,
+      "country": "Belgium",
+      "language": "Dutch",
+      "media_type": "Film",
+      "editorial_fit": 90,
+      "psych_score": 10,
+      "mindbend_score": 7,
+      "darkness_score": 10,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-03",
+      "catalog_data": {
+        "original": "De behandeling",
+        "creator": "Hans Herbots",
+        "cast": "Geert Van Rampelberg, Ina Geerts",
+        "runtime": "131 min (IMDb); RT lists 125 min",
+        "hook": "A child’s disappearance brings a Belgian inspector back to the unsolved loss of his brother.",
+        "why": "Like Memories of Murder, the investigation keeps unsettling the investigator. Its particular weight comes from what families are left to live with.",
+        "genres": "Grim, deliberate police procedural",
+        "warnings": "Child abduction and sexual abuse",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Identity and synopsis",
+            "url": "https://www.flandersimage.com/titles/the-treatment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "imdb-tt4900708",
+      "title": "Creepy",
+      "original_title": "Kurīpī: Itsuwari no Rinjin",
+      "release_year": 2016,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "editorial_fit": 83,
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 8,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-03",
+      "catalog_data": {
+        "original": "Kurīpī: Itsuwari no Rinjin",
+        "creator": "Kiyoshi Kurosawa",
+        "cast": "Hidetoshi Nishijima, Yuko Takeuchi, Teruyuki Kagawa",
+        "runtime": "130 min",
+        "hook": "A former detective studies a vanished family as an intrusive neighbor works his way into the detective’s home.",
+        "why": "The ordinary silences grow sinister in the way a conversation in Burning can suddenly change meaning.",
+        "genres": "Slow-building domestic crime thriller",
+        "warnings": "Coercive control, murder, domestic menace",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Identity and synopsis",
+            "url": "https://www.rottentomatoes.com/m/creepy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "imdb-tt14032696",
+      "title": "Limbo",
+      "original_title": "Zhi chi",
+      "release_year": 2021,
+      "country": "Hong Kong / mainland China",
+      "language": "Cantonese",
+      "media_type": "Film",
+      "editorial_fit": 83,
+      "psych_score": 9,
+      "mindbend_score": 6,
+      "darkness_score": 10,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-03",
+      "catalog_data": {
+        "original": "Zhi chi",
+        "creator": "Soi Cheang",
+        "cast": "Gordon Lam, Liu Yase, Mason Lee",
+        "runtime": "118 min",
+        "hook": "Two officers hunt a killer while their use of a vulnerable woman as bait makes the investigation itself dangerous.",
+        "why": "The closest match to I Saw the Devil is the erosion of the pursuers’ ethics. The mystery itself is comparatively direct.",
+        "genres": "Relentless, bleak crime drama",
+        "warnings": "Violence against women, mutilation",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Identity and synopsis",
+            "url": "https://tv.apple.com/hk/movie/limbo/umc.cmc.5yufgud2ndb5gk312e51h1h06?l=en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "imdb-tt27554366",
+      "title": "A Bloody Lucky Day",
+      "original_title": "운수 오진 날",
+      "release_year": 2023,
+      "country": "South Korea",
+      "language": "Korean",
+      "media_type": "TV Series",
+      "editorial_fit": 80,
+      "psych_score": 8,
+      "mindbend_score": 7,
+      "darkness_score": 9,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-03",
+      "catalog_data": {
+        "original": "운수 오진 날",
+        "creator": "Pil Gam-seong",
+        "cast": "Lee Sung-min, Yoo Yeon-seok, Lee Jeong-eun",
+        "runtime": "10 episodes",
+        "hook": "A taxi driver accepts a lucrative fare and gradually realizes his passenger poses a mortal threat.",
+        "why": "Its strongest link to I Saw the Devil is the unequal contest between two people, held in unusually close quarters.",
+        "genres": "Tense road crime thriller",
+        "warnings": "Serial murder and threats of violence",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Identity and synopsis",
+            "url": "https://www.tvmaze.com/shows/71803/a-bloody-lucky-day"
+          }
+        ],
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-01",
+          "source_url": "https://www.justwatch.com/ca/tv-show/a-bloody-lucky-day",
+          "status": "Aggregator report",
+          "summary": "JustWatch Canada lists Paramount+ and its channel subscriptions."
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "imdb-tt3108158",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.5/10",
+      "review_count": "6.6K votes",
+      "source_url": "https://www.imdb.com/title/tt3108158/ratings/",
+      "source_method": "IMDb direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt3108158",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "67%",
+      "review_count": "18 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_world_of_kanako_2014",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt3108158",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "62%",
+      "review_count": "250+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_world_of_kanako_2014",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt3108158",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "55/100",
+      "review_count": "5 reviews",
+      "source_url": "https://www.imdb.com/title/tt3108158/criticreviews/",
+      "source_method": "Metascore mirrored by IMDb",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt3089778",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.1/10",
+      "review_count": "11K votes",
+      "source_url": "https://www.imdb.com/title/tt3089778/",
+      "source_method": "IMDb direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt3089778",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "93%",
+      "review_count": "15 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_treatment",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt3089778",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "79%",
+      "review_count": "250+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_treatment",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt3089778",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.5/5",
+      "review_count": "~6K (mirror)",
+      "source_url": "https://mdblist.com/movie/6s1-the-treatment",
+      "source_method": "Letterboxd aggregate mirrored by MDBList",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt4900708",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.4/10",
+      "review_count": "7K votes",
+      "source_url": "https://www.imdb.com/title/tt4900708/maindetails",
+      "source_method": "IMDb direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt4900708",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "91%",
+      "review_count": "53 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/creepy",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt4900708",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "57%",
+      "review_count": "250+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/creepy",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt4900708",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "76/100",
+      "review_count": "13 reviews",
+      "source_url": "https://www.imdb.com/title/tt4900708/criticreviews/",
+      "source_method": "Metascore mirrored by IMDb",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt14032696",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.1/10",
+      "review_count": "4.5K votes",
+      "source_url": "https://www.imdb.com/title/tt14032696/",
+      "source_method": "IMDb direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt14032696",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "86%",
+      "review_count": "7 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/limbo_2021_2",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt14032696",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "75%",
+      "review_count": "fewer than 50 ratings",
+      "source_url": "https://www.rottentomatoes.com/m/limbo_2021_2",
+      "source_method": "RT direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt14032696",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.8/5",
+      "review_count": "~21.4K (mirror)",
+      "source_url": "https://mdblist.com/movie/kqi8-limbo",
+      "source_method": "Letterboxd aggregate mirrored by MDBList",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt27554366",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.3/10",
+      "review_count": "1K votes",
+      "source_url": "https://www.imdb.com/title/tt27554366/ratings/",
+      "source_method": "IMDb direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "title_id": "imdb-tt27554366",
+      "platform": "TVmaze",
+      "metric": "overall",
+      "display_value": "5.5/10",
+      "review_count": "4 votes",
+      "source_url": "https://www.tvmaze.com/shows/71803/a-bloody-lucky-day",
+      "source_method": "TVmaze direct, indexed snapshot",
+      "checked_on": "2026-12-03"
+    }
+  ],
+  "reach": [
+    {
+      "title_id": "imdb-tt3108158",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "IMDb reports 6.6K votes.",
+      "source_url": "https://www.imdb.com/title/tt3108158/ratings/",
+      "evidence_on": "2026-12-03",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "imdb-tt3089778",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "IMDb reports 11K votes.",
+      "source_url": "https://www.imdb.com/title/tt3089778/",
+      "evidence_on": "2026-12-03",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "imdb-tt4900708",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "IMDb reports 7K votes.",
+      "source_url": "https://www.imdb.com/title/tt4900708/maindetails",
+      "evidence_on": "2026-12-03",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "imdb-tt14032696",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "IMDb reports 4.5K votes.",
+      "source_url": "https://www.imdb.com/title/tt14032696/",
+      "evidence_on": "2026-12-03",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "imdb-tt27554366",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "IMDb reports 1K votes.",
+      "source_url": "https://www.imdb.com/title/tt27554366/ratings/",
+      "evidence_on": "2026-12-03",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    }
+  ],
+  "editorial_assessments": [
+    {
+      "id": "wikidata-Q22972803",
+      "psych": 9,
+      "twist": 10,
+      "dark": 9,
+      "source_url": "https://www.rogerebert.com/reviews/the-wailing-2016",
+      "rationale": "Competing explanations for a village outbreak repeatedly shift whom a parent can trust."
+    },
+    {
+      "id": "wikidata-Q41850450",
+      "psych": 8,
+      "twist": 6,
+      "dark": 8,
+      "source_url": "https://www.scmp.com/culture/film-tv/article/2137780/satans-slaves-film-review-indonesian-horror-hit-goes-haunted-house",
+      "rationale": "Grief and family vulnerability drive a slow domestic haunting. Its progression is clearer than its atmosphere is reassuring."
+    },
+    {
+      "id": "wikidata-Q65212218",
+      "psych": 8,
+      "twist": 8,
+      "dark": 9,
+      "source_url": "https://www.rottentomatoes.com/m/impetigore",
+      "rationale": "An inherited house links a family mystery to collective violence, giving discoveries about the past immediate moral stakes."
+    }
+  ]
+}

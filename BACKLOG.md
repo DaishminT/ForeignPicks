@@ -6,7 +6,7 @@
 - [x] Original production main `8514a4d` served identical application bytes; Actions regression and Pages deployment successful.
 - [x] PR #1 merged as 4ea3bfb; PR/main CI and Pages passed. Eight served assets/versioned URLs independently verified at 19:50 UTC.
 - [x] Final metadata/reception function v6 deployed; exact source and JWT=true read back.
-- [ ] Observe a genuine scheduled nightly research write/read-back and canonical ledger. Completed automation status is insufficient; zero verified nightly rows at audit.
+- [x] Scheduled write/read-back passed December 3 at 05:00:25 UTC. Five new titles, three updated profiles and a verified nightly ledger. Actual receipt in an open authenticated browser remains to be observed.
 - [ ] Owner + second member real browser acceptance, including sign-in, import, automatic refresh during real DB change, unsaved feedback, exports, invitation, independent verdicts/Cortex and Watch Together. Owner agreed; see DEPLOY.md.
 - [ ] Real unrelated-account isolation acceptance. Rollback-only SQL role tests passed; not a substitute for actual sessions.
 

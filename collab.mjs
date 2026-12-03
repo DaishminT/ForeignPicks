@@ -1,4 +1,4 @@
-import { mountTogether } from './together.mjs?v=164';
+import { mountTogether } from './together.mjs?v=1705';
 /* Foreign Picks v1.5 — invitation-based collaboration.
    Only a publishable Supabase client is used. All authorization is enforced by Postgres RLS / checked RPCs.
    Member records are read through RLS and limited to selected collection membership. */

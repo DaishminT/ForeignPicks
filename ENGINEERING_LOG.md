@@ -45,3 +45,9 @@ The reception parser was exercised against actual retrieved RT/Metacritic HTML, 
 
 - Owner reported v1.6.3 in the UI. A fresh production HTML fetch confirmed the hero label was hard-coded to v1.6.3 even though the deployed assets matched the v1.7 implementation. Prior byte checks proved delivery but missed this stale content.
 - Updated hero, footer and collaboration heading to v1.7 RC, matching the pending acceptance status. Existing desktop/mobile catalog browser cases passed (2/2); no database changes. Deployment must pass PR/main CI, Pages and served-byte verification before reporting this correction live.
+
+## December 3 — discovery delivery and Cortex
+
+Live SQL found three watched ratings and zero matching editorial dimension triples. The persisted count had measured eligible dimension samples. Corrected the saved rating count to three and verified equal foundation weights in Supabase. The five-dimension-rated-title learning threshold still applies. Shared predictions and training now use the same two-person score. Existing evolution records retain their historical weights.
+
+Published only fp_research_runs to Supabase Realtime. The authenticated site now listens for committed ledger changes and refreshes the catalog, respecting unsaved edits and retaining polling for recovery. The December 2 scheduled report disclosed failed verification and the database contained no nightly run. Replaced its schedule with the same 23:59 Toronto task in the engineering conversation with connected tools, updated the discovery rubric to equal thirds and required write/read-back before reporting. The previous schedule is paused. New task Automation_e68a1e54e6288191a1d19aad43b2f6e1 requires verification on an actual scheduled execution.

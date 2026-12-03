@@ -86,3 +86,14 @@ test('sign-in errors stay visible and re-enable the controls',async({page})=>{
  await expect(page.locator('#gateMessage')).toContainText('Fixture email failure');
  await expect(page.locator('#loginSubmit')).toBeEnabled();
 });
+
+test('nightly ledger event refreshes discoveries before the polling interval',async({page})=>{
+ await page.clock.install();
+ await boot(page);
+ await expect(page.locator('#catalogLastChecked')).toContainText('Catalog checked');
+ await page.evaluate(()=>{
+   fixture.db.fp_titles[0].title='Verified nightly discovery';
+   fixture.notifyNightly();
+ });
+ await expect(page.locator('#discoverTable')).toContainText('Verified nightly discovery');
+});

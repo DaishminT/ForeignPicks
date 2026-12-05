@@ -55,3 +55,7 @@ Published only fp_research_runs to Supabase Realtime. The authenticated site now
 ## December 3 scheduled execution
 
 The December 2 Toronto occurrence synced at 05:00:25 UTC on December 3. Verified five catalog inserts, three editorial profile updates, 18 reception rows and five reach rows, then reselected the canonical ledger. The catalog now contains 41 titles including the 20 originals. Public research export is in evidence/2026-12-03-nightly.json. Outstanding acceptance includes observing delivery in an already-open authenticated browser and member-account checks.
+
+## December 4 Toronto scheduled execution
+
+Verified six new titles, 29 review rows, seven reach rows and the updated footprint for Hope. Independently compared intended fields before writing and re-reading nightly:2026-12-04:23:59 at 2026-12-05 05:02:52 UTC. Catalog count 47. Public export in evidence/2026-12-05-nightly.json. No December 3 Toronto ledger was present. The cloud executor failed to start. Signed-in live event receipt and two-member acceptance are still open.

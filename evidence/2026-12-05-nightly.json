@@ -1,0 +1,613 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-04:23:59",
+    "run_at": "2026-12-05 05:02:52.336327+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 0,
+      "updated": 1,
+      "inserted": 6,
+      "readback_verified": true,
+      "reach_rows_written": 7,
+      "review_rows_written": 29
+    },
+    "catalog_size": 47
+  },
+  "titles": [
+    {
+      "id": "fp-detention-2019",
+      "title": "Detention",
+      "original_title": "返校",
+      "release_year": 2019,
+      "country": "Taiwan",
+      "language": "Mandarin",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 9,
+      "editorial_fit": 90,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-05",
+      "catalog_data": {
+        "creator": "John Hsu",
+        "cast": "Gingle Wang, Fu Meng-po",
+        "runtime": "102 min",
+        "hook": "Two students search a school emptied of familiar faces during Taiwan’s White Terror.",
+        "why": "A forbidden reading group gives the ghost story a precise moral question: what does it cost someone else when you protect yourself? Closest to The Wailing for guilt and to The Handmaiden for shifting perspective.",
+        "genres": "Historical folk horror; measured, mournful",
+        "warnings": "Political persecution, torture, suicide",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Film or series details",
+            "url": "https://www.rottentomatoes.com/m/detention_2021"
+          },
+          {
+            "label": "Reception snapshot",
+            "url": "https://thehorrormovietracker.com/movie/614017"
+          }
+        ],
+        "availability_evidence": {
+          "region": "CA",
+          "status": "Aggregator report",
+          "source_url": "https://www.justwatch.com/ca/movie/detention-2019",
+          "checked_on": "2026-12-05",
+          "summary": "JustWatch Canada lists Tubi with ads and Apple TV Store rental or purchase."
+        }
+      }
+    },
+    {
+      "id": "fp-the-empty-man-2020",
+      "title": "The Empty Man",
+      "original_title": null,
+      "release_year": 2020,
+      "country": "United States / South Africa",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 8,
+      "mindbend_score": 10,
+      "darkness_score": 9,
+      "editorial_fit": 90,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-05",
+      "catalog_data": {
+        "creator": "David Prior",
+        "cast": "James Badge Dale, Marin Ireland",
+        "runtime": "137 min",
+        "hook": "Missing teenagers draw a former detective toward a local legend and an organized occult group.",
+        "why": "As in The Wailing, what the investigator believes becomes part of the mystery. Its long detours make this the most formally adventurous choice.",
+        "genres": "Occult procedural; expansive, slow-burning",
+        "warnings": "Suicide imagery, violence, cult coercion",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Film or series details",
+            "url": "https://www.rottentomatoes.com/m/the_empty_man"
+          },
+          {
+            "label": "Reception snapshot",
+            "url": "https://mdblist.com/movie/1jr7-the-empty-man"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-angel-heart-1987",
+      "title": "Angel Heart",
+      "original_title": null,
+      "release_year": 1987,
+      "country": "United Kingdom / United States",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 9,
+      "editorial_fit": 90,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-05",
+      "catalog_data": {
+        "creator": "Alan Parker",
+        "cast": "Mickey Rourke, Robert De Niro, Lisa Bonet",
+        "runtime": "113 min",
+        "hook": "A private eye follows a missing singer’s trail from Harlem to New Orleans as his witnesses begin to die.",
+        "why": "Its link to Oldboy is personal: the investigator’s need to finish the job becomes more disturbing with every answer.",
+        "genres": "Occult noir; feverish, gradually accelerating",
+        "warnings": "Sexual content, ritual violence, murder",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Film or series details",
+            "url": "https://www.rottentomatoes.com/m/1000959-angel_heart"
+          },
+          {
+            "label": "Reception snapshot",
+            "url": "https://ducktracktv.com/title/tmdb/movie/635/angel-heart"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-night-house-2020",
+      "title": "The Night House",
+      "original_title": null,
+      "release_year": 2020,
+      "country": "United States / United Kingdom",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 8,
+      "editorial_fit": 83,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-05",
+      "catalog_data": {
+        "creator": "David Bruckner",
+        "cast": "Rebecca Hall, Sarah Goldberg",
+        "runtime": "107 min (RogerEbert.com)",
+        "hook": "A widow investigates the lakeside home her husband built after his sudden death.",
+        "why": "The strongest link to Impetigore is a home that acquires a different meaning as family secrets come to light. Hall makes the grief convincing even before the haunting begins.",
+        "genres": "Psychological ghost story; restrained, intimate",
+        "warnings": "Suicide, bereavement, violence",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Film or series details",
+            "url": "https://www.rottentomatoes.com/m/the_night_house"
+          },
+          {
+            "label": "Reception snapshot",
+            "url": "https://mdblist.com/movie/44dio-the-night-house"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-invitation-2015",
+      "title": "The Invitation",
+      "original_title": null,
+      "release_year": 2015,
+      "country": "United States",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 8,
+      "editorial_fit": 83,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-05",
+      "catalog_data": {
+        "creator": "Karyn Kusama",
+        "cast": "Logan Marshall-Green, Tammy Blanchard, Emayatzy Corinealdi",
+        "runtime": "99 min",
+        "hook": "A man returns to his former home for a dinner hosted by his ex-wife and her new husband.",
+        "why": "Like Burning, it asks how long a reasonable person can trust a suspicion nobody else will acknowledge. Dinner etiquette does much of the frightening work.",
+        "genres": "Chamber thriller; patient, socially uncomfortable",
+        "warnings": "Bereavement, self-harm, violence",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Film or series details",
+            "url": "https://www.rottentomatoes.com/m/the_invitation"
+          },
+          {
+            "label": "Reception snapshot",
+            "url": "https://mdblist.com/movie/1f1-the-invitation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-outsider-2020",
+      "title": "The Outsider",
+      "original_title": null,
+      "release_year": 2020,
+      "country": "United States",
+      "language": "English",
+      "media_type": "Miniseries",
+      "psych_score": 8,
+      "mindbend_score": 8,
+      "darkness_score": 9,
+      "editorial_fit": 83,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-05",
+      "catalog_data": {
+        "creator": "Richard Price (developed for television)",
+        "cast": "Ben Mendelsohn, Cynthia Erivo, Jason Bateman",
+        "runtime": "10 episodes",
+        "hook": "A detective and an outside investigator confront seemingly irreconcilable evidence in a child murder case.",
+        "why": "For someone who likes both Memories of Murder and The Wailing, the appeal is watching a police investigation run up against the limits of its own rules.",
+        "genres": "Supernatural crime drama; deliberate, somber",
+        "warnings": "Child murder, grief, violence",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Film or series details",
+            "url": "https://www.rottentomatoes.com/tv/the_outsider"
+          },
+          {
+            "label": "Reception snapshot",
+            "url": "https://mdblist.com/show/8gzd-the-outsider/season/1"
+          }
+        ]
+      }
+    }
+  ],
+  "reception": [
+    {
+      "title_id": "fp-detention-2019",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.3/5",
+      "review_count": null,
+      "source_url": "https://thehorrormovietracker.com/movie/614017",
+      "source_method": "Horror Movie Tracker mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-detention-2019",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "86%",
+      "review_count": "43 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/detention_2021",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-detention-2019",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "85%",
+      "review_count": "fewer than 50 ratings",
+      "source_url": "https://www.rottentomatoes.com/m/detention_2021",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-detention-2019",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.6/10",
+      "review_count": "4.5K votes",
+      "source_url": "https://www.imdb.com/title/tt10805432/",
+      "source_method": "IMDb direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-detention-2019",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "67/100",
+      "review_count": null,
+      "source_url": "https://thehorrormovietracker.com/movie/614017",
+      "source_method": "Horror Movie Tracker mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-empty-man-2020",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.1/5",
+      "review_count": null,
+      "source_url": "https://mdblist.com/movie/1jr7-the-empty-man",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-empty-man-2020",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "73%",
+      "review_count": "30 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_empty_man",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-empty-man-2020",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "39%",
+      "review_count": "100+ verified ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_empty_man",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-empty-man-2020",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.2/10",
+      "review_count": "53K votes",
+      "source_url": "https://mdblist.com/movie/1jr7-the-empty-man",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-angel-heart-1987",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.7/5",
+      "review_count": null,
+      "source_url": "https://ducktracktv.com/title/tmdb/movie/635/angel-heart",
+      "source_method": "DuckTrack mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-angel-heart-1987",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "81%",
+      "review_count": "32 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/1000959-angel_heart",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-angel-heart-1987",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "81%",
+      "review_count": "25,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/1000959-angel_heart",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-angel-heart-1987",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.2/10",
+      "review_count": "106,602 votes",
+      "source_url": "https://ducktracktv.com/title/tmdb/movie/635/angel-heart",
+      "source_method": "DuckTrack mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-angel-heart-1987",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "61/100",
+      "review_count": null,
+      "source_url": "https://ducktracktv.com/title/tmdb/movie/635/angel-heart",
+      "source_method": "DuckTrack mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-night-house-2020",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.3/5",
+      "review_count": null,
+      "source_url": "https://mdblist.com/movie/44dio-the-night-house",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-night-house-2020",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "88%",
+      "review_count": "210 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_night_house",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-night-house-2020",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "69%",
+      "review_count": "250+ verified ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_night_house",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-night-house-2020",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.4/10",
+      "review_count": "81.7K votes",
+      "source_url": "https://mdblist.com/movie/44dio-the-night-house",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-night-house-2020",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "68/100",
+      "review_count": null,
+      "source_url": "https://mdblist.com/movie/44dio-the-night-house",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-invitation-2015",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.3/5",
+      "review_count": null,
+      "source_url": "https://mdblist.com/movie/1f1-the-invitation",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-invitation-2015",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "90%",
+      "review_count": "119 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_invitation",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-invitation-2015",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "69%",
+      "review_count": "10,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_invitation",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-invitation-2015",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.6/10",
+      "review_count": "130.7K votes",
+      "source_url": "https://mdblist.com/movie/1f1-the-invitation",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-invitation-2015",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "74/100",
+      "review_count": null,
+      "source_url": "https://mdblist.com/movie/1f1-the-invitation",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-outsider-2020",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.6/5",
+      "review_count": null,
+      "source_url": "https://mdblist.com/show/8gzd-the-outsider/season/1",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-outsider-2020",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "91%",
+      "review_count": "series average",
+      "source_url": "https://www.rottentomatoes.com/tv/the_outsider",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-outsider-2020",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "81%",
+      "review_count": "series average",
+      "source_url": "https://www.rottentomatoes.com/tv/the_outsider",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-outsider-2020",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.6/10",
+      "review_count": "121.5K votes",
+      "source_url": "https://mdblist.com/show/8gzd-the-outsider/season/1",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "title_id": "fp-the-outsider-2020",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "68/100",
+      "review_count": null,
+      "source_url": "https://mdblist.com/show/8gzd-the-outsider/season/1",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-05"
+    }
+  ],
+  "reach": [
+    {
+      "title_id": "fp-detention-2019",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "4.5K IMDb votes reported.",
+      "source_url": "https://www.imdb.com/title/tt10805432/",
+      "evidence_on": "2026-12-05",
+      "methodology": "Self-selected rating footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-empty-man-2020",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "53K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/1jr7-the-empty-man",
+      "evidence_on": "2026-12-05",
+      "methodology": "Self-selected rating footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-angel-heart-1987",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "106,602 IMDb votes reported.",
+      "source_url": "https://ducktracktv.com/title/tmdb/movie/635/angel-heart",
+      "evidence_on": "2026-12-05",
+      "methodology": "Self-selected rating footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-night-house-2020",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "81.7K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/44dio-the-night-house",
+      "evidence_on": "2026-12-05",
+      "methodology": "Self-selected rating footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-invitation-2015",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "130.7K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/1f1-the-invitation",
+      "evidence_on": "2026-12-05",
+      "methodology": "Self-selected rating footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-outsider-2020",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "121.5K IMDb votes reported.",
+      "source_url": "https://mdblist.com/show/8gzd-the-outsider/season/1",
+      "evidence_on": "2026-12-05",
+      "methodology": "Self-selected rating footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "wikidata-Q117429496",
+      "signal_type": "reach",
+      "platform": "Korean Film Council",
+      "evidence_status": "Documented reach",
+      "summary": "4,603,271 Korean theatrical admissions, reported through December 3, 2026.",
+      "source_url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20233219",
+      "evidence_on": "2026-12-03",
+      "methodology": "KOFIC cumulative domestic admissions",
+      "confidence": "High"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-05:23:59",
+    "run_at": "2026-12-06 04:58:33.146532+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 0,
+      "updated": 1,
+      "inserted": 6,
+      "readback_verified": true,
+      "reach_rows_written": 6,
+      "review_rows_written": 27
+    },
+    "catalog_size": 53
+  },
+  "titles": [
+    {
+      "id": "fp-perfect-blue-1997",
+      "title": "Perfect Blue",
+      "original_title": "パーフェクトブルー",
+      "release_year": 1997,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "editorial_fit": 93,
+      "psych_score": 10,
+      "mindbend_score": 10,
+      "darkness_score": 8,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-06",
+      "catalog_data": {
+        "creator": "Satoshi Kon",
+        "cast": "Junko Iwao, Rica Matsumoto",
+        "runtime": "81 min",
+        "hook": "A pop idol leaves her group for an acting career. A stalker and an unfamiliar version of her own public image follow her.",
+        "why": "As in The Handmaiden, a scene can mean something different the second you see it. Kon lets the cuts themselves put you inside Mima’s uncertainty.",
+        "genres": "Psychological suspense anime; increasingly disorienting",
+        "warnings": "Stalking, sexual violence, exploitation",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Criticism, cast and synopsis",
+            "url": "https://www.rottentomatoes.com/m/perfect_blue_1999"
+          },
+          {
+            "label": "Original production",
+            "url": "https://madhouse.co.jp/english/works/movie_perfectblue/"
+          },
+          {
+            "label": "Japanese audio and English subtitles on the Canadian Apple listing",
+            "url": "https://tv.apple.com/ca/movie/perfect-blue/umc.cmc.32vyvgm93ui4f12azahnlvip1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-pulse-2001",
+      "title": "Pulse",
+      "original_title": "回路 (Kairo)",
+      "release_year": 2001,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "editorial_fit": 90,
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 10,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-06",
+      "catalog_data": {
+        "creator": "Kiyoshi Kurosawa",
+        "cast": "Haruhiko Kato, Kumiko Aso",
+        "runtime": "119 min",
+        "hook": "Two groups of young people encounter unsettling images online as people begin disappearing from Tokyo.",
+        "why": "The strongest match for the dread you liked in The Wailing: deserted rooms make loneliness visible long before anyone explains the haunting.",
+        "genres": "Supernatural horror; slow and spare",
+        "warnings": "Suicide, isolation, death",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Criticism, cast and synopsis",
+            "url": "https://www.rottentomatoes.com/m/pulse_2005"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-sharp-objects-2018",
+      "title": "Sharp Objects",
+      "original_title": null,
+      "release_year": 2018,
+      "country": "United States",
+      "language": "English",
+      "media_type": "Miniseries",
+      "editorial_fit": 90,
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 10,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-06",
+      "catalog_data": {
+        "creator": "Marti Noxon; directed by Jean-Marc Vallée",
+        "cast": "Amy Adams, Patricia Clarkson, Eliza Scanlen",
+        "runtime": "8 episodes",
+        "hook": "A reporter returns to her Missouri hometown to investigate violence against two girls while staying with her estranged family.",
+        "why": "Like Memories of Murder, the mystery reveals what a community tolerates. Family conversations carry as much menace as the investigation.",
+        "genres": "Southern Gothic crime drama; deliberate",
+        "warnings": "Self-harm, child murder, abuse",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Criticism, cast and synopsis",
+            "url": "https://www.rottentomatoes.com/tv/sharp_objects/s01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-invisible-guest-2016",
+      "title": "The Invisible Guest",
+      "original_title": "Contratiempo",
+      "release_year": 2016,
+      "country": "Spain",
+      "language": "Spanish",
+      "media_type": "Film",
+      "editorial_fit": 83,
+      "psych_score": 7,
+      "mindbend_score": 10,
+      "darkness_score": 8,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-06",
+      "catalog_data": {
+        "creator": "Oriol Paulo",
+        "cast": "Mario Casas, Ana Wagener, Bárbara Lennie",
+        "runtime": "106 min",
+        "hook": "A businessman accused of murder rehearses his account of a locked-room death with a lawyer.",
+        "why": "For the pleasure of revising a theory, this is closest to The Call: the same details rearrange themselves each time the witness starts again.",
+        "genres": "Puzzle thriller; brisk",
+        "warnings": "Murder, bereavement",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Criticism, cast and synopsis",
+            "url": "https://www.rottentomatoes.com/m/the_invisible_guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-guilty-2018",
+      "title": "The Guilty",
+      "original_title": "Den skyldige",
+      "release_year": 2018,
+      "country": "Denmark",
+      "language": "Danish",
+      "media_type": "Film",
+      "editorial_fit": 80,
+      "psych_score": 8,
+      "mindbend_score": 8,
+      "darkness_score": 8,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-06",
+      "catalog_data": {
+        "creator": "Gustav Möller",
+        "cast": "Jakob Cedergren, Jessica Dinnage",
+        "runtime": "85 min",
+        "hook": "An emergency dispatcher loses contact with a woman he believes has been abducted. He has only voices and background sounds to act on.",
+        "why": "Like the investigators in Memories of Murder, he hears evidence through assumptions of his own. A single room makes the cost of a wrong guess unusually immediate.",
+        "genres": "Real-time crime thriller; taut",
+        "warnings": "Family trauma, child harm",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Criticism, cast and synopsis",
+            "url": "https://www.rottentomatoes.com/m/the_guilty_2018"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-secrets-2026",
+      "title": "Secrets",
+      "original_title": null,
+      "release_year": 2026,
+      "country": "Indonesia",
+      "language": "Indonesian",
+      "media_type": "Film",
+      "editorial_fit": 80,
+      "psych_score": 9,
+      "mindbend_score": 7,
+      "darkness_score": 8,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-06",
+      "catalog_data": {
+        "creator": "Ravi Bharwani",
+        "cast": "Sha Ine Febriyanti, Abimana Aryasatya, Shenina Cinnamon",
+        "runtime": "130 min",
+        "hook": "Sixteen years after leaving an abusive husband, Parni faces his return and the possibility that her daughter will learn what she concealed.",
+        "why": "For an Impetigore viewer, the draw is a mother’s decision about what her child can safely know. Critics disagree about how well the final stretch earns that tension.",
+        "genres": "Domestic psychological thriller; escalating",
+        "warnings": "Domestic and sexual violence, trauma",
+        "confidence": "Provisional · opening week",
+        "sources": [
+          {
+            "label": "Criticism, cast and synopsis",
+            "url": "https://www.rottentomatoes.com/m/secrets_2026"
+          },
+          {
+            "label": "Global release date",
+            "url": "https://about.netflix.com/en/news/netflix-unveils-teaser-for-secrets-ravi-bharwanis-first-film-in-eight-years-premiering-december-3"
+          },
+          {
+            "label": "CNN Indonesia review, December 4",
+            "url": "https://www.cnnindonesia.com/hiburan/20261202145701-220-1434138/review-film-secrets"
+          }
+        ],
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-06",
+          "source_url": "https://www.netflix.com/ca/title/81715670",
+          "status": "Provider listing",
+          "summary": "Netflix Canada lists Secrets (2026)."
+        }
+      }
+    }
+  ],
+  "reception": [
+    {
+      "title_id": "fp-perfect-blue-1997",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.4/5",
+      "review_count": "1.4M reported by mirror",
+      "source_url": "https://mdblist.com/movie/bsgx-perfect-blue",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-perfect-blue-1997",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.0/10",
+      "review_count": "129.7K votes",
+      "source_url": "https://mdblist.com/movie/bsgx-perfect-blue",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-perfect-blue-1997",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "88%",
+      "review_count": "59 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/perfect_blue_1999",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-perfect-blue-1997",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "89%",
+      "review_count": "10,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/perfect_blue_1999",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-perfect-blue-1997",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "67/100",
+      "review_count": "17 reviews",
+      "source_url": "https://mdblist.com/movie/bsgx-perfect-blue",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-pulse-2001",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.7/5",
+      "review_count": "199.2K reported by mirror",
+      "source_url": "https://mdblist.com/movie/649-pulse",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-pulse-2001",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.6/10",
+      "review_count": "33.1K votes",
+      "source_url": "https://mdblist.com/movie/649-pulse",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-pulse-2001",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "75%",
+      "review_count": "53 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/pulse_2005",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-pulse-2001",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "60%",
+      "review_count": "10,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/pulse_2005",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-pulse-2001",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "68/100",
+      "review_count": "21 reviews",
+      "source_url": "https://mdblist.com/movie/649-pulse",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-sharp-objects-2018",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.3/5",
+      "review_count": "197.3K reported by mirror",
+      "source_url": "https://mdblist.com/show/zty-sharp-objects",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-sharp-objects-2018",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.0/10",
+      "review_count": "143.8K votes",
+      "source_url": "https://mdblist.com/show/zty-sharp-objects",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-sharp-objects-2018",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "92%",
+      "review_count": "293 reviews",
+      "source_url": "https://www.rottentomatoes.com/tv/sharp_objects/s01",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-sharp-objects-2018",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "83%",
+      "review_count": "1,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/tv/sharp_objects/s01",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-sharp-objects-2018",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "78/100",
+      "review_count": "41 reviews",
+      "source_url": "https://mdblist.com/show/zty-sharp-objects",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-invisible-guest-2016",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.0/5",
+      "review_count": "215.5K reported by mirror",
+      "source_url": "https://mdblist.com/movie/1ar-the-invisible-guest",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-invisible-guest-2016",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.0/10",
+      "review_count": "220K votes",
+      "source_url": "https://mdblist.com/movie/1ar-the-invisible-guest",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-invisible-guest-2016",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "67%",
+      "review_count": "9 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_invisible_guest",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-invisible-guest-2016",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "87%",
+      "review_count": "1,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_invisible_guest",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-guilty-2018",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.9/5",
+      "review_count": "86.2K reported by mirror",
+      "source_url": "https://mdblist.com/movie/1asu-the-guilty",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-guilty-2018",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.5/10",
+      "review_count": "70.6K votes",
+      "source_url": "https://mdblist.com/movie/1asu-the-guilty",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-guilty-2018",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "98%",
+      "review_count": "122 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_guilty_2018",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-guilty-2018",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "87%",
+      "review_count": "1,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_guilty_2018",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-guilty-2018",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "83/100",
+      "review_count": "23 reviews",
+      "source_url": "https://mdblist.com/movie/1asu-the-guilty",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-the-guilty-2018",
+      "platform": "RogerEbert.com",
+      "metric": "review",
+      "display_value": "3.5/4",
+      "review_count": "Brian Tallerico, October 19, 2018",
+      "source_url": "https://mdblist.com/movie/1asu-the-guilty",
+      "source_method": "MDBList score; reviewer and date checked against RogerEbert.com",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-secrets-2026",
+      "platform": "Digital Mafia Talkies",
+      "metric": "review",
+      "display_value": "1/5",
+      "review_count": "Pramit Chatterjee",
+      "source_url": "https://www.rottentomatoes.com/m/secrets_2026",
+      "source_method": "Individual critic, reproduced on Rotten Tomatoes",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "title_id": "fp-secrets-2026",
+      "platform": "Heaven of Horror",
+      "metric": "review",
+      "display_value": "3/5",
+      "review_count": "Karina Adelgaard",
+      "source_url": "https://www.rottentomatoes.com/m/secrets_2026",
+      "source_method": "Individual critic, reproduced on Rotten Tomatoes",
+      "checked_on": "2026-12-06"
+    }
+  ],
+  "reach": [
+    {
+      "title_id": "fp-perfect-blue-1997",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "129.7K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/bsgx-perfect-blue",
+      "evidence_on": "2026-12-06",
+      "methodology": "Self-selected voting population",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-pulse-2001",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "33.1K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/649-pulse",
+      "evidence_on": "2026-12-06",
+      "methodology": "Self-selected voting population",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-sharp-objects-2018",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "143.8K IMDb votes reported.",
+      "source_url": "https://mdblist.com/show/zty-sharp-objects",
+      "evidence_on": "2026-12-06",
+      "methodology": "Self-selected voting population",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-invisible-guest-2016",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "220K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/1ar-the-invisible-guest",
+      "evidence_on": "2026-12-06",
+      "methodology": "Self-selected voting population",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-guilty-2018",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "70.6K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/1asu-the-guilty",
+      "evidence_on": "2026-12-06",
+      "methodology": "Self-selected voting population",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-secrets-2026",
+      "signal_type": "reach",
+      "platform": "Rotten Tomatoes",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "RT lists fewer than 50 audience ratings in its opening-week snapshot.",
+      "source_url": "https://www.rottentomatoes.com/m/secrets_2026",
+      "evidence_on": "2026-12-06",
+      "methodology": "Self-selected rating footprint",
+      "confidence": "Medium"
+    }
+  ],
+  "provider_update": {
+    "id": "fp-the-empty-man-2020",
+    "availability_evidence": {
+      "region": "CA",
+      "checked_on": "2026-12-06",
+      "source_url": "https://www.disneyplus.com/fr-ca/browse/entity-ea56ce1d-9924-4b4c-8acc-63e2146ab901",
+      "status": "Provider listing",
+      "summary": "Disney+ Canada lists the 2020 David Prior film and indicates subtitles/CC."
+    }
+  }
+}

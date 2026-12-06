@@ -59,3 +59,7 @@ The December 2 Toronto occurrence synced at 05:00:25 UTC on December 3. Verified
 ## December 4 Toronto scheduled execution
 
 Verified six new titles, 29 review rows, seven reach rows and the updated footprint for Hope. Independently compared intended fields before writing and re-reading nightly:2026-12-04:23:59 at 2026-12-05 05:02:52 UTC. Catalog count 47. Public export in evidence/2026-12-05-nightly.json. No December 3 Toronto ledger was present. The cloud executor failed to start. Signed-in live event receipt and two-member acceptance are still open.
+
+## December 5 Toronto scheduled execution
+
+Verified six new titles, 27 reception records, six reach records and Canadian provider evidence for The Empty Man. Re-read nightly:2026-12-05:23:59 at 04:58:33 UTC December 6. The actual timestamp precedes the nominal minute; the scheduled invocation arrived early. Catalog count 53. Research export commit dea7dd550706a5bede21127954c3ab98ef9000b7. The cloud checkout was unavailable. Actual open-session receipt and owner/member acceptance remain open.

@@ -1,0 +1,627 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-06:23:59",
+    "run_at": "2026-12-07 04:58:48.046169+00",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 0,
+      "updated": 1,
+      "inserted": 6,
+      "readback_verified": true,
+      "reach_rows_written": 6,
+      "review_rows_written": 29
+    },
+    "research_status": "synced",
+    "catalog_size": 59
+  },
+  "titles": [
+    {
+      "id": "fp-incantation-2022",
+      "title": "Incantation",
+      "original_title": "咒 (Zhou)",
+      "release_year": 2022,
+      "country": "Taiwan",
+      "language": "Mandarin",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 9,
+      "editorial_fit": 90,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-07",
+      "catalog_data": {
+        "creator": "Kevin Ko",
+        "cast": "Tsai Hsuan-yen, Huang Sin-ting",
+        "runtime": "110 min",
+        "hook": "A mother records an appeal for help after a religious taboo she broke years earlier threatens her daughter.",
+        "why": "The ritual gives the viewer a decision to make. That joins religious dread to personal responsibility in a way that recalls The Wailing.",
+        "genres": "Found-footage folk horror; fragmented, escalating",
+        "warnings": "Child endangerment, body horror, disturbing rituals",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Synopsis and direct reception",
+            "url": "https://www.rottentomatoes.com/m/incantation"
+          },
+          {
+            "label": "Rating snapshots",
+            "url": "https://mdblist.com/movie/tt18968540"
+          }
+        ],
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-07",
+          "status": "Provider listing",
+          "source_url": "https://www.netflix.com/ca/title/81599888",
+          "summary": "Netflix Canada lists original audio and English subtitles."
+        }
+      }
+    },
+    {
+      "id": "fp-the-orphanage-2007",
+      "title": "The Orphanage",
+      "original_title": "El orfanato",
+      "release_year": 2007,
+      "country": "Spain / Mexico",
+      "language": "Spanish",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 9,
+      "editorial_fit": 87,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-07",
+      "catalog_data": {
+        "creator": "J. A. Bayona",
+        "cast": "Belén Rueda, Fernando Cayo, Roger Príncep",
+        "runtime": "105 min",
+        "hook": "Laura reopens the orphanage where she grew up. When her son disappears, his games become the only clues she has left.",
+        "why": "As in Impetigore, a familiar building holds a history the adults have misunderstood. A mother’s grief gives the mystery its urgency.",
+        "genres": "Gothic ghost story; patient, elegiac",
+        "warnings": "Missing children, bereavement, injury",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Synopsis and direct reception",
+            "url": "https://www.rottentomatoes.com/m/the_orphanage"
+          },
+          {
+            "label": "Rating snapshots",
+            "url": "https://mdblist.com/movie/bjgb-the-orphanage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-machinist-2004",
+      "title": "The Machinist",
+      "original_title": "El maquinista",
+      "release_year": 2004,
+      "country": "Spain / UK / US / France",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 8,
+      "editorial_fit": 87,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-07",
+      "catalog_data": {
+        "creator": "Brad Anderson",
+        "cast": "Christian Bale, Jennifer Jason Leigh, Aitana Sánchez-Gijón",
+        "runtime": "101 min",
+        "hook": "An exhausted factory worker tries to account for a stranger at work and notes he cannot remember leaving.",
+        "why": "For an Oldboy viewer, the attraction is a man following clues whose meaning could undo his picture of himself. Industrial routine makes each small inconsistency stand out.",
+        "genres": "Psychological mystery; spare, obsessive",
+        "warnings": "Severe emaciation, workplace injury, guilt",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Synopsis and direct reception",
+            "url": "https://www.rottentomatoes.com/m/machinist"
+          },
+          {
+            "label": "Rating snapshots",
+            "url": "https://mdblist.com/movie/wn-the-machinist"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-others-2001",
+      "title": "The Others",
+      "original_title": "Los otros",
+      "release_year": 2001,
+      "country": "Spain",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 8,
+      "mindbend_score": 9,
+      "darkness_score": 8,
+      "editorial_fit": 83,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-07",
+      "catalog_data": {
+        "creator": "Alejandro Amenábar",
+        "cast": "Nicole Kidman, Fionnula Flanagan, Alakina Mann",
+        "runtime": "101 min",
+        "hook": "A mother keeps a dark house for her light-sensitive children. Small violations of its rules convince her someone else is inside.",
+        "why": "As in The Handmaiden, the rules of a household quietly teach you whose account to believe. The locked doors and drawn curtains make that trust feel reasonable.",
+        "genres": "Gothic mystery; quiet, tightly controlled",
+        "warnings": "Threats to children, grief, wartime loss",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Synopsis and direct reception",
+            "url": "https://www.rottentomatoes.com/m/1109257-others"
+          },
+          {
+            "label": "Rating snapshots",
+            "url": "https://mdblist.com/movie/w7-the-others"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fp-the-chestnut-man-2021",
+      "title": "The Chestnut Man",
+      "original_title": "Kastanjemanden",
+      "release_year": 2021,
+      "country": "Denmark",
+      "language": "Danish",
+      "media_type": "TV Series",
+      "psych_score": 8,
+      "mindbend_score": 8,
+      "darkness_score": 9,
+      "editorial_fit": 83,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-07",
+      "catalog_data": {
+        "creator": "Søren Sveistrup, Dorte W. Høgh, David Sandreuter",
+        "cast": "Danica Curcic, Mikkel Boe Følsgaard, Iben Dorner",
+        "runtime": "2 seasons, 6 episodes each (2021 and 2026)",
+        "hook": "A tiny chestnut figure left at a murder scene connects two detectives to the unresolved disappearance of a politician’s daughter.",
+        "why": "The Memories of Murder connection is the strain an unresolved case puts on the next investigation. The figure gives the police a lead and a reason to doubt their earlier conclusions.",
+        "genres": "Nordic crime procedural; methodical, grim",
+        "warnings": "Child abuse, murder, mutilation",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Synopsis and direct reception",
+            "url": "https://www.rottentomatoes.com/tv/the_chestnut_man"
+          },
+          {
+            "label": "Rating snapshots",
+            "url": "https://mdblist.com/show/ju8v-the-chestnut-man"
+          }
+        ],
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-07",
+          "status": "Provider listing",
+          "source_url": "https://www.netflix.com/ca/title/81039388",
+          "summary": "Netflix Canada lists original audio and English subtitles."
+        }
+      }
+    },
+    {
+      "id": "imdb-tt38708063",
+      "title": "The Assassin(s)",
+      "original_title": "암살자(들) / Amsalja(deul)",
+      "release_year": 2026,
+      "country": "South Korea",
+      "language": "Korean",
+      "media_type": "Film",
+      "psych_score": 7,
+      "mindbend_score": 8,
+      "darkness_score": 8,
+      "editorial_fit": 77,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-07",
+      "catalog_data": {
+        "creator": "Hur Jin-ho",
+        "cast": "Yoo Hai-jin, Park Hae-il, Lee Min-ho",
+        "runtime": "130 min",
+        "hook": "After the 1974 attack on President Park Chung-hee, a detective and two journalists try to reconcile what witnesses saw with what can be printed.",
+        "why": "A wildcard for the institutional anger of Memories of Murder. Competing accounts and pressure on witnesses carry the tension in this historical dramatization.",
+        "genres": "Political investigative thriller; propulsive",
+        "warnings": "Political violence, gunfire, state intimidation",
+        "confidence": "Medium · editorial assessment",
+        "sources": [
+          {
+            "label": "Synopsis and direct reception",
+            "url": "https://www.rottentomatoes.com/m/the_assassins_2026"
+          },
+          {
+            "label": "Rating snapshots",
+            "url": "https://mdblist.com/movie/3sesh-the-assassin-s"
+          },
+          {
+            "label": "Korean release and admissions",
+            "url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20255033"
+          }
+        ]
+      }
+    }
+  ],
+  "reception": [
+    {
+      "title_id": "fp-incantation-2022",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.3/5",
+      "review_count": "290,878 reported by mirror",
+      "source_url": "https://mdblist.com/movie/tt18968540",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-incantation-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "79%",
+      "review_count": "14 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/incantation",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-incantation-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "67%",
+      "review_count": "500+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/incantation",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-incantation-2022",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.3/10",
+      "review_count": "30,387 votes",
+      "source_url": "https://mdblist.com/movie/tt18968540",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-orphanage-2007",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.6/5",
+      "review_count": "173K reported by mirror",
+      "source_url": "https://mdblist.com/movie/bjgb-the-orphanage",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-orphanage-2007",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "87%",
+      "review_count": "178 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_orphanage",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-orphanage-2007",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "86%",
+      "review_count": "50,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_orphanage",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-orphanage-2007",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.4/10",
+      "review_count": "172.7K votes",
+      "source_url": "https://mdblist.com/movie/bjgb-the-orphanage",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-orphanage-2007",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "74/100",
+      "review_count": "33 critic reviews",
+      "source_url": "https://mdblist.com/movie/bjgb-the-orphanage",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-orphanage-2007",
+      "platform": "RogerEbert.com",
+      "metric": "review",
+      "display_value": "3.5/4",
+      "review_count": "Roger Ebert, December 27, 2007",
+      "source_url": "https://mdblist.com/movie/bjgb-the-orphanage",
+      "source_method": "MDBList score; byline and date verified on RogerEbert.com",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-machinist-2004",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.8/5",
+      "review_count": "505.5K reported by mirror",
+      "source_url": "https://mdblist.com/movie/wn-the-machinist",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-machinist-2004",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "76%",
+      "review_count": "140 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/machinist",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-machinist-2004",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "83%",
+      "review_count": "100,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/machinist",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-machinist-2004",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.6/10",
+      "review_count": "449.2K votes",
+      "source_url": "https://mdblist.com/movie/wn-the-machinist",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-machinist-2004",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "61/100",
+      "review_count": "32 critic reviews",
+      "source_url": "https://mdblist.com/movie/wn-the-machinist",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-machinist-2004",
+      "platform": "RogerEbert.com",
+      "metric": "review",
+      "display_value": "3.0/4",
+      "review_count": "Roger Ebert, November 18, 2004",
+      "source_url": "https://mdblist.com/movie/wn-the-machinist",
+      "source_method": "MDBList score; byline and date verified on RogerEbert.com",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-others-2001",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.8/5",
+      "review_count": "682.7K reported by mirror",
+      "source_url": "https://mdblist.com/movie/w7-the-others",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-others-2001",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "85%",
+      "review_count": "176 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/1109257-others",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-others-2001",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "77%",
+      "review_count": "250,000+ ratings",
+      "source_url": "https://www.rottentomatoes.com/m/1109257-others",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-others-2001",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.6/10",
+      "review_count": "436.9K votes",
+      "source_url": "https://mdblist.com/movie/w7-the-others",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-others-2001",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "74/100",
+      "review_count": "29 critic reviews",
+      "source_url": "https://mdblist.com/movie/w7-the-others",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-others-2001",
+      "platform": "RogerEbert.com",
+      "metric": "review",
+      "display_value": "2.5/4",
+      "review_count": "Roger Ebert, August 10, 2001",
+      "source_url": "https://mdblist.com/movie/w7-the-others",
+      "source_method": "MDBList score; byline and date verified on RogerEbert.com",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-chestnut-man-2021",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.8/5",
+      "review_count": "18.6K reported by mirror",
+      "source_url": "https://mdblist.com/show/ju8v-the-chestnut-man",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-chestnut-man-2021",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "100%",
+      "review_count": "16 reviews (series average)",
+      "source_url": "https://www.rottentomatoes.com/tv/the_chestnut_man",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-chestnut-man-2021",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "76%",
+      "review_count": "250+ ratings (series average)",
+      "source_url": "https://www.rottentomatoes.com/tv/the_chestnut_man",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "fp-the-chestnut-man-2021",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.6/10",
+      "review_count": "71K votes",
+      "source_url": "https://www.imdb.com/title/tt10834220/ratings/",
+      "source_method": "IMDb direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "imdb-tt38708063",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.6/5",
+      "review_count": "1.4K reported by mirror",
+      "source_url": "https://mdblist.com/movie/3sesh-the-assassin-s",
+      "source_method": "MDBList mirror",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "imdb-tt38708063",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "100%",
+      "review_count": "11 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/the_assassins_2026",
+      "source_method": "RT direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "title_id": "imdb-tt38708063",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.2/10",
+      "review_count": "352 votes",
+      "source_url": "https://www.imdb.com/title/tt38708063/ratings",
+      "source_method": "IMDb direct indexed snapshot",
+      "checked_on": "2026-12-07"
+    }
+  ],
+  "reach": [
+    {
+      "title_id": "fp-incantation-2022",
+      "signal_type": "reach",
+      "platform": "Netflix Top 10 via pblcty",
+      "evidence_status": "Documented reach",
+      "summary": "10.8 million global hours viewed, #3 in non-English films for week ending July 17, 2022.",
+      "source_url": "https://pblcty.com/live/netflix/incantation/",
+      "evidence_on": "2022-07-17",
+      "methodology": "Reported weekly chart hours",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-orphanage-2007",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "172.7K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/bjgb-the-orphanage",
+      "evidence_on": "2026-12-07",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-machinist-2004",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "449.2K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/wn-the-machinist",
+      "evidence_on": "2026-12-07",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-others-2001",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "436.9K IMDb votes reported.",
+      "source_url": "https://mdblist.com/movie/w7-the-others",
+      "evidence_on": "2026-12-07",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-chestnut-man-2021",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "71K IMDb votes reported.",
+      "source_url": "https://www.imdb.com/title/tt10834220/ratings/",
+      "evidence_on": "2026-12-07",
+      "methodology": "Self-selected voting footprint",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "imdb-tt38708063",
+      "signal_type": "reach",
+      "platform": "Korean Film Council",
+      "evidence_status": "Documented reach",
+      "summary": "3,495,583 cumulative Korean theatrical admissions through December 5, 2026.",
+      "source_url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20255033",
+      "evidence_on": "2026-12-05",
+      "methodology": "KOFIC cumulative admissions",
+      "confidence": "High"
+    }
+  ],
+  "editorial_update": {
+    "id": "wikidata-Q117429496",
+    "psych_score": 7,
+    "mindbend_score": 6,
+    "darkness_score": 9,
+    "editorial_fit": 73,
+    "why": "Cut off from help, the villagers must act before they understand the threat. The escalation is bleak, but the emphasis on pursuit and physical spectacle makes this a less certain match than The Wailing.",
+    "dimension_assessment": {
+      "source_url": "https://www.bfi.org.uk/sight-and-sound/reviews/hope-big-bold-south-korean-creature-feature",
+      "identity_url": "https://www.festival-cannes.com/en/f/hope/",
+      "method": "Editorial interpretation of published criticism",
+      "checked_on": "2026-12-07"
+    }
+  }
+}

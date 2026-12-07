@@ -9,7 +9,7 @@ Read this file before changes. Maintain a durable backlog and evidence of tests.
 - Update engineering log with evidence, commit IDs, defects and next action. Do not claim success without evidence.
 
 ## Persistent engineering memory
-Read BACKLOG.md, TEST_MATRIX.md, HANDOFF.md and ARCHITECTURE.md first; maintain CHANGELOG.md, LESSONS.md and ROADMAP.md with evidence. Current v1.7 source implements guarded in-place research refresh; production and scheduled-nightly verification still open. Run node --test tests/regression.test.mjs from a checkout. Use read-only SQL simulation only as supplementary evidence, never as genuine two-account acceptance. Require explicit read-back ledger mode and accurate counts; manual mode is not nightly. All external ratings and availability need actual source evidence. Continue bounded fixes and keep personal/shared records untouched.
+Read BACKLOG.md, TEST_MATRIX.md, HANDOFF.md and ARCHITECTURE.md first; maintain CHANGELOG.md, LESSONS.md and ROADMAP.md with evidence. Production asset checks and scheduled database read-back have passed. Real-account acceptance and observation of delivery in an open authenticated browser remain open. See TEST_MATRIX.md for evidence. Run node --test tests/regression.test.mjs from a checkout. Use read-only SQL simulation only as supplementary evidence, never as genuine two-account acceptance. Require explicit read-back ledger mode and accurate counts; manual mode is not nightly. All external ratings and availability need actual source evidence. Continue bounded fixes and keep personal/shared records untouched.
 
 ## Current reproducible checks (2026-11-30)
 

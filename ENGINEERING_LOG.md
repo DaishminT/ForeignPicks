@@ -67,3 +67,9 @@ Verified six new titles, 27 reception records, six reach records and Canadian pr
 ## December 6 Toronto scheduled execution
 
 Re-selected six new titles, 29 reception rows, six reach rows and the new editorial dimension assessment for Hope before publishing. Independently read back nightly:2026-12-06:23:59 with status synced and catalog count 59 at 04:58:48.046169 UTC December 7. Public research export commit 566be865103bf26bacd289d24e3d9a85cec1837f. Corrected obsolete gate guidance in AGENTS.md. Real-account acceptance and open-session delivery remain pending.
+
+## December 7 Toronto scheduled execution
+
+Verified five catalog inserts, 21 reception values, five reach and four historical social records. The independently selected ledger recorded 2026-12-08 05:02:29.557253+00 and 64 catalog titles. See evidence/2026-12-08-nightly.json. Historical reception values and provisional editorial estimates are explicitly labeled. The three previously reported rated imports have complete database dimension profiles. Research writes touched only the four research tables.
+
+A metadata refresh could erase a provisional catalog estimate. Separated enrichment estimates from catalog estimates, versioned both frontend entry points, and exercised the synthetic DOM fixture (13 assertions). Local executor unavailable. Check the pull request's CI for browser and production results. Two-account and open-browser delivery acceptance remain open.

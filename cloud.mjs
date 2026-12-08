@@ -145,7 +145,7 @@ async function launch(session){
     // Make the Add Title dialog available before the larger dashboard modules load.
     try { const { mountTitleImport }=await import('./title_import.mjs?v=1704'); mountTitleImport(supabase); }
     catch(importError) { console.warn('Title search unavailable:',importError); const b=$('openTitleImport'); if(b){b.disabled=true;b.title=importError.message;} notify('Title search could not initialize: '+importError.message,true); }
-    await import('./app.js?v=1705');
+    await import('./app.js?v=1706');
     for(const row of snapshot.enrichment)window.FPApp.applyEnrichment(row.title_id,row);
     window.FPApp.refreshEnrichment();
     const sessionUser=user.id;let enrichResearch=()=>{};

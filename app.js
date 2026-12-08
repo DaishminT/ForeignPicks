@@ -59,7 +59,7 @@ function personal(r){if(!hasScore(r))return null;const core=10*(r.psych*model.we
 function verifiedSignal(r,kind){const value=r?.[kind]?.score;return typeof value==='number'&&Number.isFinite(value)&&Array.isArray(r[kind]?.sources)&&r[kind].sources.length>0?lim(value,0,100):null}
 function reception(r){const v=r?.receptionSignal?.score;return typeof v==='number'&&Number.isFinite(v)&&Array.isArray(r.receptionSignal?.sources)&&r.receptionSignal.sources.length>0?lim(v,0,100):null}
 function priority(r){const fit=personal(r)?.score,crit=reception(r),pop=verifiedSignal(r,'popularity'),buzz=verifiedSignal(r,'social');return [fit,crit,pop,buzz].every(Number.isFinite)?Math.round(.65*fit+.15*crit+.10*pop+.10*buzz):null}
-function provisional(r){const p=r.provisionalIntensity;return p&&['psych','twist','dark'].every(k=>Number.isFinite(p[k])&&p[k]>=0&&p[k]<=10)?p:null}
+function provisional(r){const p=r.provisionalIntensity||r.enrichmentIntensity;return p&&['psych','twist','dark'].every(k=>Number.isFinite(p[k])&&p[k]>=0&&p[k]<=10)?p:null}
 function displayProfile(r){return hasScore(r)?r:provisional(r)}
 function displayFit(r){const verified=personal(r);if(verified)return verified;const p=provisional(r);if(!p)return null;return{score:Math.round(10*(p.psych*model.weights.psych+p.twist*model.weights.twist+p.dark*model.weights.dark)),editorial:Math.round(10*((p.psych+p.twist+p.dark)/3)),boost:0,provisional:true}}
 function scoreHtml(r){const p=displayFit(r);if(p?.provisional)return `<span class="score">${p.score}</span><span class="sub"> /100 · provisional</span>`;if(!p)return'<span class="low">Unscored</span>';const d=p.score-p.editorial;return `<span class="score">${p.score}</span><span class="sub"> /100</span>${d?`<span class="scoreDelta"> ${d>0?'+':''}${d} learned</span>`:''}`}
@@ -164,7 +164,7 @@ function applyEnrichment(id,record){
   const sources=Array.isArray(record.sources)?record.sources:[];r.metadataSources=sources.filter(x=>x&&safeUrl(x.url)!=='#');
   r.sources=Array.isArray(r.sources)?r.sources:[];
   for(const a of r.metadataSources)if(!r.sources.some(x=>x.url===a.url))r.sources.push({url:a.url,label:a.name||a.label||'Metadata source'});
-  r.imdbId=m.imdb_id||r.imdbId||'';r.provisionalIntensity=m.provisional_intensity||null;r.receptionResearch=m.reception||null;
+  r.imdbId=m.imdb_id||r.imdbId||'';r.enrichmentIntensity=m.provisional_intensity||null;r.receptionResearch=m.reception||null;
  }
  return true;
 }

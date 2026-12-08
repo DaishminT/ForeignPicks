@@ -21,8 +21,10 @@ function runAppTest(source){
  check(records[0].userRating===9&&records[0].thoughts==="Loved the twists"&&records[0].status==="Watched","research refresh preserves personal feedback");
  check(window.FPApp.getState().evolutionLog.length===before,"research refresh preserves Cortex history");
  check(records[1].synopsis==="Fixture synopsis"&&records[1].creator==="Fixture director","enrichment rendered in catalog");
+ records[1].provisionalIntensity={psych:9,twist:10,dark:8};
  check(window.FPApp.getModel().dimRated===1,"provisional scores excluded from core learning");
  window.FPApp.applyEnrichment("test-b",{title_id:"test-b",metadata_status:"sourced",metadata:{creator:"Corrected director"},synopsis:"Corrected synopsis",sources:[],checked_at:"2026-11-30"});
+ check(records[1].provisionalIntensity?.twist===10&&!records[1].enrichmentIntensity,"metadata refresh preserves the catalog estimate and clears the old enrichment estimate");
  check(records[1].synopsis==="Corrected synopsis"&&records[1].creator==="Corrected director","newer cache values replace earlier cache values");
  window.FPApp.applyEnrichment("test-b",{title_id:"test-b",metadata_status:"sourced",metadata:{creator:"Stale director"},synopsis:"Stale synopsis",sources:[],checked_at:"2026-11-29"});
  check(records[1].synopsis==="Corrected synopsis","stale cache response ignored");
@@ -33,7 +35,7 @@ function runAppTest(source){
 const root=new URL('../',import.meta.url);
 const read=name=>readFileSync(new URL(name,root),'utf8');
 test('JavaScript syntax',()=>{for(const f of ['app.js','cloud.mjs','metadata.mjs','collab.mjs','together.mjs','title_import.mjs'])execFileSync(process.execPath,['--check',new URL(f,root).pathname]);});
-test('full app synthetic DOM runtime',()=>{assert.equal(runAppTest(read('app.js')).length,12)});
+test('full app synthetic DOM runtime',()=>{assert.equal(runAppTest(read('app.js')).length,13)});
 test('research signature and strict run ledger',()=>{const c=read('cloud.mjs');const part=c.slice(c.indexOf('const canonical='),c.indexOf('async function readRunSummary'));const {researchSignature,runSummary}=new Function(part+'return {researchSignature,runSummary}')();const s={titles:[{id:'a',title:'x'}],reviews:[{id:'r',display_value:'80%'}],footprints:[],enrichment:[{title_id:'a',synopsis:'one'}]};const copy=()=>JSON.parse(JSON.stringify(s));let v=copy();v.reviews[0].display_value='81%';assert.notEqual(researchSignature(s),researchSignature(v));v=copy();v.enrichment[0].synopsis='two';assert.notEqual(researchSignature(s),researchSignature(v));v=copy();v.titles[0]={title:'x',id:'a'};assert.equal(researchSignature(s),researchSignature(v));assert.match(runSummary([]),/No verified/);assert.match(runSummary([{research_status:'synced',highlights:{inserted:3}}]),/No verified/);assert.match(runSummary([{research_status:'synced',run_at:'2026-11-28T05:00:00Z',external_run_id:'test',highlights:{readback_verified:true,mode:'nightly',inserted:0,updated:0,skipped:0}}]),/0 new discoveries/);});
 test('rating order and independent platform counting',()=>{const a=read('app.js');const part=a.slice(a.indexOf('const ratingOrder='),a.indexOf('function ratingPills'));const api=new Function('safeUrl',part+'return {richRatings,platformCount,thirdPlatformRating}')(s=>s.startsWith('https://')?s:'#');const fixture={ratingsRich:['IMDb','Rotten Tomatoes audience','Letterboxd','Rotten Tomatoes critics','IMDb'].map((name,i)=>({name,value:String(i),url:'https://example.com',verified_at:'2026-11-28'}))};assert.deepEqual(api.richRatings(fixture).map(x=>x.name),['Letterboxd','Rotten Tomatoes critics','Rotten Tomatoes audience','IMDb']);assert.equal(api.platformCount(fixture),3);assert.equal(api.thirdPlatformRating(fixture),'0');});
 

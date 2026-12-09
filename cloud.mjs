@@ -55,7 +55,7 @@ async function readRunSummary(){
 function assembleResearch(snapshot,entries=[]){
  const {titles,reviews,footprints}=snapshot;
   const reviewsByTitle=new Map(), footprintByTitle=new Map(), userByTitle=new Map(entries.map(x=>[x.title_id,x]));
-  for(const a of reviews){let v=reviewsByTitle.get(a.title_id)||[];v.push({name:/^Rotten Tomatoes$/i.test(a.platform)?'Rotten Tomatoes '+a.metric:a.platform,value:a.display_value,url:a.source_url||'',via:a.source_method||'',note:a.review_count||a.source_notes||'',verified_at:a.checked_on||''});reviewsByTitle.set(a.title_id,v)}
+  for(const a of reviews){let v=reviewsByTitle.get(a.title_id)||[];v.push({name:/^Rotten Tomatoes$/i.test(a.platform)?'Rotten Tomatoes '+a.metric:a.platform,value:a.display_value,url:a.source_url||'',via:a.source_method||'',note:[a.review_count,a.source_notes].filter(Boolean).join(' · '),verified_at:a.checked_on||''});reviewsByTitle.set(a.title_id,v)}
   for(const e of footprints.slice().sort((a,b)=>String(b.created_at||'').localeCompare(String(a.created_at||'')))){const v=footprintByTitle.get(e.title_id)||{};if(!v[e.signal_type])v[e.signal_type]=e;footprintByTitle.set(e.title_id,v)}
   const data=titles.slice().sort((a,b)=>(b.editorial_fit??-1)-(a.editorial_fit??-1)||a.id.localeCompare(b.id)).map(t=>{
     const r=Object.assign({},t.catalog_data||{}, {id:t.id,title:t.title,year:t.release_year,country:t.country||'',language:t.language||'',type:t.media_type||'Film',

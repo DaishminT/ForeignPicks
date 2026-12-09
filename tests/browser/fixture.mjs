@@ -12,7 +12,7 @@ export async function boot(page, { signedIn=true }={}) {
   await page.addInitScript(({signedIn})=>{
     const title={id:'fixture-a',title:'Fixture Film',release_year:2024,country:'Japan',language:'Japanese',media_type:'Film',editorial_fit:84,psych_score:8,mindbend_score:8,darkness_score:9,provenance:'Discovery',legacy_status:'New',catalog_data:{hook:'Fixture hook',genres:'Mystery'}};
     const enrichment={title_id:title.id,metadata_status:'sourced',synopsis:'Fixture synopsis',metadata:{creator:'Fixture director',cast:'Fixture cast',runtime:'90 min',genres:'Mystery',country:'Japan',language:'Japanese'},sources:[{name:'Fixture evidence',url:'https://example.org/film'}],checked_at:new Date().toISOString()};
-    const db={fp_titles:[title],fp_title_enrichment:[enrichment],fp_review_scores:[{id:'review-a',title_id:title.id,platform:'Letterboxd',metric:'overall',display_value:'4.0/5',source_url:'https://example.org/review',source_method:'Test fixture',checked_on:'2026-11-30'}],fp_user_entries:[],fp_cortex_state:[],fp_cortex_evolution:[],fp_popularity_signals:[],fp_research_runs:[]};
+    const db={fp_titles:[title],fp_title_enrichment:[enrichment],fp_review_scores:[{id:'review-a',title_id:title.id,platform:'Letterboxd',metric:'overall',display_value:'4.0/5',source_url:'https://example.org/review',source_method:'Test fixture',review_count:'120 ratings',source_notes:'Historical snapshot',checked_on:'2026-11-30'}],fp_user_entries:[],fp_cortex_state:[],fp_cortex_evolution:[],fp_popularity_signals:[],fp_research_runs:[]};
     const fixture=window.fixture={db,writes:[],failWrites:false,rpcCalls:[],metadataCalls:0};
     class Query {
       constructor(table){this.table=table;this.filters=[];this.singleResult=false;}

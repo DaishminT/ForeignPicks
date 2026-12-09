@@ -12,6 +12,8 @@ test('catalog, metadata, reception, mobile layout and sign-out',async({page})=>{
  await expect(page.locator('#detailContent')).toContainText('Fixture synopsis');
  await expect(page.locator('#detailContent')).toContainText('Fixture director');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+ await page.locator('[data-detail="reviews"]').click();
+ await expect(page.locator('#detailContent')).toContainText('120 ratings · Historical snapshot');
  await page.locator('#closeModal').click();
  await page.locator('#cloudLogout').click();
  await expect(page.locator('#loginGate')).toBeVisible();

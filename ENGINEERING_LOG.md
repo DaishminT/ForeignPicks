@@ -75,3 +75,9 @@ Verified five catalog inserts, 21 reception values, five reach and four historic
 A metadata refresh could erase a provisional catalog estimate. Separated enrichment estimates from catalog estimates, versioned both frontend entry points, and exercised the synthetic DOM fixture (13 assertions). Local executor unavailable. Check the pull request's CI for browser and production results. Two-account and open-browser delivery acceptance remain open.
 
 PR #9 merged at 4cb8ce063e6d568723b2cbe86b19b85d7cb7c0de. Run 47991256354 passed 16 Node tests and 14 desktop/mobile Chromium cases. Anonymous requests returned no private rows. Its production fingerprints matched the preceding main revision, so that run only verifies the earlier deployment. Post-merge verification must match index.html SHA-256 48c895c031ed5c2c0c2bc99a4fe889e5ddc37a6c4b1dc2109361588419af3e86 for the new 1706 assets.
+
+## December 8 Toronto scheduled execution
+
+Independently reselected every intended value in five new title, fourteen reception and eight public signal records, then the canonical ledger nightly:2026-12-08:23:59 at 2026-12-09 05:03:29.462515+00. The catalog has 69 titles. Two profiles are based on published criticism and three carry provisional estimates. Current Canadian rights and contemporary social reach remain unverified. See evidence/2026-12-09-nightly.json.
+
+The December 8 post-merge verification (run 47991577447) passed, including eight served assets and anonymous access checks for the changes merged in 4cb8ce0. Today's source inspection found that review counts masked source notes in the cloud catalog mapper. Preserve both fields in Reviews and cover this case in the existing desktop/mobile browser regression. The cloud executor was unavailable. CI and independent production fingerprints are the release evidence. Owner/member and open-browser acceptance remain pending.

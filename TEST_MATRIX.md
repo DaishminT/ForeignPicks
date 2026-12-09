@@ -19,7 +19,7 @@
 | RLS/import isolation | tests/rls-rollback.sql: outsider denied; co-member reads; other-owner INSERT/UPDATE denied; removal revokes reads; repeated import preserves verdict; all mutations rolled back | PASS (role simulation only) |
 | Security advisor | Existing leaked-password-protection warning; no reported RLS warnings | WARN |
 | Final function deployment | Version 6 deployed with JWT=true; all deployed source files equal checkout, including final metadata comparison hardening | PASS |
-| Scheduled nightly | nightly:2026-12-02:23:59 independently read back with five inserts, three updates, eighteen reception and five reach rows | PASS (database) |
+| Scheduled nightly | December 8 Toronto occurrence verified at 05:03:29 UTC December 9. Five new titles, fourteen reception, five reach and three historical social records matched independent SELECTs. Ledger independently reselected. | PASS (database) |
 | Actual owner/member sessions | Owner agreed to run DEPLOY.md acceptance; no agent-owned real sessions | OPEN |
 
 Fixture and SQL-role tests do not prove actual authentication, email delivery, two-account UI behavior, or a scheduled run. Release remains a candidate.

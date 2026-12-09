@@ -1,0 +1,534 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-08:23:59",
+    "run_at": "2026-12-09 05:03:29.462515+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 2,
+      "updated": 0,
+      "inserted": 5,
+      "readback_verified": true,
+      "reach_rows_written": 5,
+      "review_rows_written": 14,
+      "social_rows_written": 3
+    },
+    "sources": [
+      "https://github.com/Asthamor/sturdy-rotary-phone_hw1/blob/898d3fd60496905d85e472901eb1ff880c884ecc/data/html/wiki_pages/14449597.html",
+      "https://github.com/s6mzenge/cinemahub/blob/16d081a490d52798731aa334a46782fd56113090/public/data/films_rio.json",
+      "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/2000s/Horror_2000s.csv",
+      "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2671009",
+      "https://github.com/gianmarcopicarella/babelarity/blob/24d67cf955fde847accce0b2e65439afe83ce1ba/Babelarity_Picarella.1788997/resources/corpus/78906.txt",
+      "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/1990s/Horror_1990s.csv",
+      "https://github.com/hnam61617-art/mini-netflix/blob/e68b6f1af7479df738d4ab5aeab7b8d7f258d31b/datasets/raw/tvmaze/s2328.json",
+      "https://github.com/chsc1053/movie_list_manager/blob/b7c41e525e77d11317152b41bd63f4a6b07e20e3/series.json",
+      "https://github.com/Acolyte03/My-Queue/blob/715cbd6eb4eb0638c93f0644e87396100692e2a1/unused files/old_seeds/old_d_seeds/tvshowData.json",
+      "https://github.com/josefinarntz/Schneider-Carroza-Arntz/blob/fba5b55e7baae9dcfd8a428411a41ba2bc63ea07/Entrega 02/Arntz_01_engagement_global_01/engagement_global.csv",
+      "https://github.com/jerwarren/omdb/blob/969efbe0ba535f4b0f4438707d5fdec33dcf47c8/films/Lake Mungo-2008.json",
+      "https://letterboxd.com/film/lake-mungo/",
+      "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0440803.json",
+      "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K"
+    ],
+    "catalog_size": 69
+  },
+  "titles": [
+    {
+      "id": "fp-noroi-the-curse-2005",
+      "title": "Noroi: The Curse",
+      "original_title": "ノロイ (Noroi)",
+      "release_year": 2005,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 9,
+      "editorial_fit": 90,
+      "verified_on": "2026-12-09",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "catalog_data": {
+        "imdbId": "tt0930083",
+        "creator": "Kōji Shiraishi",
+        "cast": "Jin Muraki, Rio Kanno, Tomono Kuga",
+        "runtime": "115 min",
+        "genres": "Found-footage folk horror, occult mystery",
+        "hook": "A paranormal reporter follows a string of ordinary-looking incidents that seem to obey the same hidden rule.",
+        "why": "Closest to The Wailing. The disturbing part is how often a new piece of evidence makes an earlier scene harder to dismiss. Critics singled out the methodical pace and intricate folklore.",
+        "mood": "Gradual, investigative, increasingly ominous",
+        "warnings": "Child peril, occult rites, disturbing recordings",
+        "sources": [
+          {
+            "label": "Critical reception and identity archive",
+            "url": "https://github.com/Asthamor/sturdy-rotary-phone_hw1/blob/898d3fd60496905d85e472901eb1ff880c884ecc/data/html/wiki_pages/14449597.html"
+          },
+          {
+            "label": "Rio Cinema 2026 programme archive",
+            "url": "https://github.com/s6mzenge/cinemahub/blob/16d081a490d52798731aa334a46782fd56113090/public/data/films_rio.json"
+          },
+          {
+            "label": "IMDb data archive",
+            "url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv"
+          },
+          {
+            "label": "TMDb data archive",
+            "url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/2000s/Horror_2000s.csv"
+          },
+          {
+            "label": "Rio Cinema double bill",
+            "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2671009"
+          }
+        ],
+        "confidence": "Medium · editorial assessment informed by published criticism"
+      }
+    },
+    {
+      "id": "fp-audition-1999",
+      "title": "Audition",
+      "original_title": "オーディション (Ōdishon)",
+      "release_year": 1999,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 10,
+      "mindbend_score": 8,
+      "darkness_score": 9,
+      "editorial_fit": 90,
+      "verified_on": "2026-12-09",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "catalog_data": {
+        "imdbId": "tt0235198",
+        "creator": "Takashi Miike",
+        "cast": "Ryō Ishibashi, Eihi Shiina, Tetsu Sawaki",
+        "runtime": "115 min",
+        "genres": "Psychological horror, relationship drama",
+        "hook": "A widower uses a sham casting call to meet a partner. The woman he chooses takes him at his word.",
+        "why": "A strong Oldboy pairing. The pretext casts a shadow over even the quiet courtship scenes. Critics’ competing readings of desire and retribution give the moral discomfort somewhere to go after the shock.",
+        "mood": "Patient courtship followed by an abrupt tonal shift",
+        "warnings": "Torture, abuse, graphic injury",
+        "sources": [
+          {
+            "label": "Critical and festival reception archive",
+            "url": "https://github.com/gianmarcopicarella/babelarity/blob/24d67cf955fde847accce0b2e65439afe83ce1ba/Babelarity_Picarella.1788997/resources/corpus/78906.txt"
+          },
+          {
+            "label": "IMDb data archive",
+            "url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv"
+          },
+          {
+            "label": "TMDb data archive",
+            "url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/1990s/Horror_1990s.csv"
+          }
+        ],
+        "confidence": "Medium · editorial assessment informed by published criticism"
+      }
+    },
+    {
+      "id": "fp-dark-2017",
+      "title": "Dark",
+      "original_title": "Dark",
+      "release_year": 2017,
+      "country": "Germany",
+      "language": "German",
+      "media_type": "TV Series",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "verified_on": "2026-12-09",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "catalog_data": {
+        "imdbId": "tt5753856",
+        "creator": "Baran bo Odar, Jantje Friese",
+        "cast": "Louis Hofmann, Karoline Eichhorn, Lisa Vicari",
+        "runtime": "45–73 min per episode",
+        "genres": "Science-fiction mystery, family drama",
+        "hook": "Two disappearances draw four families into an investigation that reaches across generations in a German town.",
+        "why": "For the puzzle-making of The Call. The families give the viewer an emotional reason to keep track of when something happened and who could have known about it.",
+        "mood": "Deliberate, intricate, melancholic",
+        "warnings": "Missing children, family trauma",
+        "sources": [
+          {
+            "label": "TVmaze series and episode archive",
+            "url": "https://github.com/hnam61617-art/mini-netflix/blob/e68b6f1af7479df738d4ab5aeab7b8d7f258d31b/datasets/raw/tvmaze/s2328.json"
+          },
+          {
+            "label": "OMDb archive",
+            "url": "https://github.com/chsc1053/movie_list_manager/blob/b7c41e525e77d11317152b41bd63f4a6b07e20e3/series.json"
+          },
+          {
+            "label": "TMDb record archive",
+            "url": "https://github.com/Acolyte03/My-Queue/blob/715cbd6eb4eb0638c93f0644e87396100692e2a1/unused files/old_seeds/old_d_seeds/tvshowData.json"
+          },
+          {
+            "label": "Netflix historical viewing-hours archive",
+            "url": "https://github.com/josefinarntz/Schneider-Carroza-Arntz/blob/fba5b55e7baae9dcfd8a428411a41ba2bc63ea07/Entrega 02/Arntz_01_engagement_global_01/engagement_global.csv"
+          }
+        ],
+        "confidence": "Provisional · synopsis-based estimate",
+        "episodes": "26 episodes across 3 seasons (2017–2020)",
+        "provisionalIntensity": {
+          "psych": 8,
+          "twist": 10,
+          "dark": 8
+        }
+      }
+    },
+    {
+      "id": "fp-lake-mungo-2008",
+      "title": "Lake Mungo",
+      "original_title": "Lake Mungo",
+      "release_year": 2008,
+      "country": "Australia",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "verified_on": "2026-12-09",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "catalog_data": {
+        "imdbId": "tt0816556",
+        "creator": "Joel Anderson",
+        "cast": "Rosie Traynor, David Pledger, Martin Sharpe",
+        "runtime": "87 min",
+        "genres": "Psychological horror, mystery, mock-documentary",
+        "hook": "After a girl drowns, her family searches for an explanation for what they begin to see around their home.",
+        "why": "For the lingering uncertainty of Burning. The family has a reason to want the images to mean something, which makes searching them feel both intimate and uncomfortable.",
+        "mood": "Quiet, mournful, slow-building",
+        "warnings": "Teen death, drowning, bereavement",
+        "sources": [
+          {
+            "label": "OMDb archive",
+            "url": "https://github.com/jerwarren/omdb/blob/969efbe0ba535f4b0f4438707d5fdec33dcf47c8/films/Lake Mungo-2008.json"
+          },
+          {
+            "label": "IMDb title and credits archive",
+            "url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv"
+          },
+          {
+            "label": "TMDb archive, later release date",
+            "url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/2000s/Horror_2000s.csv"
+          },
+          {
+            "label": "Matching Letterboxd listing · aggregate unverified",
+            "url": "https://letterboxd.com/film/lake-mungo/"
+          }
+        ],
+        "confidence": "Provisional · synopsis-based estimate",
+        "provisionalIntensity": {
+          "psych": 9,
+          "twist": 8,
+          "dark": 9
+        }
+      }
+    },
+    {
+      "id": "fp-shutter-2004",
+      "title": "Shutter",
+      "original_title": null,
+      "release_year": 2004,
+      "country": "Thailand",
+      "language": "Thai",
+      "media_type": "Film",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "verified_on": "2026-12-09",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "catalog_data": {
+        "imdbId": "tt0440803",
+        "creator": "Banjong Pisanthanakun, Parkpoom Wongpoom",
+        "cast": "Ananda Everingham, Natthaweeranuch Thongmee, Achita Sikamana",
+        "runtime": "97 min",
+        "genres": "Supernatural horror, mystery, thriller",
+        "hook": "After a road accident, a photographer and his partner notice unexplained shapes in his pictures.",
+        "why": "A pick for the moral unease of The Wailing. A photograph looks like objective evidence until the question becomes what its maker chose to leave outside the frame. Expect more conventional scares here.",
+        "mood": "Direct, tense, escalating",
+        "warnings": "Road collision, stalking, traumatic imagery",
+        "sources": [
+          {
+            "label": "OMDb archive for 2004 Thai original",
+            "url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0440803.json"
+          },
+          {
+            "label": "IMDb title and credits archive",
+            "url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv"
+          },
+          {
+            "label": "TMDb archive",
+            "url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/2000s/Horror_2000s.csv"
+          }
+        ],
+        "confidence": "Provisional · synopsis-based estimate",
+        "provisionalIntensity": {
+          "psych": 8,
+          "twist": 8,
+          "dark": 9
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-noroi-the-curse-2005",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.8/10",
+      "review_count": "~18K votes",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "source_method": "IMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-noroi-the-curse-2005",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "6.839/10",
+      "review_count": "271 votes",
+      "source_url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/2000s/Horror_2000s.csv",
+      "source_method": "TMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-audition-1999",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.1/10",
+      "review_count": "~97K votes",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "source_method": "IMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-audition-1999",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.105/10",
+      "review_count": "1354 votes",
+      "source_url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/1990s/Horror_1990s.csv",
+      "source_method": "TMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-audition-1999",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "80%",
+      "review_count": "70 reviews",
+      "source_url": "https://github.com/gianmarcopicarella/babelarity/blob/24d67cf955fde847accce0b2e65439afe83ce1ba/Babelarity_Picarella.1788997/resources/corpus/78906.txt",
+      "source_method": "Historical encyclopedia snapshot of Tomatometer",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-audition-1999",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "69/100",
+      "review_count": "19 critics",
+      "source_url": "https://github.com/gianmarcopicarella/babelarity/blob/24d67cf955fde847accce0b2e65439afe83ce1ba/Babelarity_Picarella.1788997/resources/corpus/78906.txt",
+      "source_method": "Historical encyclopedia snapshot of Metascore",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-dark-2017",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.7/10",
+      "review_count": "396,510 votes",
+      "source_url": "https://github.com/chsc1053/movie_list_manager/blob/b7c41e525e77d11317152b41bd63f4a6b07e20e3/series.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-dark-2017",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "8.432/10",
+      "review_count": "6049 votes",
+      "source_url": "https://github.com/Acolyte03/My-Queue/blob/715cbd6eb4eb0638c93f0644e87396100692e2a1/unused files/old_seeds/old_d_seeds/tvshowData.json",
+      "source_method": "TMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-dark-2017",
+      "platform": "TVmaze",
+      "metric": "overall",
+      "display_value": "8.2/10",
+      "review_count": null,
+      "source_url": "https://github.com/hnam61617-art/mini-netflix/blob/e68b6f1af7479df738d4ab5aeab7b8d7f258d31b/datasets/raw/tvmaze/s2328.json",
+      "source_method": "TVmaze archive",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-lake-mungo-2008",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.2/10",
+      "review_count": "~36K votes",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "source_method": "IMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-lake-mungo-2008",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "6.217/10",
+      "review_count": "460 votes",
+      "source_url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/2000s/Horror_2000s.csv",
+      "source_method": "TMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-lake-mungo-2008",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "96%",
+      "review_count": null,
+      "source_url": "https://github.com/jerwarren/omdb/blob/969efbe0ba535f4b0f4438707d5fdec33dcf47c8/films/Lake Mungo-2008.json",
+      "source_method": "OMDb archive · Tomatometer",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-shutter-2004",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.0/10",
+      "review_count": "~53K votes",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "source_method": "IMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    },
+    {
+      "title_id": "fp-shutter-2004",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.241/10",
+      "review_count": "1077 votes",
+      "source_url": "https://github.com/ggacaferi/datascience/blob/a4e0fb4c47a6ef9ae016c3af1ea2a1066d5d5de4/movies_by_genre_decade/2000s/Horror_2000s.csv",
+      "source_method": "TMDb dataset mirror",
+      "checked_on": "2026-12-09",
+      "source_notes": "Historical snapshot checked on December 9, 2026. Original rating date unavailable."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-noroi-the-curse-2005",
+      "signal_type": "reach",
+      "platform": "Rio Cinema",
+      "evidence_status": "Documented reach",
+      "summary": "Rio Cinema programmed the film with The Wicker Man for August 21, 2026. Attendance unavailable.",
+      "source_url": "https://github.com/s6mzenge/cinemahub/blob/16d081a490d52798731aa334a46782fd56113090/public/data/films_rio.json",
+      "evidence_on": "2026-07-27",
+      "methodology": "Historical source checked December 9, 2026. Summary identifies the period or scope. Vote counts reflect platform participation only.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-audition-1999",
+      "signal_type": "reach",
+      "platform": "International Film Festival Rotterdam",
+      "evidence_status": "Documented reach",
+      "summary": "FIPRESCI Prize and KNF Award at Rotterdam in 2000.",
+      "source_url": "https://github.com/gianmarcopicarella/babelarity/blob/24d67cf955fde847accce0b2e65439afe83ce1ba/Babelarity_Picarella.1788997/resources/corpus/78906.txt",
+      "evidence_on": "2026-12-09",
+      "methodology": "Historical source checked December 9, 2026. Summary identifies the period or scope. Vote counts reflect platform participation only.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-audition-1999",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "9 structured rating posts captured 2013-03-17 through 2013-08-31 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-08-31",
+      "methodology": "Matched exact IMDb ID in historical research snapshot. Sentiment and promotional origin unknown.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-dark-2017",
+      "signal_type": "reach",
+      "platform": "Netflix",
+      "evidence_status": "Documented reach",
+      "summary": "24.1 million global hours viewed for season one in January–June 2023.",
+      "source_url": "https://github.com/josefinarntz/Schneider-Carroza-Arntz/blob/fba5b55e7baae9dcfd8a428411a41ba2bc63ea07/Entrega 02/Arntz_01_engagement_global_01/engagement_global.csv",
+      "evidence_on": "2023-06-30",
+      "methodology": "Historical source checked December 9, 2026. Summary identifies the period or scope. Vote counts reflect platform participation only.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-lake-mungo-2008",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "IMDb archive records ~36K votes.",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "evidence_on": "2026-12-09",
+      "methodology": "Historical source checked December 9, 2026. Summary identifies the period or scope. Vote counts reflect platform participation only.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-lake-mungo-2008",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "1 structured rating post captured 2013-04-18 through 2013-04-18 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-04-18",
+      "methodology": "Matched exact IMDb ID in historical research snapshot. Sentiment and promotional origin unknown.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-shutter-2004",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "IMDb archive records ~53K votes.",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "evidence_on": "2026-12-09",
+      "methodology": "Historical source checked December 9, 2026. Summary identifies the period or scope. Vote counts reflect platform participation only.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-shutter-2004",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "2 structured rating posts captured 2013-03-29 through 2013-04-07 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-04-07",
+      "methodology": "Matched exact IMDb ID in historical research snapshot. Sentiment and promotional origin unknown.",
+      "confidence": "Medium"
+    }
+  ],
+  "limits": {
+    "reception": "Archived mirrors checked on 2026-12-09; no independently verified Letterboxd average recovered.",
+    "currentSocial": "Search service returned Insufficient plan. Historical rating posts carry no current virality inference.",
+    "availability": "Canadian providers and subtitles not checked.",
+    "deferred": [
+      "The Terror",
+      "Kill List"
+    ]
+  }
+}

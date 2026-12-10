@@ -1,8 +1,8 @@
 # Foreign Picks v1.7 engineering handoff
 
-Updated 2026-11-30 UTC. Status: release candidate; not stable. Implementation merged through PR #1 as `4ea3bfb8bd1469b18301930e9f1d434e5f0f600e`; source branch `codex/v1.7-release-gates`. Read AGENTS.md, BACKLOG.md, TEST_MATRIX.md, ARCHITECTURE.md and ENGINEERING_LOG.md.
+Updated 2026-12-09 UTC. v1.7 remains a release candidate. PR #11 merged as a351f0699b7030eec2cd2f17abd4786ba77cf97b. The December 8 Toronto nightly run has 5 new titles, 14 reviews, 5 reach records and 3 historical social records. Its independent database read-back finished at 05:03:29 UTC December 9 with 69 catalog titles. See the dated evidence export and ENGINEERING_LOG.md.
 
-The development environment now works: Node 24, pinned Playwright, system Chromium, network access through the configured proxy. Original four Node groups passed; expanded suite has 16 passing tests. Twelve desktop/mobile Chromium fixture cases passed. These do not establish real authenticated acceptance.
+CI run 48233225794 passed 16 Node tests and 14 desktop/mobile Chromium fixture cases, including review counts alongside source caveats. The scheduled cloud checkout was unavailable. The remaining acceptance gates require authenticated owner/member sessions, unrelated-account isolation and receipt of a genuine catalog update in an already-open tab. Instructions are in DEPLOY.md.
 
 Changes: validated atomic feedback import preserves research and existing Cortex history, logs an actual import event, rejects malformed ratings/dates/features; newer enrichment replaces earlier cache-derived fields without replacing editorial fields; incomplete metadata retries after four days. Imported titles attempt direct identity-linked Letterboxd/RT/Metacritic reception with explicit failures, original scales, idempotent upserts and independent read-back. No fabricated social metrics. Ledger display requires nonnegative inserted/updated/skipped counts and verified nightly mode. Canadian availability distinguishes dated reports from historical notes. PR CI includes browser regressions and production asset comparison follows actual lazy imports.
 

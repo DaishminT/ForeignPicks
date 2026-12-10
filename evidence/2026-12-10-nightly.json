@@ -1,0 +1,651 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-09:23:59",
+    "run_at": "2026-12-10 04:58:46.827015+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 0,
+      "updated": 4,
+      "inserted": 5,
+      "readback_verified": true,
+      "reach_rows_written": 5,
+      "review_rows_written": 19,
+      "social_rows_written": 3
+    },
+    "sources": [
+      "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt1189073.json",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2011.csv",
+      "https://github.com/alsosee/info/blob/8bf5d7ec6d5f8fdd6e38c10d56c517766fba4c1f/Movies/Awards/BAFTA/2012.yaml",
+      "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0354668.json",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2003.csv",
+      "https://github.com/Anupama1395/RAG-QA-System/blob/d846877d68775c8ac8a9c3bb549c15f573e2ec72/documents/bugonia.txt",
+      "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "https://github.com/Dev-Kalavadia/CSS-Final-Project/blob/49e304c6ca57eb86655c26d04481a1e665049040/Data/Final/Checkpoints/35-45/movies_37900-38000.csv",
+      "https://github.com/fourjuaneight/wiki/blob/3911977aa448efbac32f8feb06ef2197a98feb79/content/fiction/folk-horror.md",
+      "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0256009.json",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2001.csv",
+      "https://github.com/Master-Interaction-Design-SUPSI/2024-Creative-Coding-Foundations/blob/8940ae32aaeec5e65a84d5a0acefea4bcc7e23e9/Exercise_final/Lara_Rodrigues_Ristic/assets/shows.json",
+      "https://github.com/louisalviss/runner-3/blob/3b53b755721480d1be46c5ff918e3a1a4c1c5c15/runner-output/imdb-lists-overlap/watchlist.json",
+      "https://github.com/jenniferied/vault/blob/a2a29e28804d1a793dfac5d2f302e59915fe5444/series/the-terror.md",
+      "https://github.com/BicycleCrasher/CineMath/blob/c4d1909843f75182a44de0945ca0996c75853610/data/horror-tv.json",
+      "https://github.com/the-pudding/earnings-call/blob/9c7f20c5930af03a9aa5764714b4f674c4fe3020/output/singleCallsHTML/20180511_amc.html",
+      "https://github.com/assadvirgo/pulse360/blob/a1750537f466b66c1581f6d44ca43389222a4e2e/src/content/news/showbiz/2026-04-15-the-terror-devil-in-silver-trailer-dan-stevens-endures-a-liv.md",
+      "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "https://www.bfi.org.uk/sight-and-sound/reviews/hope-big-bold-south-korean-creature-feature",
+      "https://www.rogerebert.com/reviews/the-wailing-2016",
+      "https://www.scmp.com/culture/film-tv/article/2137780/satans-slaves-film-review-indonesian-horror-hit-goes-haunted-house",
+      "https://www.rottentomatoes.com/m/impetigore"
+    ],
+    "catalog_size": 74,
+    "discovery_count": 50,
+    "seed_count": 20
+  },
+  "titles": [
+    {
+      "id": "fp-the-skin-i-live-in-2011",
+      "title": "The Skin I Live In",
+      "original_title": "La piel que habito",
+      "release_year": 2011,
+      "country": "Spain",
+      "language": "Spanish",
+      "media_type": "Film",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-10",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "catalog_data": {
+        "imdbId": "tt1189073",
+        "creator": "Pedro Almodóvar",
+        "cast": "Antonio Banderas, Elena Anaya, Marisa Paredes",
+        "runtime": "120 min",
+        "genres": "Psychological thriller, body horror",
+        "hook": "A surgeon develops an artificial skin in a private clinic. The woman living there has little say in what he calls progress.",
+        "why": "Like The Handmaiden, a shift in perspective can change the meaning of an entire relationship. The clinical setting makes control feel routine.",
+        "mood": "Controlled, nonlinear",
+        "warnings": "Captivity, sexual violence, involuntary medical procedures",
+        "confidence": "Provisional · premise-based editorial estimate",
+        "sources": [
+          {
+            "url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt1189073.json",
+            "label": "OMDb archive"
+          },
+          {
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2011.csv",
+            "label": "TMDb archive"
+          },
+          {
+            "url": "https://github.com/alsosee/info/blob/8bf5d7ec6d5f8fdd6e38c10d56c517766fba4c1f/Movies/Awards/BAFTA/2012.yaml",
+            "label": "2012 BAFTA awards archive"
+          }
+        ],
+        "provisionalIntensity": {
+          "psych": 9,
+          "twist": 9,
+          "dark": 9
+        }
+      }
+    },
+    {
+      "id": "fp-save-the-green-planet-2003",
+      "title": "Save the Green Planet!",
+      "original_title": "지구를 지켜라!",
+      "release_year": 2003,
+      "country": "South Korea",
+      "language": "Korean",
+      "media_type": "Film",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-10",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "catalog_data": {
+        "imdbId": "tt0354668",
+        "creator": "Jang Joon-hwan",
+        "cast": "Shin Ha-kyun, Baek Yoon-sik, Hwang Jeong-min",
+        "runtime": "118 min",
+        "genres": "Black comedy, science fiction, crime",
+        "hook": "A man convinced aliens are about to destroy Earth takes a corporate executive captive. He thinks interrogation will vindicate him.",
+        "why": "The closest match is Oldboy. The film gives the captor a theory elaborate enough to follow while making the cost of believing him increasingly uncomfortable.",
+        "mood": "Erratic, darkly comic, increasingly cruel",
+        "warnings": "Abduction, torture, abuse",
+        "confidence": "Provisional · premise-based editorial estimate",
+        "sources": [
+          {
+            "url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0354668.json",
+            "label": "OMDb archive"
+          },
+          {
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2003.csv",
+            "label": "TMDb archive"
+          },
+          {
+            "url": "https://github.com/Anupama1395/RAG-QA-System/blob/d846877d68775c8ac8a9c3bb549c15f573e2ec72/documents/bugonia.txt",
+            "label": "Adaptation history and critical comparisons"
+          }
+        ],
+        "provisionalIntensity": {
+          "psych": 8,
+          "twist": 9,
+          "dark": 9
+        }
+      }
+    },
+    {
+      "id": "fp-kill-list-2011",
+      "title": "Kill List",
+      "original_title": "Kill List",
+      "release_year": 2011,
+      "country": "United Kingdom",
+      "language": "English",
+      "media_type": "Film",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-10",
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 10,
+      "editorial_fit": 90,
+      "catalog_data": {
+        "imdbId": "tt1788391",
+        "creator": "Ben Wheatley",
+        "cast": "Neil Maskell, Michael Smiley, MyAnna Buring",
+        "runtime": "95 min",
+        "genres": "Crime thriller, folk horror",
+        "hook": "A hitman short of money accepts a three-name contract with an old partner. Their clients seem strangely interested in how he works.",
+        "why": "For The Wailing’s creeping sense that the investigators have misunderstood the rules. Here it starts with a family argument and a job between friends. Its violence is explicit.",
+        "mood": "Domestic realism giving way to dread",
+        "warnings": "Graphic violence, torture, family distress",
+        "confidence": "Medium · editorial interpretation of criticism",
+        "sources": [
+          {
+            "url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+            "label": "IMDb metadata archive"
+          },
+          {
+            "url": "https://github.com/Dev-Kalavadia/CSS-Final-Project/blob/49e304c6ca57eb86655c26d04481a1e665049040/Data/Final/Checkpoints/35-45/movies_37900-38000.csv",
+            "label": "Rotten Tomatoes survey archive"
+          },
+          {
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2011.csv",
+            "label": "TMDb archive"
+          },
+          {
+            "url": "https://github.com/fourjuaneight/wiki/blob/3911977aa448efbac32f8feb06ef2197a98feb79/content/fiction/folk-horror.md",
+            "label": "Folk-horror criticism and references"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published genre criticism",
+          "checked_on": "2026-12-10",
+          "source_url": "https://github.com/fourjuaneight/wiki/blob/3911977aa448efbac32f8feb06ef2197a98feb79/content/fiction/folk-horror.md"
+        }
+      }
+    },
+    {
+      "id": "fp-the-devils-backbone-2001",
+      "title": "The Devil's Backbone",
+      "original_title": "El espinazo del diablo",
+      "release_year": 2001,
+      "country": "Spain / Mexico",
+      "language": "Spanish",
+      "media_type": "Film",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-10",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "catalog_data": {
+        "imdbId": "tt0256009",
+        "creator": "Guillermo del Toro",
+        "cast": "Fernando Tielve, Marisa Paredes, Eduardo Noriega, Federico Luppi",
+        "runtime": "106 min (OMDb archive)",
+        "genres": "Gothic ghost story, historical drama",
+        "hook": "At an orphanage during the Spanish Civil War, a newly arrived boy encounters signs that a previous resident has never quite left.",
+        "why": "Like The Wailing, it gives children good reason to distrust the explanations adults offer. The haunting draws its weight from the war outside and the secrets inside.",
+        "mood": "Mournful, patient",
+        "warnings": "Child death, wartime violence, bullying",
+        "confidence": "Provisional · premise-based editorial estimate",
+        "sources": [
+          {
+            "url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0256009.json",
+            "label": "OMDb archive"
+          },
+          {
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2001.csv",
+            "label": "TMDb archive, 108-minute runtime"
+          }
+        ],
+        "provisionalIntensity": {
+          "psych": 8,
+          "twist": 7,
+          "dark": 9
+        }
+      }
+    },
+    {
+      "id": "fp-the-terror-2018",
+      "title": "The Terror",
+      "original_title": "The Terror",
+      "release_year": 2018,
+      "country": "United States",
+      "language": "English",
+      "media_type": "TV Series",
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-10",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "catalog_data": {
+        "imdbId": "tt2708480",
+        "creator": "David Kajganich and Soo Hugh (season one)",
+        "cast": "Jared Harris, Tobias Menzies",
+        "runtime": "About 60 min per episode",
+        "genres": "Historical horror anthology",
+        "hook": "Season one follows two Royal Navy crews trapped in Arctic ice. Their chain of command survives longer than their confidence in it.",
+        "why": "For the collective dread of The Wailing. The slow erosion of trust among people who have to keep living together matters as much as the presence outside the ships.",
+        "mood": "Slow-building survival horror",
+        "warnings": "Starvation, exposure, violent death",
+        "confidence": "Provisional · premise-based editorial estimate",
+        "sources": [
+          {
+            "url": "https://github.com/Master-Interaction-Design-SUPSI/2024-Creative-Coding-Foundations/blob/8940ae32aaeec5e65a84d5a0acefea4bcc7e23e9/Exercise_final/Lara_Rodrigues_Ristic/assets/shows.json",
+            "label": "TVmaze series archive"
+          },
+          {
+            "url": "https://github.com/louisalviss/runner-3/blob/3b53b755721480d1be46c5ff918e3a1a4c1c5c15/runner-output/imdb-lists-overlap/watchlist.json",
+            "label": "IMDb archive"
+          },
+          {
+            "url": "https://github.com/jenniferied/vault/blob/a2a29e28804d1a793dfac5d2f302e59915fe5444/series/the-terror.md",
+            "label": "TMDb snapshot, April 5 2026"
+          },
+          {
+            "url": "https://github.com/BicycleCrasher/CineMath/blob/c4d1909843f75182a44de0945ca0996c75853610/data/horror-tv.json",
+            "label": "Season-one credits and premise"
+          },
+          {
+            "url": "https://github.com/the-pudding/earnings-call/blob/9c7f20c5930af03a9aa5764714b4f674c4fe3020/output/singleCallsHTML/20180511_amc.html",
+            "label": "AMC May 2018 investor call"
+          },
+          {
+            "url": "https://github.com/assadvirgo/pulse360/blob/a1750537f466b66c1581f6d44ca43389222a4e2e/src/content/news/showbiz/2026-04-15-the-terror-devil-in-silver-trailer-dan-stevens-endures-a-liv.md",
+            "label": "April 2026 season-three announcement, Deadline archive"
+          }
+        ],
+        "provisionalIntensity": {
+          "psych": 9,
+          "twist": 7,
+          "dark": 10
+        },
+        "episodes": "Anthology; recommendation and intensity estimate apply to season one. Series-wide reception."
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-the-skin-i-live-in-2011",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.6/10",
+      "review_count": "119,285 votes",
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt1189073.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-skin-i-live-in-2011",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "80%",
+      "review_count": null,
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt1189073.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-skin-i-live-in-2011",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "70/100",
+      "review_count": null,
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt1189073.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-skin-i-live-in-2011",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.477/10",
+      "review_count": "4738 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2011.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-save-the-green-planet-2003",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.4/10",
+      "review_count": "6,776 votes",
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0354668.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-save-the-green-planet-2003",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "90%",
+      "review_count": null,
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0354668.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-save-the-green-planet-2003",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "70/100",
+      "review_count": null,
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0354668.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-save-the-green-planet-2003",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.002/10",
+      "review_count": "255 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2003.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-kill-list-2011",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "78%",
+      "review_count": null,
+      "source_url": "https://github.com/Dev-Kalavadia/CSS-Final-Project/blob/49e304c6ca57eb86655c26d04481a1e665049040/Data/Final/Checkpoints/35-45/movies_37900-38000.csv",
+      "source_method": "Tomatometer archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-kill-list-2011",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "58%",
+      "review_count": null,
+      "source_url": "https://github.com/Dev-Kalavadia/CSS-Final-Project/blob/49e304c6ca57eb86655c26d04481a1e665049040/Data/Final/Checkpoints/35-45/movies_37900-38000.csv",
+      "source_method": "Audience-score archive · verification status unknown",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-kill-list-2011",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.4/10",
+      "review_count": "~49K votes",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "source_method": "IMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-kill-list-2011",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "6.188/10",
+      "review_count": "914 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2011.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-devils-backbone-2001",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.5/10",
+      "review_count": "55,200 votes",
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0256009.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-devils-backbone-2001",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "92%",
+      "review_count": null,
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0256009.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-devils-backbone-2001",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "78/100",
+      "review_count": null,
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0256009.json",
+      "source_method": "OMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-devils-backbone-2001",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.301/10",
+      "review_count": "1415 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2001.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-terror-2018",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.8/10",
+      "review_count": "~63K votes",
+      "source_url": "https://github.com/louisalviss/runner-3/blob/3b53b755721480d1be46c5ff918e3a1a4c1c5c15/runner-output/imdb-lists-overlap/watchlist.json",
+      "source_method": "IMDb archive · series",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-terror-2018",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.3/10",
+      "review_count": null,
+      "source_url": "https://github.com/jenniferied/vault/blob/a2a29e28804d1a793dfac5d2f302e59915fe5444/series/the-terror.md",
+      "source_method": "TMDb archive · series · April 5, 2026",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    },
+    {
+      "title_id": "fp-the-terror-2018",
+      "platform": "TVmaze",
+      "metric": "overall",
+      "display_value": "7.4/10",
+      "review_count": null,
+      "source_url": "https://github.com/Master-Interaction-Design-SUPSI/2024-Creative-Coding-Foundations/blob/8940ae32aaeec5e65a84d5a0acefea4bcc7e23e9/Exercise_final/Lara_Rodrigues_Ristic/assets/shows.json",
+      "source_method": "TVmaze archive · series",
+      "checked_on": "2026-12-10",
+      "source_notes": "Archived snapshot. Retrieval date indicates when the archive was checked."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-the-skin-i-live-in-2011",
+      "signal_type": "reach",
+      "platform": "BAFTA",
+      "evidence_status": "Documented reach",
+      "summary": "Won Film Not in the English Language at the 2012 BAFTA film awards.",
+      "source_url": "https://github.com/alsosee/info/blob/8bf5d7ec6d5f8fdd6e38c10d56c517766fba4c1f/Movies/Awards/BAFTA/2012.yaml",
+      "evidence_on": "2026-12-10",
+      "methodology": "Historical archive inspected December 10, 2026. Awards and vote totals are proxies; the AMC ranking is company-reported.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-skin-i-live-in-2011",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "20 structured rating posts in the sample from 2013-03-12 to 2013-08-31 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-08-31",
+      "methodology": "Historical 100K MovieTweetings snapshot matched by IMDb ID. Current reach and promotion unknown.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-save-the-green-planet-2003",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Archived IMDb record counts 6,776 votes.",
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0354668.json",
+      "evidence_on": "2026-12-10",
+      "methodology": "Historical archive inspected December 10, 2026. Awards and vote totals are proxies; the AMC ranking is company-reported.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-kill-list-2011",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Archived IMDb dataset reports approximately 49,000 votes.",
+      "source_url": "https://github.com/Mirzalimov-Ali/SML_movie_genre_predict_project/blob/f9cc3bb0a161c30bcfdbac987d15c8fa7d731a82/data/raw/Horror_movies.csv",
+      "evidence_on": "2026-12-10",
+      "methodology": "Historical archive inspected December 10, 2026. Awards and vote totals are proxies; the AMC ranking is company-reported.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-kill-list-2011",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "12 structured rating posts in the sample from 2013-04-23 to 2013-08-30 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-08-30",
+      "methodology": "Historical 100K MovieTweetings snapshot matched by IMDb ID. Current reach and promotion unknown.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-devils-backbone-2001",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Archived IMDb record counts 55,200 votes.",
+      "source_url": "https://github.com/SergioGNOSS/OmdbToGnoss.CORE/blob/a5993fabc50c72babe50b3b435aade67ba48f789/OmdbToGnoss.CORE/Data/tt0256009.json",
+      "evidence_on": "2026-12-10",
+      "methodology": "Historical archive inspected December 10, 2026. Awards and vote totals are proxies; the AMC ranking is company-reported.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-devils-backbone-2001",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "4 structured rating posts in the sample from 2013-03-22 to 2013-07-21 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-07-21",
+      "methodology": "Historical 100K MovieTweetings snapshot matched by IMDb ID. Current reach and promotion unknown.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-terror-2018",
+      "signal_type": "reach",
+      "platform": "AMC",
+      "evidence_status": "Documented reach",
+      "summary": "AMC reported the highest US new cable drama premiere of 2018 to date on its May 11 investor call.",
+      "source_url": "https://github.com/the-pudding/earnings-call/blob/9c7f20c5930af03a9aa5764714b4f674c4fe3020/output/singleCallsHTML/20180511_amc.html",
+      "evidence_on": "2018-05-11",
+      "methodology": "Historical archive inspected December 10, 2026. Awards and vote totals are proxies; the AMC ranking is company-reported.",
+      "confidence": "Medium"
+    }
+  ],
+  "import_label_updates": [
+    {
+      "id": "wikidata-Q117429496",
+      "assessment_source": "https://www.bfi.org.uk/sight-and-sound/reviews/hope-big-bold-south-korean-creature-feature",
+      "before": {
+        "sourceStatus": "Community-imported metadata — not editorially verified",
+        "confidence": "Unreviewed"
+      },
+      "after": {
+        "sourceStatus": "Community import · editorial dimensions reviewed from published criticism",
+        "confidence": "Dimensions reviewed; remaining import metadata retains its original source status"
+      }
+    },
+    {
+      "id": "wikidata-Q22972803",
+      "assessment_source": "https://www.rogerebert.com/reviews/the-wailing-2016",
+      "before": {
+        "sourceStatus": "Community-imported metadata — not editorially verified",
+        "confidence": "Unreviewed"
+      },
+      "after": {
+        "sourceStatus": "Community import · editorial dimensions reviewed from published criticism",
+        "confidence": "Dimensions reviewed; remaining import metadata retains its original source status"
+      }
+    },
+    {
+      "id": "wikidata-Q41850450",
+      "assessment_source": "https://www.scmp.com/culture/film-tv/article/2137780/satans-slaves-film-review-indonesian-horror-hit-goes-haunted-house",
+      "before": {
+        "sourceStatus": "Community-imported metadata — not editorially verified",
+        "confidence": "Unreviewed"
+      },
+      "after": {
+        "sourceStatus": "Community import · editorial dimensions reviewed from published criticism",
+        "confidence": "Dimensions reviewed; remaining import metadata retains its original source status"
+      }
+    },
+    {
+      "id": "wikidata-Q65212218",
+      "assessment_source": "https://www.rottentomatoes.com/m/impetigore",
+      "before": {
+        "sourceStatus": "Community-imported metadata — not editorially verified",
+        "confidence": "Unreviewed"
+      },
+      "after": {
+        "sourceStatus": "Community import · editorial dimensions reviewed from published criticism",
+        "confidence": "Dimensions reviewed; remaining import metadata retains its original source status"
+      }
+    }
+  ],
+  "coverage": {
+    "reception": "Historical snapshots. Letterboxd matching aggregate unavailable. RT audience verification status unknown where present.",
+    "availability": "Current Canadian providers and subtitles not checked.",
+    "social": "Three historical MovieTweetings records. Contemporary social verification unavailable. Live search returned Insufficient plan.",
+    "upcoming": "No upcoming production verified for admission."
+  }
+}

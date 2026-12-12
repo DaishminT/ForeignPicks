@@ -1,0 +1,808 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-11:23:59",
+    "research_status": "synced",
+    "run_at": "2026-12-12 05:08:47.503926+00",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 0,
+      "updated": 3,
+      "inserted": 6,
+      "readback_verified": true,
+      "reach_rows_written": 6,
+      "review_rows_written": 24,
+      "social_rows_written": 2
+    },
+    "sources": [
+      "https://www.rottentomatoes.com/m/face_of_another",
+      "https://www.justwatch.com/ca/movie/the-face-of-another",
+      "https://letterboxd.com/film/the-face-of-another/",
+      "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1966.csv",
+      "https://www.rottentomatoes.com/m/cremator",
+      "https://www.justwatch.com/ca/movie/the-cremator",
+      "https://letterboxd.com/film/the-cremator/",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1969.csv",
+      "https://www.rottentomatoes.com/m/woman_in_the_dunes",
+      "https://www.justwatch.com/ca/movie/woman-in-the-dunes",
+      "https://letterboxd.com/film/woman-in-the-dunes/",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1964.csv",
+      "https://www.rottentomatoes.com/m/harakiri",
+      "https://www.justwatch.com/ca/movie/harakiri-1962",
+      "https://letterboxd.com/film/harakiri/",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1962.csv",
+      "https://www.rottentomatoes.com/m/high_and_low",
+      "https://www.justwatch.com/ca/movie/high-and-low",
+      "https://letterboxd.com/film/high-and-low/",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1963.csv",
+      "https://www.rottentomatoes.com/tv/the-shadow-line",
+      "https://www.justwatch.com/ca/tv-show/the-shadow-line",
+      "https://www.tvmaze.com/shows/1665/the-shadow-line",
+      "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "https://www.justwatch.com/ca/movie/kill-list",
+      "https://www.rottentomatoes.com/m/mulholland_dr",
+      "https://www.justwatch.com/ca/movie/the-skin-i-live-in"
+    ],
+    "catalog_size": 80,
+    "seed_count": 20
+  },
+  "titles": [
+    {
+      "id": "fp-the-face-of-another-1966",
+      "title": "The Face of Another",
+      "original_title": "他人の顔 (Tanin no kao)",
+      "release_year": 1966,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 8,
+      "editorial_fit": 86.67,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-12",
+      "catalog_data": {
+        "creator": "Hiroshi Teshigahara",
+        "cast": "Tatsuya Nakadai, Machiko Kyō, Mikijirō Hira",
+        "runtime": "124 min",
+        "genres": "Psychological drama, science fiction",
+        "hook": "After a disfiguring accident, a man tries out a stranger’s face. He treats his own marriage as the first test.",
+        "why": "Like The Handmaiden, an assumed identity turns intimacy into a test of who knows what. The eerie part is the freedom he thinks anonymity gives him.",
+        "mood": "Cool, discursive, increasingly uncanny",
+        "warnings": "Disfigurement, sexual coercion, identity loss",
+        "imdbId": "tt0061065",
+        "sources": [
+          {
+            "label": "Rotten Tomatoes · scorecard and reviews",
+            "url": "https://www.rottentomatoes.com/m/face_of_another"
+          },
+          {
+            "label": "Canadian availability listing",
+            "url": "https://www.justwatch.com/ca/movie/the-face-of-another"
+          },
+          {
+            "label": "Letterboxd film listing",
+            "url": "https://letterboxd.com/film/the-face-of-another/"
+          },
+          {
+            "label": "Archived Letterboxd aggregate and count",
+            "url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv"
+          },
+          {
+            "label": "TMDb archive",
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1966.csv"
+          }
+        ],
+        "confidence": "Medium · interpretation of published criticism",
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-12",
+          "source_url": "https://www.justwatch.com/ca/movie/the-face-of-another",
+          "status": "JustWatch aggregator listing",
+          "summary": "Criterion Channel"
+        },
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/face_of_another",
+          "checked_on": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "fp-the-cremator-1969",
+      "title": "The Cremator",
+      "original_title": "Spalovač mrtvol",
+      "release_year": 1969,
+      "country": "Czechoslovakia",
+      "language": "Czech",
+      "media_type": "Film",
+      "psych_score": 10,
+      "mindbend_score": 8,
+      "darkness_score": 10,
+      "editorial_fit": 93.33,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-12",
+      "catalog_data": {
+        "creator": "Juraj Herz",
+        "cast": "Rudolf Hrušínský, Vlasta Chramostová, Jana Stehnová",
+        "runtime": "95–101 min across sources",
+        "genres": "Psychological horror, black satire",
+        "hook": "A Prague crematorium worker describes his profession as an act of mercy. As Nazism gains ground, his gentle explanations grow more frightening.",
+        "why": "A match for the moral horror in The Wailing. The alarm comes from how little his voice changes as what he justifies becomes unbearable.",
+        "mood": "Hypnotic, formally disorienting",
+        "warnings": "Antisemitism, Holocaust themes, domestic violence",
+        "imdbId": "tt0063633",
+        "sources": [
+          {
+            "label": "Rotten Tomatoes · scorecard and reviews",
+            "url": "https://www.rottentomatoes.com/m/cremator"
+          },
+          {
+            "label": "Canadian availability listing",
+            "url": "https://www.justwatch.com/ca/movie/the-cremator"
+          },
+          {
+            "label": "Letterboxd film listing",
+            "url": "https://letterboxd.com/film/the-cremator/"
+          },
+          {
+            "label": "Archived Letterboxd aggregate and count",
+            "url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv"
+          },
+          {
+            "label": "TMDb archive",
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1969.csv"
+          }
+        ],
+        "confidence": "Medium · interpretation of published criticism",
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-12",
+          "source_url": "https://www.justwatch.com/ca/movie/the-cremator",
+          "status": "JustWatch aggregator listing",
+          "summary": "Criterion Channel"
+        },
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/cremator",
+          "checked_on": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "fp-woman-in-the-dunes-1964",
+      "title": "Woman in the Dunes",
+      "original_title": "砂の女 (Suna no onna)",
+      "release_year": 1964,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 9,
+      "editorial_fit": 86.67,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-12",
+      "catalog_data": {
+        "creator": "Hiroshi Teshigahara",
+        "cast": "Eiji Okada, Kyōko Kishida",
+        "runtime": "147 min",
+        "genres": "Existential thriller, psychological drama",
+        "hook": "An insect collector spends the night in a sand pit. By morning the ladder is gone, and his hostess still has a day’s shoveling to do.",
+        "why": "For the ambiguity of Burning. The daily labor is so tangible that questions about dependence and consent emerge before the allegory does.",
+        "mood": "Slow, tactile, claustrophobic",
+        "warnings": "Captivity, sexual coercion, dehydration",
+        "imdbId": "tt0058625",
+        "sources": [
+          {
+            "label": "Rotten Tomatoes · scorecard and reviews",
+            "url": "https://www.rottentomatoes.com/m/woman_in_the_dunes"
+          },
+          {
+            "label": "Canadian availability listing",
+            "url": "https://www.justwatch.com/ca/movie/woman-in-the-dunes"
+          },
+          {
+            "label": "Letterboxd film listing",
+            "url": "https://letterboxd.com/film/woman-in-the-dunes/"
+          },
+          {
+            "label": "Archived Letterboxd aggregate and count",
+            "url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv"
+          },
+          {
+            "label": "TMDb archive",
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1964.csv"
+          }
+        ],
+        "confidence": "Medium · interpretation of published criticism",
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-12",
+          "source_url": "https://www.justwatch.com/ca/movie/woman-in-the-dunes",
+          "status": "JustWatch aggregator listing",
+          "summary": "Criterion Channel; Apple TV Store rental or purchase"
+        },
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/woman_in_the_dunes",
+          "checked_on": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "fp-harakiri-1962",
+      "title": "Harakiri",
+      "original_title": "切腹 (Seppuku)",
+      "release_year": 1962,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 8,
+      "darkness_score": 10,
+      "editorial_fit": 90,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-12",
+      "catalog_data": {
+        "creator": "Masaki Kobayashi",
+        "cast": "Tatsuya Nakadai, Akira Ishihama, Shima Iwashita",
+        "runtime": "135 min",
+        "genres": "Period drama, revenge tragedy",
+        "hook": "A penniless samurai asks to die in a clan courtyard. Before the household grants permission, he asks them to hear a story.",
+        "why": "An Oldboy pairing for the way withheld knowledge changes the meaning of revenge. The most consequential action for much of the film is a man insisting on speaking.",
+        "mood": "Restrained, patient, devastating",
+        "warnings": "Suicide, graphic injury, family loss",
+        "imdbId": "tt0056058",
+        "sources": [
+          {
+            "label": "Rotten Tomatoes · scorecard and reviews",
+            "url": "https://www.rottentomatoes.com/m/harakiri"
+          },
+          {
+            "label": "Canadian availability listing",
+            "url": "https://www.justwatch.com/ca/movie/harakiri-1962"
+          },
+          {
+            "label": "Letterboxd film listing",
+            "url": "https://letterboxd.com/film/harakiri/"
+          },
+          {
+            "label": "Archived Letterboxd aggregate and count",
+            "url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv"
+          },
+          {
+            "label": "TMDb archive",
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1962.csv"
+          }
+        ],
+        "confidence": "Medium · interpretation of published criticism",
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-12",
+          "source_url": "https://www.justwatch.com/ca/movie/harakiri-1962",
+          "status": "JustWatch aggregator listing",
+          "summary": "Criterion Channel; Apple TV Store rental or purchase"
+        },
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/harakiri",
+          "checked_on": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "fp-high-and-low-1963",
+      "title": "High and Low",
+      "original_title": "天国と地獄 (Tengoku to jigoku)",
+      "release_year": 1963,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 8,
+      "mindbend_score": 7,
+      "darkness_score": 9,
+      "editorial_fit": 80,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-12",
+      "catalog_data": {
+        "creator": "Akira Kurosawa",
+        "cast": "Toshirō Mifune, Tatsuya Nakadai, Kyōko Kagawa",
+        "runtime": "142 min",
+        "genres": "Crime procedural, moral thriller",
+        "hook": "A kidnapper demands a ransom from an executive after taking his chauffeur’s child by mistake.",
+        "why": "For Memories of Murder and Parasite together: who can afford to save a child becomes a question the ensuing police work cannot settle.",
+        "mood": "Tense chamber drama opening into a methodical investigation",
+        "warnings": "Child abduction, drug use, death",
+        "imdbId": "tt0057565",
+        "sources": [
+          {
+            "label": "Rotten Tomatoes · scorecard and reviews",
+            "url": "https://www.rottentomatoes.com/m/high_and_low"
+          },
+          {
+            "label": "Canadian availability listing",
+            "url": "https://www.justwatch.com/ca/movie/high-and-low"
+          },
+          {
+            "label": "Letterboxd film listing",
+            "url": "https://letterboxd.com/film/high-and-low/"
+          },
+          {
+            "label": "Archived Letterboxd aggregate and count",
+            "url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv"
+          },
+          {
+            "label": "TMDb archive",
+            "url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1963.csv"
+          }
+        ],
+        "confidence": "Medium · interpretation of published criticism",
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-12",
+          "source_url": "https://www.justwatch.com/ca/movie/high-and-low",
+          "status": "JustWatch aggregator listing",
+          "summary": "Criterion Channel; Tubi and Plex with ads; Apple TV Store rental or purchase"
+        },
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/high_and_low",
+          "checked_on": "2026-12-12"
+        }
+      }
+    },
+    {
+      "id": "fp-the-shadow-line-2011",
+      "title": "The Shadow Line",
+      "original_title": "The Shadow Line",
+      "release_year": 2011,
+      "country": "United Kingdom",
+      "language": "English",
+      "media_type": "Miniseries",
+      "psych_score": null,
+      "mindbend_score": null,
+      "darkness_score": null,
+      "editorial_fit": null,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-12",
+      "catalog_data": {
+        "creator": "Hugo Blick",
+        "cast": "Chiwetel Ejiofor, Christopher Eccleston, Stephen Rea",
+        "runtime": "About 60 min per episode",
+        "genres": "Crime miniseries, conspiracy thriller",
+        "hook": "Police and criminals investigate the same killing while an associate of the dead man tries to make one last deal.",
+        "why": "A miniseries for the institutional distrust of Memories of Murder. Watching both investigations puts pressure on each side’s account of the crime.",
+        "mood": "Deliberate, conspiratorial",
+        "warnings": "Murder, drug trafficking, violence",
+        "imdbId": "tt1701920",
+        "sources": [
+          {
+            "label": "Rotten Tomatoes · scorecard and reviews",
+            "url": "https://www.rottentomatoes.com/tv/the-shadow-line"
+          },
+          {
+            "label": "Canadian availability listing",
+            "url": "https://www.justwatch.com/ca/tv-show/the-shadow-line"
+          },
+          {
+            "label": "TVmaze series and episode guide",
+            "url": "https://www.tvmaze.com/shows/1665/the-shadow-line"
+          }
+        ],
+        "confidence": "Provisional · premise-based estimate",
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-12",
+          "source_url": "https://www.justwatch.com/ca/tv-show/the-shadow-line",
+          "status": "JustWatch aggregator listing",
+          "summary": "JustWatch lists no Canadian streaming option"
+        },
+        "provisionalIntensity": {
+          "psych": 8,
+          "twist": 8,
+          "dark": 9
+        },
+        "episodes": "7 episodes (TVmaze aired episode guide)"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-the-face-of-another-1966",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.21/5",
+      "review_count": "29694 ratings",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Letterboxd list archive · Average_rating",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical aggregate; capture date unknown."
+    },
+    {
+      "title_id": "fp-the-face-of-another-1966",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "86%",
+      "review_count": "7 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/face_of_another",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Tomatometer."
+    },
+    {
+      "title_id": "fp-the-face-of-another-1966",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "90%",
+      "review_count": "1,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/face_of_another",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Audience verification status unspecified."
+    },
+    {
+      "title_id": "fp-the-face-of-another-1966",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.752/10",
+      "review_count": "296 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1966.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical snapshot; capture date unknown."
+    },
+    {
+      "title_id": "fp-the-cremator-1969",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.23/5",
+      "review_count": "24748 ratings",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Letterboxd list archive · Average_rating",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical aggregate; capture date unknown."
+    },
+    {
+      "title_id": "fp-the-cremator-1969",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "89%",
+      "review_count": "9 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/cremator",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Tomatometer."
+    },
+    {
+      "title_id": "fp-the-cremator-1969",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "90%",
+      "review_count": "500+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/cremator",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Audience verification status unspecified."
+    },
+    {
+      "title_id": "fp-the-cremator-1969",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.8/10",
+      "review_count": "275 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1969.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical snapshot; capture date unknown."
+    },
+    {
+      "title_id": "fp-woman-in-the-dunes-1964",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.44/5",
+      "review_count": "37884 ratings",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Letterboxd list archive · Average_rating",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical aggregate; capture date unknown."
+    },
+    {
+      "title_id": "fp-woman-in-the-dunes-1964",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "100%",
+      "review_count": "29 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/woman_in_the_dunes",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Tomatometer."
+    },
+    {
+      "title_id": "fp-woman-in-the-dunes-1964",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "92%",
+      "review_count": "5,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/woman_in_the_dunes",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Audience verification status unspecified."
+    },
+    {
+      "title_id": "fp-woman-in-the-dunes-1964",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "8.212/10",
+      "review_count": "541 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1964.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical snapshot; capture date unknown."
+    },
+    {
+      "title_id": "fp-harakiri-1962",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.68/5",
+      "review_count": "94600 ratings",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Letterboxd list archive · Average_rating",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical aggregate; capture date unknown."
+    },
+    {
+      "title_id": "fp-harakiri-1962",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "100%",
+      "review_count": "10 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/harakiri",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Tomatometer."
+    },
+    {
+      "title_id": "fp-harakiri-1962",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "96%",
+      "review_count": "5,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/harakiri",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Audience verification status unspecified."
+    },
+    {
+      "title_id": "fp-harakiri-1962",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "8.5/10",
+      "review_count": "1275 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1962.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical snapshot; capture date unknown."
+    },
+    {
+      "title_id": "fp-high-and-low-1963",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.58/5",
+      "review_count": "77951 ratings",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Letterboxd list archive · Average_rating",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical aggregate; capture date unknown."
+    },
+    {
+      "title_id": "fp-high-and-low-1963",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "97%",
+      "review_count": "70 reviews",
+      "source_url": "https://www.rottentomatoes.com/m/high_and_low",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Tomatometer."
+    },
+    {
+      "title_id": "fp-high-and-low-1963",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "95%",
+      "review_count": "5,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/high_and_low",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Audience verification status unspecified."
+    },
+    {
+      "title_id": "fp-high-and-low-1963",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "8.38/10",
+      "review_count": "1192 votes",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1963.csv",
+      "source_method": "TMDb archive",
+      "checked_on": "2026-12-12",
+      "source_notes": "Historical snapshot; capture date unknown."
+    },
+    {
+      "title_id": "fp-the-shadow-line-2011",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "71%",
+      "review_count": "7 reviews",
+      "source_url": "https://www.rottentomatoes.com/tv/the-shadow-line",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Series average Tomatometer."
+    },
+    {
+      "title_id": "fp-the-shadow-line-2011",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "88%",
+      "review_count": "Fewer than 50 Ratings",
+      "source_url": "https://www.rottentomatoes.com/tv/the-shadow-line",
+      "source_method": "Site-direct · main title scorecard",
+      "checked_on": "2026-12-12",
+      "source_notes": "Audience verification status unspecified."
+    },
+    {
+      "title_id": "fp-the-shadow-line-2011",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.9/10",
+      "review_count": "~5.6K votes",
+      "source_url": "https://www.justwatch.com/ca/tv-show/the-shadow-line",
+      "source_method": "JustWatch Canada · IMDb mirror",
+      "checked_on": "2026-12-12",
+      "source_notes": "Rounded denominator."
+    },
+    {
+      "title_id": "fp-the-shadow-line-2011",
+      "platform": "TVmaze",
+      "metric": "overall",
+      "display_value": "7.3/10",
+      "review_count": null,
+      "source_url": "https://api.tvmaze.com/shows/1665",
+      "source_method": "TVmaze API",
+      "checked_on": "2026-12-12",
+      "source_notes": "Series aggregate."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-the-face-of-another-1966",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Letterboxd archive recorded 29694 ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-12",
+      "methodology": "Participation proxy checked on this date. No current viewership inferred.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-cremator-1969",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Letterboxd archive recorded 24748 ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-12",
+      "methodology": "Participation proxy checked on this date. No current viewership inferred.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-woman-in-the-dunes-1964",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Letterboxd archive recorded 37884 ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-12",
+      "methodology": "Participation proxy checked on this date. No current viewership inferred.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-harakiri-1962",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Letterboxd archive recorded 94600 ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-12",
+      "methodology": "Participation proxy checked on this date. No current viewership inferred.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-harakiri-1962",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "2 structured rating post(s) dated 2013-03-16 through 2013-08-06 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-08-06",
+      "methodology": "Historical sample matched by IMDb ID. Current buzz and promotional origin unknown.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-high-and-low-1963",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Letterboxd archive recorded 77951 ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-12",
+      "methodology": "Participation proxy checked on this date. No current viewership inferred.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-high-and-low-1963",
+      "signal_type": "social",
+      "platform": "Twitter (MovieTweetings archive)",
+      "evidence_status": "Reported",
+      "summary": "1 structured rating post(s) dated 2013-04-07 through 2013-04-07 UTC.",
+      "source_url": "https://github.com/sidooms/MovieTweetings/tree/master/snapshots/100K",
+      "evidence_on": "2013-04-07",
+      "methodology": "Historical sample matched by IMDb ID. Current buzz and promotional origin unknown.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-shadow-line-2011",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "JustWatch reports approximately 5,600 IMDb votes.",
+      "source_url": "https://www.justwatch.com/ca/tv-show/the-shadow-line",
+      "evidence_on": "2026-12-12",
+      "methodology": "Participation proxy checked on this date. No current viewership inferred.",
+      "confidence": "Medium"
+    }
+  ],
+  "existing_title_changes": [
+    {
+      "id": "fp-kill-list-2011",
+      "availability_evidence": {
+        "region": "CA",
+        "checked_on": "2026-12-12",
+        "status": "JustWatch aggregator listing",
+        "source_url": "https://www.justwatch.com/ca/movie/kill-list",
+        "summary": "Shudder, Sundance Now and AMC+ streaming; Tubi with ads; Apple TV Store rental or purchase."
+      }
+    },
+    {
+      "id": "fp-mulholland-drive-2001",
+      "dimension_assessment": {
+        "method": "Editorial interpretation of published criticism",
+        "checked_on": "2026-12-12",
+        "source_url": "https://www.rottentomatoes.com/m/mulholland_dr",
+        "rationale": "Ebert and Seymour describe a noir investigation that follows nightmare logic; Coleman emphasizes the sustained fear and heartbreak. Editorial dimensions reflect psychological dread, fractured narrative and emotional darkness."
+      }
+    },
+    {
+      "id": "fp-the-skin-i-live-in-2011",
+      "availability_evidence": {
+        "region": "CA",
+        "checked_on": "2026-12-12",
+        "status": "JustWatch aggregator listing",
+        "source_url": "https://www.justwatch.com/ca/movie/the-skin-i-live-in",
+        "summary": "Crave streaming; Tubi, Plex and Pluto TV with ads; Apple TV Store, Amazon Video and CosmoGo rental or purchase."
+      }
+    }
+  ],
+  "coverage": {
+    "ratings": "RT title scorecards and TVmaze direct. Letterboxd film averages and TMDb film scores from identified archives. Canadian listings via JustWatch with provider rights and subtitles not independently confirmed.",
+    "social": "Contemporary cross-platform search did not yield verifiable evidence. Two dated archive signals. No current normalized popularity or buzz score.",
+    "release": "All six works released. No upcoming addition verified."
+  }
+}

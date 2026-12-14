@@ -1,0 +1,527 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-13:23:59",
+    "run_at": "2026-12-14 05:01:12.231078+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 2,
+      "updated": 0,
+      "inserted": 5,
+      "readback_verified": true,
+      "reach_rows_written": 5,
+      "review_rows_written": 18
+    },
+    "sources": [
+      "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2011.csv",
+      "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1998.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2012.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1991.csv",
+      "https://github.com/plexus/zhsrt/blob/6ffd8de833716c4b56676bde4d0f5a2e78053584/omdb/1991_A_Brighter_Summer_Day.json",
+      "https://github.com/tacedo97/EDA-Streaming-Platforms-Spain/blob/e6a127c0274ce2aa64896427a4996f40d4a18563/data/netflix_series.csv",
+      "https://github.com/vincentxuu/quidproquo/blob/06a6558a5f4dca2f117f5fd59751374ea328620d/.work/research/world-tv-drama-guide/eu/reviews-eu.md",
+      "https://github.com/OGKushhh/no-fasel-scrapers/blob/517e742395fa4f12a899b2204a95db8584736554/output/ratings/series/223091.json",
+      "https://github.com/DafyddFuture/netflix-engagement-analysis/blob/5008fe6115f7835631c59d8eaf73381673cfc2fe/notebooks/01_data_inspection.ipynb",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/A%20Separation-2011-12-30-Asghar%20Farhadi.json",
+      "https://github.com/akshayakondapalle-png/rag/blob/18b0d33eff0431bb84429635b52b08866e785cf0/data/wikipedia_cache/Festen.txt",
+      "https://github.com/belgeci/Today-s-Zaman/blob/80d645813bfe65c0daa1af082487a31849b7d438/Reuters/2014.02.26%20-%20Mads%20Mikkelsen%20lends%20steely%20star%20power%20to%20Denmark%E2%80%99s%20%E2%80%99hunt%E2%80%99%20for%20Oscar%206a1854ea3.md",
+      "https://github.com/frank890417/taiwan-md/blob/d0bae12e0a06202ce884b41365e59ce6739d9680/knowledge/en/People/yang-dechang.md"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-a-separation-2011",
+      "title": "A Separation",
+      "original_title": "جدایی نادر از سیمین",
+      "release_year": 2011,
+      "country": "Iran",
+      "language": "Persian",
+      "media_type": "Film",
+      "editorial_fit": 88.67,
+      "psych_score": 8.8,
+      "mindbend_score": 9.2,
+      "darkness_score": 8.6,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-14",
+      "catalog_data": {
+        "creator": "Asghar Farhadi",
+        "cast": "Leila Hatami, Payman Maadi",
+        "runtime": "123 minutes",
+        "genres": "Psychological drama",
+        "hook": "A caregiver enters a Tehran household already split over emigration and elder care.",
+        "why": "Like Memories of Murder, it makes each piece of testimony change the meaning of the last. Class and obligation make even an honest answer costly.",
+        "mood": "Measured, increasingly tense",
+        "warnings": "Family conflict, pregnancy loss, dementia",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Editorial evidence (archive)",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/A%20Separation-2011-12-30-Asghar%20Farhadi.json"
+          },
+          {
+            "label": "Letterboxd listing",
+            "url": "https://letterboxd.com/film/a-separation/"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of archived commentary and narrative evidence",
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/A%20Separation-2011-12-30-Asghar%20Farhadi.json",
+          "checked_on": "2026-12-14"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "status": "not checked"
+        },
+        "imdbId": "tt1832382"
+      }
+    },
+    {
+      "id": "fp-the-celebration-1998",
+      "title": "The Celebration",
+      "original_title": "Festen",
+      "release_year": 1998,
+      "country": "Denmark",
+      "language": "Danish",
+      "media_type": "Film",
+      "editorial_fit": 90,
+      "psych_score": 9.5,
+      "mindbend_score": 8.2,
+      "darkness_score": 9.3,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-14",
+      "catalog_data": {
+        "creator": "Thomas Vinterberg",
+        "cast": "Ulrich Thomsen, Henning Moritzen, Paprika Steen",
+        "runtime": "105 minutes",
+        "genres": "Black comedy, family drama",
+        "hook": "At his father’s sixtieth birthday dinner, a son gives a toast the family would prefer to forget.",
+        "why": "The closest match to Parasite. Watch what the guests do with their cutlery and their small talk when carrying on with dinner becomes a moral choice.",
+        "mood": "Handheld, claustrophobic, bitterly funny",
+        "warnings": "Child sexual abuse disclosures, suicide references, racism",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Editorial evidence (archive)",
+            "url": "https://github.com/akshayakondapalle-png/rag/blob/18b0d33eff0431bb84429635b52b08866e785cf0/data/wikipedia_cache/Festen.txt"
+          },
+          {
+            "label": "Letterboxd listing",
+            "url": "https://letterboxd.com/film/the-celebration/"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of archived commentary and narrative evidence",
+          "source_url": "https://github.com/akshayakondapalle-png/rag/blob/18b0d33eff0431bb84429635b52b08866e785cf0/data/wikipedia_cache/Festen.txt",
+          "checked_on": "2026-12-14"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "status": "not checked"
+        },
+        "imdbId": "tt0154420"
+      }
+    },
+    {
+      "id": "fp-the-hunt-2012",
+      "title": "The Hunt",
+      "original_title": "Jagten",
+      "release_year": 2012,
+      "country": "Denmark",
+      "language": "Danish",
+      "media_type": "Film",
+      "editorial_fit": 84,
+      "psych_score": 9.3,
+      "mindbend_score": 6.7,
+      "darkness_score": 9.2,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-14",
+      "catalog_data": {
+        "creator": "Thomas Vinterberg",
+        "cast": "Mads Mikkelsen, Thomas Bo Larsen",
+        "runtime": "116 minutes",
+        "genres": "Psychological drama",
+        "hook": "An accusation against a kindergarten teacher spreads through a village where everyone knows him.",
+        "why": "Like The Wailing, it tracks how fear moves between neighbours. The accusation is clear to the viewer early, so the suspense comes from who will act on it.",
+        "mood": "Restrained, escalating social dread",
+        "warnings": "Allegations of child sexual abuse, animal death, assault",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Editorial evidence (archive)",
+            "url": "https://github.com/belgeci/Today-s-Zaman/blob/80d645813bfe65c0daa1af082487a31849b7d438/Reuters/2014.02.26%20-%20Mads%20Mikkelsen%20lends%20steely%20star%20power%20to%20Denmark%E2%80%99s%20%E2%80%99hunt%E2%80%99%20for%20Oscar%206a1854ea3.md"
+          },
+          {
+            "label": "Letterboxd listing",
+            "url": "https://letterboxd.com/film/the-hunt-2012/"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of archived commentary and narrative evidence",
+          "source_url": "https://github.com/belgeci/Today-s-Zaman/blob/80d645813bfe65c0daa1af082487a31849b7d438/Reuters/2014.02.26%20-%20Mads%20Mikkelsen%20lends%20steely%20star%20power%20to%20Denmark%E2%80%99s%20%E2%80%99hunt%E2%80%99%20for%20Oscar%206a1854ea3.md",
+          "checked_on": "2026-12-14"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "status": "not checked"
+        },
+        "imdbId": "tt2106476"
+      }
+    },
+    {
+      "id": "fp-a-brighter-summer-day-1991",
+      "title": "A Brighter Summer Day",
+      "original_title": "牯嶺街少年殺人事件",
+      "release_year": 1991,
+      "country": "Taiwan",
+      "language": "Mandarin and Taiwanese Hokkien",
+      "media_type": "Film",
+      "editorial_fit": 87.33,
+      "psych_score": 9,
+      "mindbend_score": 7.8,
+      "darkness_score": 9.4,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-14",
+      "catalog_data": {
+        "creator": "Edward Yang",
+        "cast": "Chang Chen, Lisa Yang",
+        "runtime": "237 minutes",
+        "genres": "Crime, coming-of-age drama",
+        "hook": "A Taipei schoolboy tries to find his place among rival gangs while the adults around him live under political suspicion.",
+        "why": "Like Burning, apparent romantic jealousy opens onto a society the protagonist only partly understands. Yang gives the adults’ fears as much time to register as the teenagers’ loyalties.",
+        "mood": "Expansive, patient, accumulating dread",
+        "warnings": "Youth violence, intimidation, political repression",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Editorial evidence (archive)",
+            "url": "https://github.com/frank890417/taiwan-md/blob/d0bae12e0a06202ce884b41365e59ce6739d9680/knowledge/en/People/yang-dechang.md"
+          },
+          {
+            "label": "Letterboxd listing",
+            "url": "https://letterboxd.com/film/a-brighter-summer-day/"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of archived commentary and narrative evidence",
+          "source_url": "https://github.com/frank890417/taiwan-md/blob/d0bae12e0a06202ce884b41365e59ce6739d9680/knowledge/en/People/yang-dechang.md",
+          "checked_on": "2026-12-14"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "status": "not checked"
+        },
+        "imdbId": "tt0101985"
+      }
+    },
+    {
+      "id": "fp-dear-child-2023",
+      "title": "Dear Child",
+      "original_title": "Liebes Kind",
+      "release_year": 2023,
+      "country": "Germany",
+      "language": "German",
+      "media_type": "Miniseries",
+      "editorial_fit": 86.33,
+      "psych_score": 8.9,
+      "mindbend_score": 8.6,
+      "darkness_score": 8.4,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-14",
+      "catalog_data": {
+        "creator": "Isabel Kleefeld and Julian Pörksen",
+        "cast": "Kim Riedle, Naila Schuberth, Hans Löw",
+        "runtime": "6 episodes, 289 minutes total",
+        "genres": "Crime, mystery, drama",
+        "hook": "After a woman escapes captivity, a child’s description of ordinary family life unsettles the people trying to help them.",
+        "why": "For the shifting accounts in The Call. A child’s matter-of-fact certainty makes familiar domestic routines sound terrifying. The investigation offers a more definite resolution than Burning.",
+        "mood": "Brisk, fragmented captivity mystery",
+        "warnings": "Kidnapping, coercive control, children in distress",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Editorial evidence (archive)",
+            "url": "https://github.com/vincentxuu/quidproquo/blob/06a6558a5f4dca2f117f5fd59751374ea328620d/.work/research/world-tv-drama-guide/eu/reviews-eu.md"
+          },
+          {
+            "label": "Netflix premiere guide",
+            "url": "https://www.netflix.com/tudum/articles/dear-child-release-date-news"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of archived commentary and narrative evidence",
+          "source_url": "https://github.com/vincentxuu/quidproquo/blob/06a6558a5f4dca2f117f5fd59751374ea328620d/.work/research/world-tv-drama-guide/eu/reviews-eu.md",
+          "checked_on": "2026-12-14"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "status": "not checked"
+        },
+        "episodes": 6
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-a-separation-2011",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.36/5",
+      "review_count": "105922",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-a-separation-2011",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.904/10",
+      "review_count": "2019",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2011.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-a-separation-2011",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.3/10",
+      "review_count": "220002",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-a-separation-2011",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "95/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-celebration-1998",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.27/5",
+      "review_count": "67218",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-celebration-1998",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.691/10",
+      "review_count": "1316",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1998.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-celebration-1998",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.0/10",
+      "review_count": "78341",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-celebration-1998",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "82/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-hunt-2012",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.29/5",
+      "review_count": "272848",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-hunt-2012",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "8.097/10",
+      "review_count": "4979",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2012.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-hunt-2012",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.3/10",
+      "review_count": "281623",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-hunt-2012",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "77/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-a-brighter-summer-day-1991",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.49/5",
+      "review_count": "45331",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-a-brighter-summer-day-1991",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "8.232/10",
+      "review_count": "406",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1991.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-a-brighter-summer-day-1991",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.4/10",
+      "review_count": "1788",
+      "source_url": "https://github.com/plexus/zhsrt/blob/6ffd8de833716c4b56676bde4d0f5a2e78053584/omdb/1991_A_Brighter_Summer_Day.json",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-dear-child-2023",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.358/10",
+      "review_count": "246",
+      "source_url": "https://github.com/tacedo97/EDA-Streaming-Platforms-Spain/blob/e6a127c0274ce2aa64896427a4996f40d4a18563/data/netflix_series.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-dear-child-2023",
+      "platform": "Douban",
+      "metric": "overall",
+      "display_value": "7.1/10",
+      "review_count": "2918",
+      "source_url": "https://github.com/vincentxuu/quidproquo/blob/06a6558a5f4dca2f117f5fd59751374ea328620d/.work/research/world-tv-drama-guide/eu/reviews-eu.md",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Historical snapshot retrieved on checked_on. Original capture date unverified."
+    },
+    {
+      "title_id": "fp-dear-child-2023",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.3/10",
+      "review_count": "34708",
+      "source_url": "https://github.com/OGKushhh/no-fasel-scrapers/blob/517e742395fa4f12a899b2204a95db8584736554/output/ratings/series/223091.json",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-14",
+      "source_notes": "Archived IMDb API mirror matched by title, format and year."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-a-separation-2011",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "105922 Letterboxd ratings in archived listing.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-14",
+      "methodology": "Historical self-selected voter count, capture date unavailable",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-celebration-1998",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "67218 Letterboxd ratings in archived listing.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-14",
+      "methodology": "Historical self-selected voter count, capture date unavailable",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-hunt-2012",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "272848 Letterboxd ratings in archived listing.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-14",
+      "methodology": "Historical self-selected voter count, capture date unavailable",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-a-brighter-summer-day-1991",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "45331 Letterboxd ratings in archived listing.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-14",
+      "methodology": "Historical self-selected voter count, capture date unavailable",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-dear-child-2023",
+      "signal_type": "reach",
+      "platform": "Netflix",
+      "evidence_status": "Documented reach",
+      "summary": "Netflix reported 52.5 million global views and 252.8 million hours viewed in July–December 2023.",
+      "source_url": "https://github.com/DafyddFuture/netflix-engagement-analysis/blob/5008fe6115f7835631c59d8eaf73381673cfc2fe/notebooks/01_data_inspection.ipynb",
+      "evidence_on": "2023-12-31",
+      "methodology": "Netflix engagement workbook reproduced in archived analysis",
+      "confidence": "Medium"
+    }
+  ]
+}

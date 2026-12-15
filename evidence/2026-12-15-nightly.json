@@ -1,0 +1,786 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-14:23:59",
+    "run_at": "2026-12-15 05:03:22.928491+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 1,
+      "updated": 0,
+      "inserted": 6,
+      "readback_verified": true,
+      "reach_rows_written": 6,
+      "review_rows_written": 29
+    },
+    "sources": [
+      "https://letterboxd.com/film/cache/",
+      "https://www.rottentomatoes.com/m/cache_2005",
+      "https://www.justwatch.com/ca/movie/cache",
+      "https://www.metacritic.com/movie/cache-hidden/",
+      "https://www.rogerebert.com/reviews/cache-2006",
+      "https://letterboxd.com/film/penance-2012/",
+      "https://www.justwatch.com/ca/tv-show/penance",
+      "https://www.metacritic.com/movie/penance/",
+      "https://letterboxd.com/film/black-coal-thin-ice/",
+      "https://www.rottentomatoes.com/m/bai_ri_yan_huo",
+      "https://www.justwatch.com/ca/movie/black-coal-thin-ice",
+      "https://www.metacritic.com/movie/black-coal-thin-ice/",
+      "https://letterboxd.com/film/the-white-ribbon/",
+      "https://www.rottentomatoes.com/m/white_ribbon",
+      "https://www.justwatch.com/ca/movie/the-white-ribbon",
+      "https://www.metacritic.com/movie/the-white-ribbon/",
+      "https://letterboxd.com/film/the-piano-teacher/",
+      "https://www.rottentomatoes.com/m/piano_teacher",
+      "https://www.justwatch.com/ca/movie/the-piano-teacher",
+      "https://www.metacritic.com/movie/the-piano-teacher/",
+      "https://letterboxd.com/film/resurrection-2025/",
+      "https://www.rottentomatoes.com/m/resurrection_2025",
+      "https://www.justwatch.com/ca/movie/resurrection-2025",
+      "https://www.metacritic.com/movie/resurrection-2025/",
+      "https://www.boxofficemojo.com/title/tt3469910/",
+      "https://www.festival-cannes.com/en/f/kuang-ye-shi-dai/"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-cache-2005",
+      "title": "Caché",
+      "original_title": "Caché (Hidden)",
+      "release_year": 2005,
+      "country": "France, Austria, Germany, Italy",
+      "language": "French",
+      "media_type": "Film",
+      "editorial_fit": 94.0,
+      "psych_score": 9.3,
+      "mindbend_score": 9.7,
+      "darkness_score": 9.2,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-15",
+      "catalog_data": {
+        "creator": "Michael Haneke",
+        "cast": "Daniel Auteuil, Juliette Binoche, Annie Girardot",
+        "genres": "Drama, Thriller, Mystery",
+        "runtime": "118 min",
+        "hook": "A television host and his wife receive tapes of the street outside their home.",
+        "why": "For Burning: a stationary shot becomes evidence only because you decide someone intended it. The household’s selective memory makes that decision less secure with every tape.",
+        "compare": "Burning",
+        "mood": "Measured, watchful",
+        "warnings": "Stalking, suicide, sudden bloody violence",
+        "confidence": "High",
+        "imdbId": "tt0387898",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/cache/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/cache_2005"
+          },
+          {
+            "label": "Metacritic",
+            "url": "https://www.metacritic.com/movie/cache-hidden/"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/cache"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/cache_2005",
+          "checked_on": "2026-12-15"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-15",
+          "source_url": "https://www.justwatch.com/ca/movie/cache",
+          "status": "Canadian listing checked",
+          "summary": "Hoopla through participating libraries; Apple TV Store, Amazon Video or CosmoGo rental."
+        }
+      }
+    },
+    {
+      "id": "fp-penance-2012",
+      "title": "Penance",
+      "original_title": "贖罪 (Shokuzai)",
+      "release_year": 2012,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Miniseries",
+      "editorial_fit": 89.67,
+      "psych_score": 9.1,
+      "mindbend_score": 8.7,
+      "darkness_score": 9.1,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-15",
+      "catalog_data": {
+        "creator": "Kiyoshi Kurosawa",
+        "cast": "Kyoko Koizumi, Yu Aoi, Eiko Koike",
+        "genres": "Crime, Mystery, Drama",
+        "runtime": "5 episodes; 270 min",
+        "hook": "Years after a child is murdered, four surviving witnesses live with a demand made by her mother.",
+        "why": "For Oldboy: vengeance works on people long before anyone understands the original crime. The four adult lives give the same childhood demand four different meanings.",
+        "compare": "Oldboy",
+        "mood": "Episodic, oppressive",
+        "warnings": "Child murder, sexual violence, coercion",
+        "confidence": "Medium",
+        "imdbId": "tt2043616",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/penance-2012/"
+          },
+          {
+            "label": "Metacritic",
+            "url": "https://www.metacritic.com/movie/penance/"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/tv-show/penance"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.metacritic.com/movie/penance/",
+          "checked_on": "2026-12-15"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-15",
+          "source_url": "https://www.justwatch.com/ca/tv-show/penance",
+          "status": "Canadian listing checked",
+          "summary": "Shudder, MUBI or Prime Video; ad-supported Tubi and Plex."
+        },
+        "episodes": 5
+      }
+    },
+    {
+      "id": "fp-black-coal-thin-ice-2014",
+      "title": "Black Coal, Thin Ice",
+      "original_title": "白日焰火 (Bai ri yan huo)",
+      "release_year": 2014,
+      "country": "China",
+      "language": "Mandarin",
+      "media_type": "Film",
+      "editorial_fit": 89.0,
+      "psych_score": 8.6,
+      "mindbend_score": 9.0,
+      "darkness_score": 9.1,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-15",
+      "catalog_data": {
+        "creator": "Diao Yinan",
+        "cast": "Liao Fan, Gwei Lun-Mei, Wang Xuebing",
+        "genres": "Mystery, Drama, Crime, Thriller",
+        "runtime": "106 min",
+        "hook": "Years after a murder investigation ended his career, a former detective sees the case begin again.",
+        "why": "For Memories of Murder: pay attention to who gets followed and who gets believed. The investigator’s loneliness keeps getting in the way of his reading of the evidence.",
+        "compare": "Memories of Murder",
+        "mood": "Wintry, elliptical noir",
+        "warnings": "Dismemberment, murder, sexual threat",
+        "confidence": "High",
+        "imdbId": "tt3469910",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/black-coal-thin-ice/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/bai_ri_yan_huo"
+          },
+          {
+            "label": "Metacritic",
+            "url": "https://www.metacritic.com/movie/black-coal-thin-ice/"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/black-coal-thin-ice"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/bai_ri_yan_huo",
+          "checked_on": "2026-12-15"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-15",
+          "source_url": "https://www.justwatch.com/ca/movie/black-coal-thin-ice",
+          "status": "Canadian listing checked",
+          "summary": "JustWatch Canada listed no offer."
+        }
+      }
+    },
+    {
+      "id": "fp-the-white-ribbon-2009",
+      "title": "The White Ribbon",
+      "original_title": "Das weiße Band",
+      "release_year": 2009,
+      "country": "Italy, Germany, Austria, France",
+      "language": "German",
+      "media_type": "Film",
+      "editorial_fit": 91.67,
+      "psych_score": 9.1,
+      "mindbend_score": 8.7,
+      "darkness_score": 9.7,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-15",
+      "catalog_data": {
+        "creator": "Michael Haneke",
+        "cast": "Christian Friedel, Ernst Jacobi, Leonie Benesch",
+        "genres": "Drama, Mystery",
+        "runtime": "144 min",
+        "hook": "A schoolteacher recalls a string of unexplained injuries in a German village before the First World War.",
+        "why": "For The Wailing: every adult has a theory about the violence, but the village already treats punishment as ordinary. That makes even the quietest scenes ominous.",
+        "compare": "The Wailing",
+        "mood": "Austere, patient",
+        "warnings": "Child abuse, sexual abuse, animal harm",
+        "confidence": "High",
+        "imdbId": "tt1149362",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-white-ribbon/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/white_ribbon"
+          },
+          {
+            "label": "Metacritic",
+            "url": "https://www.metacritic.com/movie/the-white-ribbon/"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/the-white-ribbon"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/white_ribbon",
+          "checked_on": "2026-12-15"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-15",
+          "source_url": "https://www.justwatch.com/ca/movie/the-white-ribbon",
+          "status": "Canadian listing checked",
+          "summary": "Purchase on Apple TV Store, Amazon Video or CosmoGo."
+        }
+      }
+    },
+    {
+      "id": "fp-the-piano-teacher-2001",
+      "title": "The Piano Teacher",
+      "original_title": "La Pianiste",
+      "release_year": 2001,
+      "country": "Austria, France, Germany",
+      "language": "French",
+      "media_type": "Film",
+      "editorial_fit": 86.67,
+      "psych_score": 9.7,
+      "mindbend_score": 6.9,
+      "darkness_score": 9.4,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-15",
+      "catalog_data": {
+        "creator": "Michael Haneke",
+        "cast": "Isabelle Huppert, Annie Girardot, Benoît Magimel",
+        "genres": "Romance, Drama",
+        "runtime": "131 min",
+        "hook": "A Vienna conservatory teacher who lives with her mother attracts the attention of a student.",
+        "why": "For The Handmaiden: desire and power keep changing hands, but the locked-room intimacy here is far harsher. Huppert makes the smallest breach of professional composure disturbing.",
+        "compare": "The Handmaiden",
+        "mood": "Clinical, tightly controlled",
+        "warnings": "Sexual assault, self-injury, coercion",
+        "confidence": "Medium",
+        "imdbId": "tt0254686",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-piano-teacher/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/piano_teacher"
+          },
+          {
+            "label": "Metacritic",
+            "url": "https://www.metacritic.com/movie/the-piano-teacher/"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/the-piano-teacher"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/piano_teacher",
+          "checked_on": "2026-12-15"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-15",
+          "source_url": "https://www.justwatch.com/ca/movie/the-piano-teacher",
+          "status": "Canadian listing checked",
+          "summary": "Crave, Criterion Channel or ad-supported Plex; Apple TV Store rental."
+        }
+      }
+    },
+    {
+      "id": "fp-resurrection-2025",
+      "title": "Resurrection",
+      "original_title": "狂野时代 (Kuang ye shi dai)",
+      "release_year": 2025,
+      "country": "China, France",
+      "language": "Mandarin",
+      "media_type": "Film",
+      "editorial_fit": 85.0,
+      "psych_score": 8.1,
+      "mindbend_score": 9.9,
+      "darkness_score": 7.5,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-15",
+      "catalog_data": {
+        "creator": "Bi Gan",
+        "cast": "Jackson Yee, Shu Qi, Mark Chao",
+        "genres": "Drama, Fantasy, Science Fiction",
+        "runtime": "159 min",
+        "hook": "In a world that has traded dreams for immortality, one dreamer travels through several eras and cinematic forms.",
+        "why": "For Burning: follow recurring images before trying to settle on a single explanation. The changing worlds offer beauty as well as dread, so this is a stronger pick for ambiguity than for bleakness.",
+        "compare": "Burning",
+        "mood": "Dreamlike, expansive",
+        "warnings": "Nightmarish imagery, violence",
+        "confidence": "Medium",
+        "imdbId": "tt29002950",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/resurrection-2025/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/resurrection_2025"
+          },
+          {
+            "label": "Metacritic",
+            "url": "https://www.metacritic.com/movie/resurrection-2025/"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/resurrection-2025"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/resurrection_2025",
+          "checked_on": "2026-12-15"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-15",
+          "source_url": "https://www.justwatch.com/ca/movie/resurrection-2025",
+          "status": "Canadian listing checked",
+          "summary": "Criterion Channel; Apple TV Store rental."
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-cache-2005",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.05/5",
+      "review_count": "152520",
+      "source_url": "https://letterboxd.com/film/cache/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-cache-2005",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "88%",
+      "review_count": "130",
+      "source_url": "https://www.rottentomatoes.com/m/cache_2005",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-cache-2005",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "78%",
+      "review_count": "5,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/cache_2005",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-cache-2005",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.3/10",
+      "review_count": "92k",
+      "source_url": "https://www.justwatch.com/ca/movie/cache",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-15",
+      "source_notes": "IMDb score with rounded vote count as displayed by JustWatch."
+    },
+    {
+      "title_id": "fp-cache-2005",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "87/100",
+      "review_count": "38",
+      "source_url": "https://www.metacritic.com/movie/cache-hidden/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-cache-2005",
+      "platform": "RogerEbert.com",
+      "metric": "critic",
+      "display_value": "4/4",
+      "review_count": null,
+      "source_url": "https://www.rogerebert.com/reviews/cache-2006",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Roger Ebert, January 12, 2006. Individual professional review."
+    },
+    {
+      "title_id": "fp-penance-2012",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.63/5",
+      "review_count": "3045",
+      "source_url": "https://letterboxd.com/film/penance-2012/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-penance-2012",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.1/10",
+      "review_count": "1.5k",
+      "source_url": "https://www.justwatch.com/ca/tv-show/penance",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-15",
+      "source_notes": "IMDb score with rounded vote count as displayed by JustWatch."
+    },
+    {
+      "title_id": "fp-penance-2012",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "58/100",
+      "review_count": "7",
+      "source_url": "https://www.metacritic.com/movie/penance/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-black-coal-thin-ice-2014",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.62/5",
+      "review_count": "19246",
+      "source_url": "https://letterboxd.com/film/black-coal-thin-ice/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-black-coal-thin-ice-2014",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "93%",
+      "review_count": "27",
+      "source_url": "https://www.rottentomatoes.com/m/bai_ri_yan_huo",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-black-coal-thin-ice-2014",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "62%",
+      "review_count": "500+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/bai_ri_yan_huo",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-black-coal-thin-ice-2014",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "6.7/10",
+      "review_count": "10k",
+      "source_url": "https://www.justwatch.com/ca/movie/black-coal-thin-ice",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-15",
+      "source_notes": "IMDb score with rounded vote count as displayed by JustWatch."
+    },
+    {
+      "title_id": "fp-black-coal-thin-ice-2014",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "70/100",
+      "review_count": "8",
+      "source_url": "https://www.metacritic.com/movie/black-coal-thin-ice/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-white-ribbon-2009",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.21/5",
+      "review_count": "94826",
+      "source_url": "https://letterboxd.com/film/the-white-ribbon/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-white-ribbon-2009",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "85%",
+      "review_count": "142",
+      "source_url": "https://www.rottentomatoes.com/m/white_ribbon",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-white-ribbon-2009",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "79%",
+      "review_count": "50,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/white_ribbon",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-white-ribbon-2009",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.8/10",
+      "review_count": "83k",
+      "source_url": "https://www.justwatch.com/ca/movie/the-white-ribbon",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-15",
+      "source_notes": "IMDb score with rounded vote count as displayed by JustWatch."
+    },
+    {
+      "title_id": "fp-the-white-ribbon-2009",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "84/100",
+      "review_count": "34",
+      "source_url": "https://www.metacritic.com/movie/the-white-ribbon/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-piano-teacher-2001",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.05/5",
+      "review_count": "446694",
+      "source_url": "https://letterboxd.com/film/the-piano-teacher/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-piano-teacher-2001",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "74%",
+      "review_count": "90",
+      "source_url": "https://www.rottentomatoes.com/m/piano_teacher",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-piano-teacher-2001",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "81%",
+      "review_count": "10,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/piano_teacher",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-the-piano-teacher-2001",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.5/10",
+      "review_count": "74k",
+      "source_url": "https://www.justwatch.com/ca/movie/the-piano-teacher",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-15",
+      "source_notes": "IMDb score with rounded vote count as displayed by JustWatch."
+    },
+    {
+      "title_id": "fp-the-piano-teacher-2001",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "79/100",
+      "review_count": "27",
+      "source_url": "https://www.metacritic.com/movie/the-piano-teacher/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-resurrection-2025",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.07/5",
+      "review_count": "87858",
+      "source_url": "https://letterboxd.com/film/resurrection-2025/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-resurrection-2025",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "91%",
+      "review_count": "94",
+      "source_url": "https://www.rottentomatoes.com/m/resurrection_2025",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-resurrection-2025",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "72%",
+      "review_count": "50+ Verified Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/resurrection_2025",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    },
+    {
+      "title_id": "fp-resurrection-2025",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.2/10",
+      "review_count": "6.3k",
+      "source_url": "https://www.justwatch.com/ca/movie/resurrection-2025",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-15",
+      "source_notes": "IMDb score with rounded vote count as displayed by JustWatch."
+    },
+    {
+      "title_id": "fp-resurrection-2025",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "87/100",
+      "review_count": "25",
+      "source_url": "https://www.metacritic.com/movie/resurrection-2025/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-15",
+      "source_notes": "Title-specific score, retrieved on checked_on."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-cache-2005",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "152,520 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/cache/",
+      "evidence_on": "2026-12-15",
+      "methodology": "Source snapshot checked on evidence_on; counts across platforms are not comparable.",
+      "confidence": "High"
+    },
+    {
+      "title_id": "fp-penance-2012",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "3,045 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/penance-2012/",
+      "evidence_on": "2026-12-15",
+      "methodology": "Source snapshot checked on evidence_on; counts across platforms are not comparable.",
+      "confidence": "High"
+    },
+    {
+      "title_id": "fp-black-coal-thin-ice-2014",
+      "signal_type": "reach",
+      "platform": "Box Office Mojo",
+      "evidence_status": "Documented reach",
+      "summary": "Worldwide theatrical gross US$16,830,885.",
+      "source_url": "https://www.boxofficemojo.com/title/tt3469910/",
+      "evidence_on": "2026-12-15",
+      "methodology": "Source snapshot checked on evidence_on; counts across platforms are not comparable.",
+      "confidence": "High"
+    },
+    {
+      "title_id": "fp-the-white-ribbon-2009",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "94,826 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/the-white-ribbon/",
+      "evidence_on": "2026-12-15",
+      "methodology": "Source snapshot checked on evidence_on; counts across platforms are not comparable.",
+      "confidence": "High"
+    },
+    {
+      "title_id": "fp-the-piano-teacher-2001",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "446,694 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/the-piano-teacher/",
+      "evidence_on": "2026-12-15",
+      "methodology": "Source snapshot checked on evidence_on; counts across platforms are not comparable.",
+      "confidence": "High"
+    },
+    {
+      "title_id": "fp-resurrection-2025",
+      "signal_type": "reach",
+      "platform": "Festival de Cannes",
+      "evidence_status": "Documented reach",
+      "summary": "2025 Cannes Competition Special Prize (festival recognition proxy).",
+      "source_url": "https://www.festival-cannes.com/en/f/kuang-ye-shi-dai/",
+      "evidence_on": "2026-12-15",
+      "methodology": "Source snapshot checked on evidence_on; counts across platforms are not comparable.",
+      "confidence": "High"
+    }
+  ]
+}

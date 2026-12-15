@@ -8,6 +8,7 @@ test('catalog, metadata, reception, mobile layout and sign-out',async({page})=>{
  const errors=await boot(page);
  await expect(page.locator('#discoverTable')).toContainText('Fixture Film');
  await expect(page.locator('#discoverTable')).toContainText('4.0/5');
+ await expect(page.locator('#discoverTable .desktopTable .pill').first()).toHaveText('New');
  await page.locator('#discoverTable [data-open]:visible').first().click();
  await expect(page.locator('#detailContent')).toContainText('Fixture synopsis');
  await expect(page.locator('#detailContent')).toContainText('Fixture director');

@@ -1,0 +1,564 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-17:23:59",
+    "run_at": "2026-12-18 04:59:37.998678+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 3,
+      "updated": 0,
+      "inserted": 5,
+      "readback_verified": true,
+      "reach_rows_written": 5,
+      "review_rows_written": 20
+    },
+    "sources": [
+      "https://letterboxd.com/film/the-housemaid/",
+      "https://www.rottentomatoes.com/m/hanyo",
+      "https://www.justwatch.com/ca/movie/the-housemaid-1960",
+      "https://letterboxd.com/film/the-curse-2023/",
+      "https://www.rottentomatoes.com/tv/the_curse_2023/s01",
+      "https://www.justwatch.com/ca/tv-show/the-curse",
+      "https://letterboxd.com/film/the-innocents-2021/",
+      "https://www.rottentomatoes.com/m/the_innocents_2022",
+      "https://www.justwatch.com/ca/movie/the-innocents-2021",
+      "https://letterboxd.com/film/the-devils/",
+      "https://www.rottentomatoes.com/m/devils",
+      "https://www.justwatch.com/ca/movie/the-devils",
+      "https://letterboxd.com/film/the-changeling/",
+      "https://www.rottentomatoes.com/m/changeling",
+      "https://www.justwatch.com/ca/movie/the-changeling"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-the-housemaid-1960",
+      "title": "The Housemaid",
+      "original_title": "하녀 (Hanyeo)",
+      "release_year": 1960,
+      "country": "South Korea",
+      "language": "Korean",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 8.5,
+      "darkness_score": 9.2,
+      "editorial_fit": 89.0,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-18",
+      "catalog_data": {
+        "creator": "Kim Ki-young",
+        "cast": "Lee Eun-shim, Kim Jin-kyu, Ju Jeung-nyeo",
+        "genres": "Drama, Crime",
+        "runtime": "1h52m",
+        "hook": "A pianist hires a live-in maid after his wife collapses from overwork.",
+        "why": "Like Parasite, the stairs tell you who has power. Bringing a worker into a newly prosperous home makes the family’s dependence on her impossible to ignore.",
+        "warnings": "Domestic coercion, pregnancy loss, child harm",
+        "mood": "Claustrophobic domestic noir",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-housemaid/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/hanyo"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/the-housemaid-1960"
+          }
+        ],
+        "imdbId": "tt0150980",
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/hanyo",
+          "checked_on": "2026-12-18"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-18",
+          "source_url": "https://www.justwatch.com/ca/movie/the-housemaid-1960",
+          "summary": "Criterion Channel or Apple TV Store rental",
+          "status": "Canadian listing checked"
+        }
+      }
+    },
+    {
+      "id": "fp-the-curse-2023",
+      "title": "The Curse",
+      "original_title": "The Curse",
+      "release_year": 2023,
+      "country": "USA",
+      "language": "English",
+      "media_type": "TV Series",
+      "psych_score": 9,
+      "mindbend_score": 9.4,
+      "darkness_score": 8.6,
+      "editorial_fit": 90.0,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-18",
+      "catalog_data": {
+        "creator": "Nathan Fielder and Benny Safdie",
+        "cast": "Emma Stone, Nathan Fielder, Benny Safdie",
+        "genres": "Comedy, Drama",
+        "runtime": "10 episodes, 9h51m",
+        "hook": "Two newlyweds film a home-renovation show while an apparent curse strains their marriage.",
+        "why": "Like Burning, the series lets suspicion survive several perfectly ordinary explanations. Watch how the couple change their voices when their cameras start rolling.",
+        "warnings": "Humiliation, racism, sexual material",
+        "mood": "Slow, excruciating social satire",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-curse-2023/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/the_curse_2023/s01"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/tv-show/the-curse"
+          }
+        ],
+        "imdbId": "tt13623608",
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/tv/the_curse_2023/s01",
+          "checked_on": "2026-12-18"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-18",
+          "source_url": "https://www.justwatch.com/ca/tv-show/the-curse",
+          "summary": "MUBI or MUBI Amazon Channel",
+          "status": "Canadian listing checked"
+        }
+      }
+    },
+    {
+      "id": "fp-the-innocents-2021",
+      "title": "The Innocents",
+      "original_title": "De uskyldige",
+      "release_year": 2021,
+      "country": "Denmark, Finland, France, Norway, Sweden",
+      "language": "Norwegian",
+      "media_type": "Film",
+      "psych_score": 9.4,
+      "mindbend_score": 7.8,
+      "darkness_score": 9.2,
+      "editorial_fit": 88.0,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-18",
+      "catalog_data": {
+        "creator": "Eskil Vogt",
+        "cast": "Rakel Lenora Fløttum, Alva Brynsmo Ramstad, Sam Ashraf",
+        "genres": "Fantasy, Drama, Horror",
+        "runtime": "1h57m",
+        "hook": "Four children discover unusual abilities during an unsupervised summer.",
+        "why": "Like The Wailing, danger grows in the gap between what children experience and what adults can see. Playground rules acquire consequences nobody has agreed to.",
+        "warnings": "Child violence, animal cruelty",
+        "mood": "Quiet supernatural dread",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-innocents-2021/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/the_innocents_2022"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/the-innocents-2021"
+          }
+        ],
+        "imdbId": "tt4028464",
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/the_innocents_2022",
+          "checked_on": "2026-12-18"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-18",
+          "source_url": "https://www.justwatch.com/ca/movie/the-innocents-2021",
+          "summary": "Télé-Québec or Apple TV Store rental",
+          "status": "Canadian listing checked"
+        }
+      }
+    },
+    {
+      "id": "fp-the-devils-1971",
+      "title": "The Devils",
+      "original_title": "The Devils",
+      "release_year": 1971,
+      "country": "UK",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9.4,
+      "mindbend_score": 7.0,
+      "darkness_score": 9.5,
+      "editorial_fit": 86.33,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-18",
+      "catalog_data": {
+        "creator": "Ken Russell",
+        "cast": "Vanessa Redgrave, Oliver Reed, Dudley Sutton",
+        "genres": "Drama, History, Horror",
+        "runtime": "1h52m",
+        "hook": "A priest becomes the target of accusations of witchcraft in seventeenth-century France.",
+        "why": "For the institutional cruelty in Oldboy: an accusation becomes useful to so many people that its truth hardly matters. The spectacle is deliberately exhausting.",
+        "warnings": "Sexual violence, religious abuse, torture",
+        "mood": "Frenzied historical horror",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-devils/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/devils"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/the-devils"
+          }
+        ],
+        "imdbId": "tt0066993",
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/devils",
+          "checked_on": "2026-12-18"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-18",
+          "source_url": "https://www.justwatch.com/ca/movie/the-devils",
+          "summary": "Apple TV Store, Amazon Video, Plex or CosmoGo rental; cut unverified",
+          "status": "Canadian listing checked"
+        }
+      }
+    },
+    {
+      "id": "fp-the-changeling-1980",
+      "title": "The Changeling",
+      "original_title": "The Changeling",
+      "release_year": 1980,
+      "country": "Canada",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 8.1,
+      "mindbend_score": 8.2,
+      "darkness_score": 7.7,
+      "editorial_fit": 80.0,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-18",
+      "catalog_data": {
+        "creator": "Peter Medak",
+        "cast": "George C. Scott, Trish Van Devere, Melvyn Douglas",
+        "genres": "Horror",
+        "runtime": "1h47m",
+        "hook": "A grieving composer moves into a mansion with an unsettled history.",
+        "why": "An alternative for a Wailing night: a bereaved composer listens to an empty house until its sounds become clues. Grief gives the investigation its urgency.",
+        "warnings": "Bereavement, child death",
+        "mood": "Measured ghost mystery",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-changeling/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/changeling"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/the-changeling"
+          }
+        ],
+        "imdbId": "tt0080516",
+        "dimension_assessment": {
+          "method": "Editorial interpretation of published criticism",
+          "source_url": "https://www.rottentomatoes.com/m/changeling",
+          "checked_on": "2026-12-18"
+        },
+        "availability_evidence": {
+          "region": "CA",
+          "checked_on": "2026-12-18",
+          "source_url": "https://www.justwatch.com/ca/movie/the-changeling",
+          "summary": "Tubi or Plex with ads; Apple TV Store rental",
+          "status": "Canadian listing checked"
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-the-housemaid-1960",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.75/5",
+      "review_count": "28623",
+      "source_url": "https://letterboxd.com/film/the-housemaid/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-housemaid-1960",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "100%",
+      "review_count": "5",
+      "source_url": "https://www.rottentomatoes.com/m/hanyo",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-housemaid-1960",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "78%",
+      "review_count": "250+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/hanyo",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-housemaid-1960",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.2/10",
+      "review_count": "6.9k",
+      "source_url": "https://www.justwatch.com/ca/movie/the-housemaid-1960",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-curse-2023",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.23/5",
+      "review_count": "64945",
+      "source_url": "https://letterboxd.com/film/the-curse-2023/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-curse-2023",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "93%",
+      "review_count": "75",
+      "source_url": "https://www.rottentomatoes.com/tv/the_curse_2023/s01",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-curse-2023",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "45%",
+      "review_count": "500+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/tv/the_curse_2023/s01",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-curse-2023",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.1/10",
+      "review_count": "19k",
+      "source_url": "https://www.justwatch.com/ca/tv-show/the-curse",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-innocents-2021",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.58/5",
+      "review_count": "81837",
+      "source_url": "https://letterboxd.com/film/the-innocents-2021/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-innocents-2021",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "97%",
+      "review_count": "121",
+      "source_url": "https://www.rottentomatoes.com/m/the_innocents_2022",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-innocents-2021",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "72%",
+      "review_count": "500+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/the_innocents_2022",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-innocents-2021",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.0/10",
+      "review_count": "31k",
+      "source_url": "https://www.justwatch.com/ca/movie/the-innocents-2021",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-devils-1971",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.28/5",
+      "review_count": "245683",
+      "source_url": "https://letterboxd.com/film/the-devils/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-devils-1971",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "55%",
+      "review_count": "101",
+      "source_url": "https://www.rottentomatoes.com/m/devils",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-devils-1971",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "87%",
+      "review_count": "2,500+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/devils",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-devils-1971",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.8/10",
+      "review_count": "28k",
+      "source_url": "https://www.justwatch.com/ca/movie/the-devils",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-changeling-1980",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.58/5",
+      "review_count": "73520",
+      "source_url": "https://letterboxd.com/film/the-changeling/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-changeling-1980",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "85%",
+      "review_count": "26",
+      "source_url": "https://www.rottentomatoes.com/m/changeling",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-changeling-1980",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "79%",
+      "review_count": "10,000+ Ratings",
+      "source_url": "https://www.rottentomatoes.com/m/changeling",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title_id": "fp-the-changeling-1980",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.1/10",
+      "review_count": "46k",
+      "source_url": "https://www.justwatch.com/ca/movie/the-changeling",
+      "source_method": "JustWatch mirror",
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-the-housemaid-1960",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "28,623 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/the-housemaid/",
+      "evidence_on": "2026-12-18",
+      "confidence": "High",
+      "methodology": "Platform participation snapshot"
+    },
+    {
+      "title_id": "fp-the-curse-2023",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "64,945 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/the-curse-2023/",
+      "evidence_on": "2026-12-18",
+      "confidence": "High",
+      "methodology": "Platform participation snapshot"
+    },
+    {
+      "title_id": "fp-the-innocents-2021",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "81,837 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/the-innocents-2021/",
+      "evidence_on": "2026-12-18",
+      "confidence": "High",
+      "methodology": "Platform participation snapshot"
+    },
+    {
+      "title_id": "fp-the-devils-1971",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "245,683 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/the-devils/",
+      "evidence_on": "2026-12-18",
+      "confidence": "High",
+      "methodology": "Platform participation snapshot"
+    },
+    {
+      "title_id": "fp-the-changeling-1980",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "73,520 Letterboxd ratings.",
+      "source_url": "https://letterboxd.com/film/the-changeling/",
+      "evidence_on": "2026-12-18",
+      "confidence": "High",
+      "methodology": "Platform participation snapshot"
+    }
+  ]
+}

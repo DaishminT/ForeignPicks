@@ -103,3 +103,7 @@ Supabase read-back confirmed five new titles, 18 reception measures, five reach 
 The ledger for 23:59 was independently selected at 05:03:22 UTC on December 15. Independent row comparisons matched six titles, 29 reception measures and six reach records. The 91 catalog entries include 67 discoveries, 20 original picks and four imports. Two unrelated Rotten Tomatoes productions named Penance were excluded.
 
 Commit 9c5c56a435b867416178875c706fa2025cbdd51f preserves the New label in Discoveries and uses an action label in intensity rankings for titles with unknown viewing status. The dated export contains the public evidence. Local tests passed on the changed checkout (16 Node, 14 Chromium desktop/mobile fixtures including the New label). Eight production assets and seven anonymous boundaries passed on the pre-change deployment. Signed-in refresh and independent account acceptance still require observation with actual sessions.
+
+## December 18 Toronto nightly occurrence
+
+Evidence commit 2e1554b8e8b528cb5cee0c5e5b7ad32d485ed305. Five titles, 15 reception measures and five reach signals independently matched. Ledger time 2026-12-19 04:55:58.968717+00. The Cloud executor failed provisioning. Real authenticated refresh and two-account acceptance remain open. Historical source snapshots were used with explicit provenance.

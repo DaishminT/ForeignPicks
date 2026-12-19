@@ -1,0 +1,437 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-18:23:59",
+    "run_at": "2026-12-19 04:55:58.968717+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 1,
+      "updated": 0,
+      "inserted": 5,
+      "readback_verified": true,
+      "reach_rows_written": 5,
+      "review_rows_written": 15
+    },
+    "sources": [
+      "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2002.csv",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/Incendies-2011-04-22-Denis%20Villeneuve.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1974/Chinatown-1974-06-20-Roman%20Polanski.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2006/The%20Lives%20of%20Others-2006-12-01-Florian%20Henckel%20von%20Donnersmarck.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1951/Rashomon-1951-12-26-Akira%20Kurosawa.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2004/Infernal%20Affairs-2004-09-24-Alan%20Mak.json"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-incendies-2010",
+      "title": "Incendies",
+      "original_title": "Incendies",
+      "release_year": 2010,
+      "country": "Canada, France",
+      "language": "French, Arabic",
+      "media_type": "Film",
+      "psych_score": 9.6,
+      "mindbend_score": 9.5,
+      "darkness_score": 9.7,
+      "editorial_fit": 96,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-19",
+      "catalog_data": {
+        "creator": "Denis Villeneuve",
+        "cast": "Lubna Azabal",
+        "runtime": "131 min",
+        "genres": "Drama, Mystery, War",
+        "hook": "Two letters in their mother’s will send twins looking for relatives they never knew.",
+        "why": "Like Oldboy, the investigation makes knowing the answer feel more dangerous than living with the question.",
+        "warnings": "War atrocities, sexual violence, child endangerment",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived criticism",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/Incendies-2011-04-22-Denis%20Villeneuve.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/Incendies-2011-04-22-Denis%20Villeneuve.json",
+          "checked_on": "2026-12-19",
+          "method": "Editorial interpretation of published criticism"
+        }
+      }
+    },
+    {
+      "id": "fp-chinatown-1974",
+      "title": "Chinatown",
+      "original_title": "Chinatown",
+      "release_year": 1974,
+      "country": "USA",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 8.8,
+      "mindbend_score": 9,
+      "darkness_score": 9.8,
+      "editorial_fit": 92,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-19",
+      "catalog_data": {
+        "creator": "Roman Polanski",
+        "cast": "Jack Nicholson",
+        "runtime": "130 min",
+        "genres": "Drama, Mystery, Thriller",
+        "hook": "A private eye investigating an apparent affair stumbles into a dispute over water in Los Angeles.",
+        "why": "Like Memories of Murder, solving a crime and having the power to do anything about it are painfully different prospects.",
+        "warnings": "Sexual abuse, violence, coercion",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived criticism",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1974/Chinatown-1974-06-20-Roman%20Polanski.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1974/Chinatown-1974-06-20-Roman%20Polanski.json",
+          "checked_on": "2026-12-19",
+          "method": "Editorial interpretation of published criticism"
+        }
+      }
+    },
+    {
+      "id": "fp-the-lives-of-others-2006",
+      "title": "The Lives of Others",
+      "original_title": "Das Leben der Anderen",
+      "release_year": 2006,
+      "country": "Germany",
+      "language": "German",
+      "media_type": "Film",
+      "psych_score": 8.6,
+      "mindbend_score": 7.8,
+      "darkness_score": 8.8,
+      "editorial_fit": 84,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-19",
+      "catalog_data": {
+        "creator": "Florian Henckel von Donnersmarck",
+        "cast": "Ulrich Mühe",
+        "runtime": "137 min",
+        "genres": "Drama, Mystery, Thriller",
+        "hook": "A Stasi officer listening to an artist and his partner becomes absorbed in their lives.",
+        "why": "For Burning: the watcher thinks listening grants him knowledge. The suspense comes from what he chooses to put in his reports.",
+        "warnings": "State coercion, surveillance, suicide",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived criticism",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2006/The%20Lives%20of%20Others-2006-12-01-Florian%20Henckel%20von%20Donnersmarck.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2006/The%20Lives%20of%20Others-2006-12-01-Florian%20Henckel%20von%20Donnersmarck.json",
+          "checked_on": "2026-12-19",
+          "method": "Editorial interpretation of published criticism"
+        }
+      }
+    },
+    {
+      "id": "fp-rashomon-1950",
+      "title": "Rashomon",
+      "original_title": "羅生門",
+      "release_year": 1950,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 8.5,
+      "mindbend_score": 9.9,
+      "darkness_score": 8.6,
+      "editorial_fit": 90,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-19",
+      "catalog_data": {
+        "creator": "Akira Kurosawa",
+        "cast": "Toshirô Mifune",
+        "runtime": "88 min",
+        "genres": "Crime, Drama, Mystery",
+        "hook": "Witnesses recount a violent encounter in a grove, each giving the same events a different shape.",
+        "why": "Like The Handmaiden, each telling changes the moral meaning of an image you thought you understood.",
+        "warnings": "Sexual assault, homicide",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived criticism",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1951/Rashomon-1951-12-26-Akira%20Kurosawa.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1951/Rashomon-1951-12-26-Akira%20Kurosawa.json",
+          "checked_on": "2026-12-19",
+          "method": "Editorial interpretation of published criticism"
+        }
+      }
+    },
+    {
+      "id": "fp-infernal-affairs-2002",
+      "title": "Infernal Affairs",
+      "original_title": "無間道",
+      "release_year": 2002,
+      "country": "Hong Kong",
+      "language": "Cantonese",
+      "media_type": "Film",
+      "psych_score": 8.7,
+      "mindbend_score": 9.1,
+      "darkness_score": 8.8,
+      "editorial_fit": 88.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-19",
+      "catalog_data": {
+        "creator": "Andrew Lau and Alan Mak",
+        "cast": "Tony Leung Chiu-wai, Andy Lau",
+        "runtime": "101 min",
+        "genres": "Action, Crime, Drama",
+        "hook": "A gang mole inside the police and a policeman inside the gang are ordered to identify each other.",
+        "why": "For New World and The Handmaiden: a routine phone call becomes a test of which identity a man can afford to inhabit.",
+        "warnings": "Gun violence, organized crime",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived criticism",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2004/Infernal%20Affairs-2004-09-24-Alan%20Mak.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2004/Infernal%20Affairs-2004-09-24-Alan%20Mak.json",
+          "checked_on": "2026-12-19",
+          "method": "Editorial interpretation of published criticism"
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-incendies-2010",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.39/5",
+      "review_count": "169848",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-incendies-2010",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.3/10",
+      "review_count": "150023",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-incendies-2010",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "80/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-chinatown-1974",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.29/5",
+      "review_count": "268104",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-chinatown-1974",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.1/10",
+      "review_count": "294230",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-chinatown-1974",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "92/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-lives-of-others-2006",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.27/5",
+      "review_count": "109182",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-lives-of-others-2006",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.4/10",
+      "review_count": "358685",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-lives-of-others-2006",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "89/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-rashomon-1950",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.23/5",
+      "review_count": "161255",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-rashomon-1950",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.2/10",
+      "review_count": "152572",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-rashomon-1950",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "98/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-infernal-affairs-2002",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.0/10",
+      "review_count": "117857",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-infernal-affairs-2002",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "75/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-infernal-affairs-2002",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.805/10",
+      "review_count": "1927",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_2002.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-19",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-incendies-2010",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "150023 votes in the archived IMDb snapshot.",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "evidence_on": "2026-12-19",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-chinatown-1974",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "294230 votes in the archived IMDb snapshot.",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "evidence_on": "2026-12-19",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-lives-of-others-2006",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "358685 votes in the archived IMDb snapshot.",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "evidence_on": "2026-12-19",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-rashomon-1950",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "152572 votes in the archived IMDb snapshot.",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "evidence_on": "2026-12-19",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-infernal-affairs-2002",
+      "signal_type": "reach",
+      "platform": "IMDb",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "117857 votes in the archived IMDb snapshot.",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "evidence_on": "2026-12-19",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    }
+  ]
+}

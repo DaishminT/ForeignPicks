@@ -1,0 +1,520 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-19:23:59",
+    "run_at": "2026-12-20 05:00:23.504664+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 2,
+      "updated": 0,
+      "inserted": 6,
+      "readback_verified": true,
+      "reach_rows_written": 6,
+      "review_rows_written": 18
+    },
+    "sources": [
+      "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "https://github.com/LestatDamned/FastAPI-Movie/blob/fd64e02d6cd365b70b78b312a5e6073c8be3e559/parser/result_movie.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1967/Persona-1967-03-06-Ingmar%20Bergman.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1985/Ran-1985-12-20-Akira%20Kurosawa.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1958/Vertigo-1958-05-28-Alfred%20Hitchcock.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1944/Double%20Indemnity-1944-07-06-Billy%20Wilder.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/The%20Wages%20of%20Fear-2011-12-09-Henri-Georges%20Clouzot.json",
+      "https://github.com/frsswq/deskreview-react/blob/5a9284ef69327a8e19a2cd89afabd3b7c5f5c29b/src/contents/monster-and-human.md"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-persona-1966",
+      "title": "Persona",
+      "original_title": "Persona",
+      "release_year": 1966,
+      "country": "Sweden",
+      "language": "Swedish",
+      "media_type": "Film",
+      "psych_score": 9.4,
+      "mindbend_score": 9.9,
+      "darkness_score": 8.8,
+      "editorial_fit": 93.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-20",
+      "catalog_data": {
+        "creator": "Ingmar Bergman",
+        "cast": "Bibi Andersson, Liv Ullmann, Margaretha Krook",
+        "runtime": "85 min",
+        "genres": "Drama, Thriller",
+        "hook": "A nurse tends an actress who has stopped speaking.",
+        "why": "For Burning: the silence invites you to supply motives, then makes you question whose voice you have been hearing.",
+        "warnings": "Psychological distress, disturbing imagery",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived reception and synopsis",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1967/Persona-1967-03-06-Ingmar%20Bergman.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1967/Persona-1967-03-06-Ingmar%20Bergman.json",
+          "checked_on": "2026-12-20",
+          "method": "Editorial assessment from archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-ran-1985",
+      "title": "Ran",
+      "original_title": "乱",
+      "release_year": 1985,
+      "country": "Japan, France",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 9.2,
+      "mindbend_score": 7.7,
+      "darkness_score": 9.8,
+      "editorial_fit": 89,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-20",
+      "catalog_data": {
+        "creator": "Akira Kurosawa",
+        "cast": "Tatsuya Nakadai, Akira Terao, Jinpachi Nezu",
+        "runtime": "162 min",
+        "genres": "Action, Drama, War",
+        "hook": "An aging warlord divides his realm among his sons.",
+        "why": "For Oldboy: old injuries become new obligations. Even the vast battles feel like consequences of intimate decisions.",
+        "warnings": "War violence, suicide",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived reception and synopsis",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1985/Ran-1985-12-20-Akira%20Kurosawa.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1985/Ran-1985-12-20-Akira%20Kurosawa.json",
+          "checked_on": "2026-12-20",
+          "method": "Editorial assessment from archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-vertigo-1958",
+      "title": "Vertigo",
+      "original_title": "Vertigo",
+      "release_year": 1958,
+      "country": "United States",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9.2,
+      "mindbend_score": 9.4,
+      "darkness_score": 8.9,
+      "editorial_fit": 91.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-20",
+      "catalog_data": {
+        "creator": "Alfred Hitchcock",
+        "cast": "James Stewart, Kim Novak, Barbara Bel Geddes",
+        "runtime": "128 min",
+        "genres": "Mystery, Romance, Thriller",
+        "hook": "A former detective follows a woman through San Francisco and becomes obsessed.",
+        "why": "For The Handmaiden: look at who controls clothing, entrances and the line of sight. Desire gradually looks like direction.",
+        "warnings": "Coercive control, death, suicide themes",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived reception and synopsis",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1958/Vertigo-1958-05-28-Alfred%20Hitchcock.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1958/Vertigo-1958-05-28-Alfred%20Hitchcock.json",
+          "checked_on": "2026-12-20",
+          "method": "Editorial assessment from archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-double-indemnity-1944",
+      "title": "Double Indemnity",
+      "original_title": "Double Indemnity",
+      "release_year": 1944,
+      "country": "United States",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 8.3,
+      "mindbend_score": 8.1,
+      "darkness_score": 9,
+      "editorial_fit": 84.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-20",
+      "catalog_data": {
+        "creator": "Billy Wilder",
+        "cast": "Fred MacMurray, Barbara Stanwyck, Edward G. Robinson",
+        "runtime": "107 min",
+        "genres": "Crime, Drama, Film-Noir",
+        "hook": "An insurance salesman agrees to a murder scheme whose paperwork must withstand scrutiny.",
+        "why": "For Parasite: small professional competencies become the instruments of a crime. Suspense comes from watching close colleagues read one another.",
+        "warnings": "Murder, intimate manipulation",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived reception and synopsis",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1944/Double%20Indemnity-1944-07-06-Billy%20Wilder.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1944/Double%20Indemnity-1944-07-06-Billy%20Wilder.json",
+          "checked_on": "2026-12-20",
+          "method": "Editorial assessment from archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-the-wages-of-fear-1953",
+      "title": "The Wages of Fear",
+      "original_title": "Le salaire de la peur",
+      "release_year": 1953,
+      "country": "France, Italy",
+      "language": "French and multilingual",
+      "media_type": "Film",
+      "psych_score": 8.8,
+      "mindbend_score": 6.5,
+      "darkness_score": 9.2,
+      "editorial_fit": 81.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-20",
+      "catalog_data": {
+        "creator": "Henri-Georges Clouzot",
+        "cast": "Yves Montand, Charles Vanel, Peter van Eyck",
+        "runtime": "131 min",
+        "genres": "Adventure, Drama, Thriller",
+        "hook": "Four stranded men accept a job driving volatile cargo over bad roads.",
+        "why": "For Train to Busan: a physical obstacle makes every decision to help someone else carry a cost. The opening spends time showing why anyone would take the work.",
+        "warnings": "Fatal accidents, exploitation",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived reception and synopsis",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/The%20Wages%20of%20Fear-2011-12-09-Henri-Georges%20Clouzot.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/2011/The%20Wages%20of%20Fear-2011-12-09-Henri-Georges%20Clouzot.json",
+          "checked_on": "2026-12-20",
+          "method": "Editorial assessment from archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-monster-2023",
+      "title": "Monster",
+      "original_title": "怪物 (Kaibutsu)",
+      "release_year": 2023,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "psych_score": 8.7,
+      "mindbend_score": 9.3,
+      "darkness_score": 8.3,
+      "editorial_fit": 87.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-20",
+      "catalog_data": {
+        "creator": "Hirokazu Kore-eda",
+        "cast": "Sakura Ando, Soya Kurokawa, Hinata Hiiragi",
+        "runtime": "125 min",
+        "genres": "Drama, mystery",
+        "hook": "A mother asks a school to explain a change in her son’s behavior.",
+        "why": "For The Handmaiden: each shift in viewpoint changes the meaning of an earlier gesture. Its tenderness makes the adults’ mistakes hurt.",
+        "warnings": "Bullying, child distress, homophobia",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Critical commentary",
+            "url": "https://github.com/frsswq/deskreview-react/blob/5a9284ef69327a8e19a2cd89afabd3b7c5f5c29b/src/contents/monster-and-human.md"
+          }
+        ],
+        "dimension_assessment": {
+          "method": "Editorial assessment from archived commentary",
+          "checked_on": "2026-12-20",
+          "source_url": "https://github.com/frsswq/deskreview-react/blob/5a9284ef69327a8e19a2cd89afabd3b7c5f5c29b/src/contents/monster-and-human.md"
+        },
+        "imdbId": "tt23736044"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-persona-1966",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.42/5",
+      "review_count": "226769",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-persona-1966",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.1/10",
+      "review_count": "103191",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-persona-1966",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "86/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-ran-1985",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.5/5",
+      "review_count": "114644",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-ran-1985",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.2/10",
+      "review_count": "112505",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-ran-1985",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "96/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-vertigo-1958",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.24/5",
+      "review_count": "415374",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-vertigo-1958",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.3/10",
+      "review_count": "364368",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-vertigo-1958",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "100/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-double-indemnity-1944",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.26/5",
+      "review_count": "122941",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-double-indemnity-1944",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.3/10",
+      "review_count": "143525",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-double-indemnity-1944",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "95/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-wages-of-fear-1953",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.31/5",
+      "review_count": "34811",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-wages-of-fear-1953",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.1/10",
+      "review_count": "54588",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-the-wages-of-fear-1953",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "85/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-monster-2023",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.29/5",
+      "review_count": "101690",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-monster-2023",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "7.8/10",
+      "review_count": "28746",
+      "source_url": "https://github.com/LestatDamned/FastAPI-Movie/blob/fd64e02d6cd365b70b78b312a5e6073c8be3e559/parser/result_movie.json",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    },
+    {
+      "title_id": "fp-monster-2023",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "80/100",
+      "review_count": null,
+      "source_url": "https://github.com/LestatDamned/FastAPI-Movie/blob/fd64e02d6cd365b70b78b312a5e6073c8be3e559/parser/result_movie.json",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-20",
+      "source_notes": "Historical snapshot; original capture date unverified."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-persona-1966",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "226769 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-20",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-ran-1985",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "114644 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-20",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-vertigo-1958",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "415374 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-20",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-double-indemnity-1944",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "122941 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-20",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-wages-of-fear-1953",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "34811 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-20",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-monster-2023",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "101690 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-20",
+      "methodology": "Self-selected voter count. Date is archive retrieval.",
+      "confidence": "Medium"
+    }
+  ]
+}

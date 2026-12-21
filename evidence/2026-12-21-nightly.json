@@ -1,0 +1,455 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-20:23:59",
+    "run_at": "2026-12-21 04:57:56.199736+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 1,
+      "updated": 0,
+      "inserted": 5,
+      "readback_verified": true,
+      "reach_rows_written": 5,
+      "review_rows_written": 15,
+      "social_rows_written": 1
+    },
+    "sources": [
+      "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1967.csv",
+      "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1950.csv",
+      "https://github.com/plinkiac/reView/blob/2da8a10b7dc1fc3ff802790799fd26b522d1eafa/2018-07-13%20-%20John%20Carpenter's%20The%20Thing.txt",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1955/The%20Night%20of%20the%20Hunter-1955-07-27-Charles%20Laughton.json",
+      "https://github.com/MCamner/mcamner-journal/blob/5233911274990f9b608f90483c7b8d09e250efda/docs/posts/le-samourai.html",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1949/The%20Third%20Man-1949-09-03-Carol%20Reed.json",
+      "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/RottenTomatoes/rt_movie_jsons/1950/Sunset%20Blvd.-1950-08-10-Billy%20Wilder.json"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-the-thing-1982",
+      "title": "The Thing",
+      "original_title": "The Thing",
+      "release_year": 1982,
+      "country": "USA",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9.4,
+      "mindbend_score": 9.2,
+      "darkness_score": 9.5,
+      "editorial_fit": 93.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-21",
+      "catalog_data": {
+        "creator": "John Carpenter",
+        "cast": "Kurt Russell, Keith David, Wilford Brimley",
+        "runtime": "109 min",
+        "genres": "Horror, Mystery, Sci-Fi",
+        "hook": "An Antarctic research team encounters an organism capable of imitating its victims.",
+        "why": "For The Wailing: seeing something happen rarely settles whom to trust. The pauses between transformations carry as much dread as the effects.",
+        "warnings": "Graphic body horror, animal harm",
+        "mood": "Claustrophobic siege horror",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived commentary",
+            "url": "https://github.com/plinkiac/reView/blob/2da8a10b7dc1fc3ff802790799fd26b522d1eafa/2018-07-13%20-%20John%20Carpenter's%20The%20Thing.txt"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/plinkiac/reView/blob/2da8a10b7dc1fc3ff802790799fd26b522d1eafa/2018-07-13%20-%20John%20Carpenter's%20The%20Thing.txt",
+          "checked_on": "2026-12-21",
+          "method": "Editorial interpretation of archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-the-night-of-the-hunter-1955",
+      "title": "The Night of the Hunter",
+      "original_title": "The Night of the Hunter",
+      "release_year": 1955,
+      "country": "USA",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9.2,
+      "mindbend_score": 7.8,
+      "darkness_score": 9.3,
+      "editorial_fit": 87.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-21",
+      "catalog_data": {
+        "creator": "Charles Laughton",
+        "cast": "Billy Chapin, Robert Mitchum, Sally Jane Bruce",
+        "runtime": "92 min",
+        "genres": "Crime, Drama, Film-Noir",
+        "hook": "Two children recognize a threat in the preacher who courts their mother.",
+        "why": "For The Wailing: the children understand the danger while adults find the same man reassuring. His singing makes a distant figure feel alarmingly close.",
+        "warnings": "Child endangerment, domestic violence",
+        "mood": "Dreamlike gothic noir",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived commentary",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1955/The%20Night%20of%20the%20Hunter-1955-07-27-Charles%20Laughton.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1955/The%20Night%20of%20the%20Hunter-1955-07-27-Charles%20Laughton.json",
+          "checked_on": "2026-12-21",
+          "method": "Editorial interpretation of archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-le-samourai-1967",
+      "title": "Le Samouraï",
+      "original_title": "Le Samouraï",
+      "release_year": 1967,
+      "country": "France, Italy",
+      "language": "French",
+      "media_type": "Film",
+      "psych_score": 8.1,
+      "mindbend_score": 8.2,
+      "darkness_score": 8.8,
+      "editorial_fit": 83.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-21",
+      "catalog_data": {
+        "creator": "Jean-Pierre Melville",
+        "cast": "Alain Delon, François Périer, Nathalie Delon",
+        "runtime": "105 min",
+        "genres": "Crime, Drama, Mystery",
+        "hook": "A hired killer constructs an alibi after witnesses see him at work.",
+        "why": "For Burning: small changes in routine carry unusual weight. Watch what Alain Delon checks when he enters a room.",
+        "warnings": "Gun violence, murder",
+        "mood": "Spare, deliberate crime thriller",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived commentary",
+            "url": "https://github.com/MCamner/mcamner-journal/blob/5233911274990f9b608f90483c7b8d09e250efda/docs/posts/le-samourai.html"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/MCamner/mcamner-journal/blob/5233911274990f9b608f90483c7b8d09e250efda/docs/posts/le-samourai.html",
+          "checked_on": "2026-12-21",
+          "method": "Editorial interpretation of archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-the-third-man-1949",
+      "title": "The Third Man",
+      "original_title": "The Third Man",
+      "release_year": 1949,
+      "country": "United Kingdom",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 8.4,
+      "mindbend_score": 9,
+      "darkness_score": 8.8,
+      "editorial_fit": 87.33,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-21",
+      "catalog_data": {
+        "creator": "Carol Reed",
+        "cast": "Joseph Cotten, Alida Valli, Orson Welles",
+        "runtime": "104 min",
+        "genres": "Film-Noir, Mystery, Thriller",
+        "hook": "A visiting novelist investigates a friend’s death in occupied Vienna.",
+        "why": "For Memories of Murder: every witness seems to know a slightly different city. Following the evidence puts a cherished friendship at risk.",
+        "warnings": "Civilian suffering, violence",
+        "mood": "Wry, increasingly bleak mystery",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived commentary",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1949/The%20Third%20Man-1949-09-03-Carol%20Reed.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/Metacritic/metacritic_movies_json/1949/The%20Third%20Man-1949-09-03-Carol%20Reed.json",
+          "checked_on": "2026-12-21",
+          "method": "Editorial interpretation of archived sources"
+        }
+      }
+    },
+    {
+      "id": "fp-sunset-boulevard-1950",
+      "title": "Sunset Boulevard",
+      "original_title": "Sunset Boulevard",
+      "release_year": 1950,
+      "country": "USA",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9.2,
+      "mindbend_score": 8.2,
+      "darkness_score": 9.2,
+      "editorial_fit": 88.67,
+      "legacy_status": "New",
+      "provenance": "Discovery",
+      "verified_on": "2026-12-21",
+      "catalog_data": {
+        "creator": "Billy Wilder",
+        "cast": "William Holden, Gloria Swanson, Erich von Stroheim",
+        "runtime": "110 min",
+        "genres": "Drama, Film-Noir",
+        "hook": "A struggling screenwriter agrees to help a former silent star stage a comeback.",
+        "why": "For Parasite: watch how quickly paid work turns into dependence. Each person has a reason to let the other keep believing a fiction.",
+        "warnings": "Coercion, suicide attempt, homicide",
+        "mood": "Sardonic psychological noir",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Archived commentary",
+            "url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/RottenTomatoes/rt_movie_jsons/1950/Sunset%20Blvd.-1950-08-10-Billy%20Wilder.json"
+          }
+        ],
+        "dimension_assessment": {
+          "source_url": "https://github.com/Shreneken/movie-data-getter/blob/2401723658cc42523c331cbc6d4c14691aadad38/RottenTomatoes/rt_movie_jsons/1950/Sunset%20Blvd.-1950-08-10-Billy%20Wilder.json",
+          "checked_on": "2026-12-21",
+          "method": "Editorial interpretation of archived sources"
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "title_id": "fp-the-thing-1982",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.35/5",
+      "review_count": "588007",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-thing-1982",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.1/10",
+      "review_count": "371271",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-thing-1982",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "57/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-night-of-the-hunter-1955",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.27/5",
+      "review_count": "114501",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-night-of-the-hunter-1955",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.0/10",
+      "review_count": "81980",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-night-of-the-hunter-1955",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "99/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-le-samourai-1967",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.25/5",
+      "review_count": "96447",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-le-samourai-1967",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.1/10",
+      "review_count": "45434",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-le-samourai-1967",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "7.784/10",
+      "review_count": "1304",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1967.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-third-man-1949",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.27/5",
+      "review_count": "111015",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-third-man-1949",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.1/10",
+      "review_count": "158731",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-the-third-man-1949",
+      "platform": "Metacritic",
+      "metric": "critics",
+      "display_value": "97/100",
+      "review_count": null,
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-sunset-boulevard-1950",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.44/5",
+      "review_count": "190578",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-sunset-boulevard-1950",
+      "platform": "IMDb",
+      "metric": "overall",
+      "display_value": "8.4/10",
+      "review_count": "201632",
+      "source_url": "https://github.com/enRichMyData/crocodile/blob/1ae633280cf7bb60d3c5884338764eae1325e2ae/tables/imdb_top_1000.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    },
+    {
+      "title_id": "fp-sunset-boulevard-1950",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "8.273/10",
+      "review_count": "3025",
+      "source_url": "https://github.com/diasvanessa/desafios-InteligenciaComputacional/blob/b88d7e12f8cf1a741bffb8dd46b7b3a2debfdc94/dataset/tmdb_movies_1950.csv",
+      "source_method": "Archived mirror",
+      "checked_on": "2026-12-21",
+      "source_notes": "Historical snapshot. Capture date unverified."
+    }
+  ],
+  "signals": [
+    {
+      "title_id": "fp-the-thing-1982",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "588007 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-21",
+      "methodology": "Self-selected platform participation. Date indicates retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-night-of-the-hunter-1955",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "114501 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-21",
+      "methodology": "Self-selected platform participation. Date indicates retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-le-samourai-1967",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "96447 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-21",
+      "methodology": "Self-selected platform participation. Date indicates retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-third-man-1949",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "111015 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-21",
+      "methodology": "Self-selected platform participation. Date indicates retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-sunset-boulevard-1950",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "190578 archived Letterboxd ratings.",
+      "source_url": "https://github.com/L-Dot/Letterboxd-list-scraper/blob/f0d50ff7e28dd3b8945d14624a20bab5f8be33eb/example_output/csv/lb_top250.csv",
+      "evidence_on": "2026-12-21",
+      "methodology": "Self-selected platform participation. Date indicates retrieval.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-thing-1982",
+      "signal_type": "social",
+      "platform": "RedLetterMedia / X and Facebook",
+      "evidence_status": "Reported historical activity",
+      "summary": "The July 13, 2018 re:View episode archive links the publisher’s Twitter and Facebook announcements. Promotional activity; engagement and organic sentiment unavailable.",
+      "source_url": "https://github.com/plinkiac/reView/blob/2da8a10b7dc1fc3ff802790799fd26b522d1eafa/2018-07-13%20-%20John%20Carpenter's%20The%20Thing.txt",
+      "evidence_on": "2018-07-13",
+      "methodology": "Publisher-linked posts listed in archived episode metadata. No current trend measured.",
+      "confidence": "Medium"
+    }
+  ]
+}

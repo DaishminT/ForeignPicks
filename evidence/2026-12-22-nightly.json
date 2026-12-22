@@ -1,0 +1,673 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-21:23:59",
+    "run_at": "2026-12-22 05:03:41.29868+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 0,
+      "updated": 0,
+      "inserted": 6,
+      "readback_verified": true,
+      "review_rows_written": 24
+    },
+    "sources": [
+      "https://letterboxd.com/film/bargain-2022/",
+      "https://www.rottentomatoes.com/tv/bargain/s01",
+      "https://www.themoviedb.org/tv/158811",
+      "https://www.justwatch.com/ca/tv-show/bargain",
+      "https://letterboxd.com/film/a-hard-day/",
+      "https://www.rottentomatoes.com/m/a_hard_day",
+      "https://www.themoviedb.org/movie/269494",
+      "https://www.justwatch.com/ca/movie/a-hard-day",
+      "https://letterboxd.com/film/cemetery-of-splendor/",
+      "https://www.rottentomatoes.com/m/cemetery_of_splendor",
+      "https://www.themoviedb.org/movie/298721",
+      "https://www.festival-cannes.com/en/f/rak-ti-khon-kaen/",
+      "https://letterboxd.com/film/mad-detective/",
+      "https://www.rottentomatoes.com/m/mad_detective",
+      "https://www.themoviedb.org/movie/14016",
+      "https://letterboxd.com/film/the-tenant/",
+      "https://www.rottentomatoes.com/m/tenant",
+      "https://www.themoviedb.org/movie/11482",
+      "https://letterboxd.com/film/the-headless-woman/",
+      "https://www.rottentomatoes.com/m/headless_woman",
+      "https://www.themoviedb.org/movie/8898",
+      "https://www.justwatch.com/ca/movie/the-headless-woman"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-bargain-2022",
+      "title": "Bargain",
+      "original_title": "몸값",
+      "release_year": 2022,
+      "country": "South Korea",
+      "language": "Korean",
+      "media_type": "Miniseries",
+      "psych_score": 8.5,
+      "mindbend_score": 7.5,
+      "darkness_score": 9,
+      "editorial_fit": 83.33,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-22",
+      "catalog_data": {
+        "creator": "Jeon Woo-sung",
+        "cast": "Jeon Jong-seo, Jin Sun-kyu",
+        "runtime": "6 episodes, about 36 min each",
+        "genres": "Crime, disaster thriller",
+        "hook": "An organ auction in a motel comes apart when the building itself gives way.",
+        "mood": "Frantic, sourly comic",
+        "why": "Like Parasite, money decides who gets to treat another person as expendable. The reversals come fast, but the transaction at the centre stays brutally simple.",
+        "warnings": "Organ trafficking, sexual exploitation, bloody injury",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/bargain-2022/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/bargain/s01"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/tv/158811"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/tv-show/bargain"
+          }
+        ],
+        "availability": "Paramount+ subscription (JustWatch Canada listing); checked 2026-12-22",
+        "dimension_assessment": {
+          "method": "Editorial assessment from title-specific synopsis and criticism",
+          "source_url": "https://www.rottentomatoes.com/tv/bargain/s01",
+          "checked_on": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "fp-a-hard-day-2014",
+      "title": "A Hard Day",
+      "original_title": "끝까지 간다",
+      "release_year": 2014,
+      "country": "South Korea",
+      "language": "Korean",
+      "media_type": "Film",
+      "psych_score": 7.5,
+      "mindbend_score": 8.5,
+      "darkness_score": 7,
+      "editorial_fit": 76.67,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-22",
+      "catalog_data": {
+        "creator": "Kim Seong-hun",
+        "cast": "Lee Sun-kyun, Cho Jin-woong",
+        "runtime": "110–111 min",
+        "genres": "Crime, black comedy",
+        "hook": "A homicide detective tries to conceal a fatal collision on the day of his mother’s funeral.",
+        "mood": "Fast, tightly wound",
+        "why": "A wildcard for Memories of Murder fans who enjoy seeing police procedure from the wrong side of the desk. Ingenious escalating predicaments carry more weight here than lingering grief.",
+        "warnings": "Road death, corpse handling, police violence",
+        "confidence": "High",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/a-hard-day/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/a_hard_day"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/269494"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/a-hard-day"
+          }
+        ],
+        "availability": "Kino Film Collection subscription (JustWatch Canada listing); checked 2026-12-22",
+        "dimension_assessment": {
+          "method": "Editorial assessment from title-specific synopsis and criticism",
+          "source_url": "https://www.rottentomatoes.com/m/a_hard_day",
+          "checked_on": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "fp-cemetery-of-splendor-2015",
+      "title": "Cemetery of Splendor",
+      "original_title": "Rak ti Khon Kaen",
+      "release_year": 2015,
+      "country": "Thailand and international co-producers",
+      "language": "Thai",
+      "media_type": "Film",
+      "psych_score": 7.5,
+      "mindbend_score": 9,
+      "darkness_score": 7.5,
+      "editorial_fit": 80,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-22",
+      "catalog_data": {
+        "creator": "Apichatpong Weerasethakul",
+        "cast": "Jenjira Pongpas, Banlop Lomnoi",
+        "runtime": "122 min",
+        "genres": "Drama, supernatural mystery",
+        "hook": "A volunteer cares for a sleeping soldier in a makeshift ward.",
+        "mood": "Quiet, patient, dreamlike",
+        "why": "For Burning’s unresolved absences. Even the long stretches of bedside care begin to feel like evidence of a history the waking characters cannot reach.",
+        "warnings": "Illness, hospitalization, military themes",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/cemetery-of-splendor/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/cemetery_of_splendor"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/298721"
+          },
+          {
+            "label": "Festival de Cannes",
+            "url": "https://www.festival-cannes.com/en/f/rak-ti-khon-kaen/"
+          }
+        ],
+        "availability": "not checked",
+        "dimension_assessment": {
+          "method": "Editorial assessment from title-specific synopsis and criticism",
+          "source_url": "https://www.rottentomatoes.com/m/cemetery_of_splendor",
+          "checked_on": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "fp-mad-detective-2007",
+      "title": "Mad Detective",
+      "original_title": "神探",
+      "release_year": 2007,
+      "country": "Hong Kong, France",
+      "language": "Cantonese",
+      "media_type": "Film",
+      "psych_score": 8.5,
+      "mindbend_score": 9.5,
+      "darkness_score": 8,
+      "editorial_fit": 86.67,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-22",
+      "catalog_data": {
+        "creator": "Johnnie To, Wai Ka-fai",
+        "cast": "Lau Ching-wan, Andy On",
+        "runtime": "89–91 min",
+        "genres": "Crime, psychological mystery",
+        "hook": "A sidelined detective who sees people’s inner selves is called back to investigate a missing officer.",
+        "mood": "Brisk, disorienting",
+        "why": "The best Oldboy match for the pleasure of reinterpreting a scene. Every new version of a suspect makes the detective’s own judgement harder to trust.",
+        "warnings": "Gun violence, self-injury, disturbing imagery",
+        "confidence": "High",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/mad-detective/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/mad_detective"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/14016"
+          }
+        ],
+        "availability": "not checked",
+        "dimension_assessment": {
+          "method": "Editorial assessment from title-specific synopsis and criticism",
+          "source_url": "https://www.rottentomatoes.com/m/mad_detective",
+          "checked_on": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "fp-the-tenant-1976",
+      "title": "The Tenant",
+      "original_title": "Le Locataire",
+      "release_year": 1976,
+      "country": "France",
+      "language": "English",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 8.5,
+      "darkness_score": 9,
+      "editorial_fit": 88.33,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-22",
+      "catalog_data": {
+        "creator": "Roman Polanski",
+        "cast": "Roman Polanski, Isabelle Adjani",
+        "runtime": "125–126 min",
+        "genres": "Psychological horror",
+        "hook": "A Paris tenant moves into the apartment of a woman who attempted suicide and becomes preoccupied with how the neighbours see him.",
+        "mood": "Slow, claustrophobic",
+        "why": "For The Wailing’s collapsing sense of whom to believe. Apartment etiquette becomes frightening because a complaint through the wall can sound equally like persecution or an ordinary rebuke.",
+        "warnings": "Suicide, paranoia, harassment",
+        "confidence": "High",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-tenant/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/tenant"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/11482"
+          }
+        ],
+        "availability": "not checked",
+        "dimension_assessment": {
+          "method": "Editorial assessment from title-specific synopsis and criticism",
+          "source_url": "https://www.rottentomatoes.com/m/tenant",
+          "checked_on": "2026-12-22"
+        }
+      }
+    },
+    {
+      "id": "fp-the-headless-woman-2008",
+      "title": "The Headless Woman",
+      "original_title": "La mujer sin cabeza",
+      "release_year": 2008,
+      "country": "Argentina, France, Italy, Spain",
+      "language": "Spanish",
+      "media_type": "Film",
+      "psych_score": 9,
+      "mindbend_score": 9,
+      "darkness_score": 9,
+      "editorial_fit": 90,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-22",
+      "catalog_data": {
+        "creator": "Lucrecia Martel",
+        "cast": "María Onetto, Claudia Cantero",
+        "runtime": "87–89 min",
+        "genres": "Drama, psychological mystery",
+        "hook": "After a collision on an empty road, a woman cannot say with certainty what she hit.",
+        "mood": "Slow, muffled, morally corrosive",
+        "why": "The closest match to Burning. As other people smooth over the accident, being able to forget starts to look like a privilege. The mystery grows more troubling as the practical problems disappear.",
+        "warnings": "Road injury, possible death, psychological distress",
+        "confidence": "High",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-headless-woman/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/headless_woman"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/8898"
+          },
+          {
+            "label": "JustWatch Canada",
+            "url": "https://www.justwatch.com/ca/movie/the-headless-woman"
+          }
+        ],
+        "availability": "Apple TV Store rental or purchase (JustWatch Canada listing); checked 2026-12-22",
+        "dimension_assessment": {
+          "method": "Editorial assessment from title-specific synopsis and criticism",
+          "source_url": "https://www.rottentomatoes.com/m/headless_woman",
+          "checked_on": "2026-12-22"
+        }
+      }
+    }
+  ],
+  "review_scores": [
+    {
+      "title_id": "fp-bargain-2022",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.51/5",
+      "review_count": "2316",
+      "source_url": "https://letterboxd.com/film/bargain-2022/",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-bargain-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "100%",
+      "review_count": "13",
+      "source_url": "https://www.rottentomatoes.com/tv/bargain/s01",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-bargain-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "59%",
+      "review_count": "Fewer than 50",
+      "source_url": "https://www.rottentomatoes.com/tv/bargain/s01",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": "Popcornmeter; verified-ticket status unspecified."
+    },
+    {
+      "title_id": "fp-bargain-2022",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "70%",
+      "review_count": "87",
+      "source_url": "https://www.themoviedb.org/tv/158811",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-a-hard-day-2014",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.66/5",
+      "review_count": "23579",
+      "source_url": "https://letterboxd.com/film/a-hard-day/",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-a-hard-day-2014",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "82%",
+      "review_count": "33",
+      "source_url": "https://www.rottentomatoes.com/m/a_hard_day",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-a-hard-day-2014",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "77%",
+      "review_count": "500+",
+      "source_url": "https://www.rottentomatoes.com/m/a_hard_day",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": "Popcornmeter; verified-ticket status unspecified."
+    },
+    {
+      "title_id": "fp-a-hard-day-2014",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "71%",
+      "review_count": "548",
+      "source_url": "https://www.themoviedb.org/movie/269494",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-cemetery-of-splendor-2015",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.94/5",
+      "review_count": "22932",
+      "source_url": "https://letterboxd.com/film/cemetery-of-splendor/",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-cemetery-of-splendor-2015",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "96%",
+      "review_count": "84",
+      "source_url": "https://www.rottentomatoes.com/m/cemetery_of_splendor",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-cemetery-of-splendor-2015",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "59%",
+      "review_count": "1,000+",
+      "source_url": "https://www.rottentomatoes.com/m/cemetery_of_splendor",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": "Popcornmeter; verified-ticket status unspecified."
+    },
+    {
+      "title_id": "fp-cemetery-of-splendor-2015",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "60%",
+      "review_count": "188",
+      "source_url": "https://www.themoviedb.org/movie/298721",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-mad-detective-2007",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.70/5",
+      "review_count": "8888",
+      "source_url": "https://letterboxd.com/film/mad-detective/",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-mad-detective-2007",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "80%",
+      "review_count": "20",
+      "source_url": "https://www.rottentomatoes.com/m/mad_detective",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-mad-detective-2007",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "85%",
+      "review_count": "2,500+",
+      "source_url": "https://www.rottentomatoes.com/m/mad_detective",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": "Popcornmeter; verified-ticket status unspecified."
+    },
+    {
+      "title_id": "fp-mad-detective-2007",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "71%",
+      "review_count": "239",
+      "source_url": "https://www.themoviedb.org/movie/14016",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-the-tenant-1976",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.86/5",
+      "review_count": "80517",
+      "source_url": "https://letterboxd.com/film/the-tenant/",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-the-tenant-1976",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "86%",
+      "review_count": "37",
+      "source_url": "https://www.rottentomatoes.com/m/tenant",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-the-tenant-1976",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "87%",
+      "review_count": "10,000+",
+      "source_url": "https://www.rottentomatoes.com/m/tenant",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": "Popcornmeter; verified-ticket status unspecified."
+    },
+    {
+      "title_id": "fp-the-tenant-1976",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "76%",
+      "review_count": "1296",
+      "source_url": "https://www.themoviedb.org/movie/11482",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-the-headless-woman-2008",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.60/5",
+      "review_count": "24480",
+      "source_url": "https://letterboxd.com/film/the-headless-woman/",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-the-headless-woman-2008",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "77%",
+      "review_count": "57",
+      "source_url": "https://www.rottentomatoes.com/m/headless_woman",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    },
+    {
+      "title_id": "fp-the-headless-woman-2008",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "55%",
+      "review_count": "1,000+",
+      "source_url": "https://www.rottentomatoes.com/m/headless_woman",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": "Popcornmeter; verified-ticket status unspecified."
+    },
+    {
+      "title_id": "fp-the-headless-woman-2008",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "62%",
+      "review_count": "140",
+      "source_url": "https://www.themoviedb.org/movie/8898",
+      "source_method": "Direct platform",
+      "checked_on": "2026-12-22",
+      "source_notes": null
+    }
+  ],
+  "popularity_signals": [
+    {
+      "title_id": "fp-bargain-2022",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Letterboxd aggregate based on 2316 ratings.",
+      "source_url": "https://letterboxd.com/film/bargain-2022/",
+      "evidence_on": "2026-12-22",
+      "methodology": "Self-selected ratings, not unique viewers.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-a-hard-day-2014",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "Letterboxd aggregate based on 23579 ratings.",
+      "source_url": "https://letterboxd.com/film/a-hard-day/",
+      "evidence_on": "2026-12-22",
+      "methodology": "Self-selected ratings, not unique viewers.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-cemetery-of-splendor-2015",
+      "signal_type": "reach",
+      "platform": "Rotten Tomatoes",
+      "evidence_status": "Documented reach",
+      "summary": "Reported US theatrical gross $51.8K USD.",
+      "source_url": "https://www.rottentomatoes.com/m/cemetery_of_splendor",
+      "evidence_on": "2026-12-22",
+      "methodology": "Market-specific reported gross; snapshot, coverage period unspecified.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-mad-detective-2007",
+      "signal_type": "reach",
+      "platform": "Rotten Tomatoes",
+      "evidence_status": "Documented reach",
+      "summary": "Reported US theatrical gross $4.6K USD.",
+      "source_url": "https://www.rottentomatoes.com/m/mad_detective",
+      "evidence_on": "2026-12-22",
+      "methodology": "Market-specific reported gross; snapshot, coverage period unspecified.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-tenant-1976",
+      "signal_type": "reach",
+      "platform": "Rotten Tomatoes",
+      "evidence_status": "Documented reach",
+      "summary": "Reported US theatrical gross $9.6K USD.",
+      "source_url": "https://www.rottentomatoes.com/m/tenant",
+      "evidence_on": "2026-12-22",
+      "methodology": "Market-specific reported gross; snapshot, coverage period unspecified.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-headless-woman-2008",
+      "signal_type": "reach",
+      "platform": "Rotten Tomatoes",
+      "evidence_status": "Documented reach",
+      "summary": "Reported US theatrical gross $99.8K USD.",
+      "source_url": "https://www.rottentomatoes.com/m/headless_woman",
+      "evidence_on": "2026-12-22",
+      "methodology": "Market-specific reported gross; snapshot, coverage period unspecified.",
+      "confidence": "Medium"
+    }
+  ]
+}

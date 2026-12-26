@@ -1,0 +1,546 @@
+{
+  "run": {
+    "external_run_id": "nightly:2026-12-25:23:59",
+    "run_at": "2026-12-26 05:01:47.592307+00",
+    "research_status": "synced",
+    "highlights": {
+      "mode": "nightly",
+      "skipped": 3,
+      "updated": 1,
+      "inserted": 5,
+      "readback_verified": true,
+      "review_rows_written": 23
+    },
+    "sources": [
+      "https://letterboxd.com/film/the-aura/",
+      "https://www.rottentomatoes.com/m/el_aura",
+      "https://www.themoviedb.org/movie/13653",
+      "https://letterboxd.com/film/marshland/",
+      "https://www.rottentomatoes.com/m/marshland",
+      "https://www.themoviedb.org/movie/236735",
+      "https://letterboxd.com/film/the-bad-sleep-well/",
+      "https://www.rottentomatoes.com/m/bad_sleep_well",
+      "https://www.themoviedb.org/movie/31589",
+      "https://letterboxd.com/film/memories-of-matsuko/",
+      "https://www.rottentomatoes.com/m/memories_of_matsuko",
+      "https://www.themoviedb.org/movie/31512",
+      "https://letterboxd.com/film/the-chalk-line/",
+      "https://www.rottentomatoes.com/m/the_chalk_line",
+      "https://www.themoviedb.org/movie/960875",
+      "https://letterboxd.com/film/hope-2026/",
+      "https://www.rottentomatoes.com/m/hope_2026",
+      "https://www.themoviedb.org/movie/1058424"
+    ]
+  },
+  "titles": [
+    {
+      "id": "fp-the-aura-2005",
+      "title": "The Aura",
+      "original_title": "El aura",
+      "release_year": 2005,
+      "country": "Argentina and co-producers",
+      "language": "Spanish",
+      "media_type": "Film",
+      "editorial_fit": 83.33,
+      "psych_score": 8.5,
+      "mindbend_score": 8.5,
+      "darkness_score": 8,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-26",
+      "catalog_data": {
+        "creator": "Fabián Bielinsky",
+        "cast": "Ricardo Darín, Dolores Fonzi",
+        "runtime": "PT2H14M",
+        "genres": "Crime thriller",
+        "mood": "Quiet and watchful",
+        "hook": "A taxidermist who rehearses crimes in his head gets a chance to try one.",
+        "why": "Like Burning, much of the suspense lies in the gap between what a solitary man sees and what he thinks he understands.",
+        "warnings": "Accidental death, seizures, violence",
+        "confidence": "High",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-aura/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/el_aura"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/13653"
+          }
+        ],
+        "availability": "not checked"
+      }
+    },
+    {
+      "id": "fp-marshland-2014",
+      "title": "Marshland",
+      "original_title": "La isla mínima",
+      "release_year": 2014,
+      "country": "Spain",
+      "language": "Spanish",
+      "media_type": "Film",
+      "editorial_fit": 85,
+      "psych_score": 8.5,
+      "mindbend_score": 8,
+      "darkness_score": 9,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-26",
+      "catalog_data": {
+        "creator": "Alberto Rodríguez",
+        "cast": "Javier Gutiérrez, Raúl Arévalo",
+        "runtime": "PT1H44M",
+        "genres": "Police procedural",
+        "mood": "Patient, oppressive",
+        "hook": "Two detectives investigate murdered girls in rural Spain in 1980.",
+        "why": "The strongest Memories of Murder match. Each detective brings his own idea of justice into a town where the old political order still shapes who will speak.",
+        "warnings": "Violence against minors, sexual violence",
+        "confidence": "High",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/marshland/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/marshland"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/236735"
+          }
+        ],
+        "availability": "not checked"
+      }
+    },
+    {
+      "id": "fp-the-bad-sleep-well-1960",
+      "title": "The Bad Sleep Well",
+      "original_title": "Warui yatsu hodo yoku nemuru",
+      "release_year": 1960,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "editorial_fit": 86.67,
+      "psych_score": 8,
+      "mindbend_score": 8.5,
+      "darkness_score": 9.5,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-26",
+      "catalog_data": {
+        "creator": "Akira Kurosawa",
+        "cast": "Toshirō Mifune, Masayuki Mori",
+        "runtime": "PT2H30M",
+        "genres": "Revenge noir",
+        "mood": "Deliberate, bitter",
+        "hook": "An elaborate wedding at a Japanese corporation becomes the opening move in a revenge plot.",
+        "why": "For Oldboy: watch how carefully the avenger stages a humiliation, then notice how easily an institution can absorb it.",
+        "warnings": "Suicide, coercion, bereavement",
+        "confidence": "High",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-bad-sleep-well/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/bad_sleep_well"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/31589"
+          }
+        ],
+        "availability": {
+          "provider": "Criterion Channel",
+          "region": "CA",
+          "checked_on": "2026-12-26",
+          "source_url": "https://www.justwatch.com/ca/movie/the-bad-sleep-well"
+        }
+      }
+    },
+    {
+      "id": "fp-memories-of-matsuko-2006",
+      "title": "Memories of Matsuko",
+      "original_title": "Kiraware Matsuko no isshō",
+      "release_year": 2006,
+      "country": "Japan",
+      "language": "Japanese",
+      "media_type": "Film",
+      "editorial_fit": 83.33,
+      "psych_score": 9,
+      "mindbend_score": 7,
+      "darkness_score": 9,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-26",
+      "catalog_data": {
+        "creator": "Tetsuya Nakashima",
+        "cast": "Miki Nakatani, Eita Nagayama",
+        "runtime": "PT2H10M",
+        "genres": "Musical melodrama",
+        "mood": "Exuberant, then bruising",
+        "hook": "A nephew reconstructs the life of an aunt he barely knew.",
+        "why": "For the emotional reversals of The Handmaiden. The candy colours make the distance between how Matsuko imagines love and how people treat her especially painful.",
+        "warnings": "Domestic abuse, murder, exploitation",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/memories-of-matsuko/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/memories_of_matsuko"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/31512"
+          }
+        ],
+        "availability": "not checked"
+      }
+    },
+    {
+      "id": "fp-the-chalk-line-2022",
+      "title": "The Chalk Line",
+      "original_title": "Jaula",
+      "release_year": 2022,
+      "country": "Spain",
+      "language": "Spanish",
+      "media_type": "Film",
+      "editorial_fit": 80,
+      "psych_score": 8,
+      "mindbend_score": 8,
+      "darkness_score": 8,
+      "provenance": "Discovery",
+      "legacy_status": "New",
+      "verified_on": "2026-12-26",
+      "catalog_data": {
+        "creator": "Ignacio Tatay",
+        "cast": "Elena Anaya, Pablo Molinero",
+        "runtime": "PT1H46M",
+        "genres": "Psychological mystery",
+        "mood": "Claustrophobic",
+        "hook": "A woman tries to understand why a frightened child will only move inside a chalk boundary.",
+        "why": "Like The Call, a simple physical rule turns a domestic space into a puzzle with very real stakes.",
+        "warnings": "Child endangerment, confinement, abuse",
+        "confidence": "Medium",
+        "sources": [
+          {
+            "label": "Letterboxd",
+            "url": "https://letterboxd.com/film/the-chalk-line/"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/the_chalk_line"
+          },
+          {
+            "label": "TMDb",
+            "url": "https://www.themoviedb.org/movie/960875"
+          }
+        ],
+        "availability": {
+          "provider": "Netflix",
+          "region": "CA",
+          "checked_on": "2026-12-26",
+          "source_url": "https://www.justwatch.com/ca/movie/the-chalk-line"
+        }
+      }
+    }
+  ],
+  "review_scores": [
+    {
+      "title_id": "fp-the-aura-2005",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.66/5",
+      "review_count": "21930",
+      "source_url": "https://letterboxd.com/film/the-aura/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-aura-2005",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "88%",
+      "review_count": "48",
+      "source_url": "https://www.rottentomatoes.com/m/el_aura",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-aura-2005",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "76%",
+      "review_count": "5,000+",
+      "source_url": "https://www.rottentomatoes.com/m/el_aura",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-aura-2005",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "70%",
+      "review_count": "258",
+      "source_url": "https://www.themoviedb.org/movie/13653",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-marshland-2014",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.74/5",
+      "review_count": "35877",
+      "source_url": "https://letterboxd.com/film/marshland/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-marshland-2014",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "91%",
+      "review_count": "34",
+      "source_url": "https://www.rottentomatoes.com/m/marshland",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-marshland-2014",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "78%",
+      "review_count": "1,000+",
+      "source_url": "https://www.rottentomatoes.com/m/marshland",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-marshland-2014",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "70%",
+      "review_count": "1123",
+      "source_url": "https://www.themoviedb.org/movie/236735",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-bad-sleep-well-1960",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.12/5",
+      "review_count": "29848",
+      "source_url": "https://letterboxd.com/film/the-bad-sleep-well/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-bad-sleep-well-1960",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "100%",
+      "review_count": "18",
+      "source_url": "https://www.rottentomatoes.com/m/bad_sleep_well",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-bad-sleep-well-1960",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "91%",
+      "review_count": "5,000+",
+      "source_url": "https://www.rottentomatoes.com/m/bad_sleep_well",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-bad-sleep-well-1960",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "77%",
+      "review_count": "313",
+      "source_url": "https://www.themoviedb.org/movie/31589",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-memories-of-matsuko-2006",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "4.23/5",
+      "review_count": "20931",
+      "source_url": "https://letterboxd.com/film/memories-of-matsuko/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-memories-of-matsuko-2006",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "93%",
+      "review_count": "2,500+",
+      "source_url": "https://www.rottentomatoes.com/m/memories_of_matsuko",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-memories-of-matsuko-2006",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "78%",
+      "review_count": "197",
+      "source_url": "https://www.themoviedb.org/movie/31512",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-chalk-line-2022",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.06/5",
+      "review_count": "26288",
+      "source_url": "https://letterboxd.com/film/the-chalk-line/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-chalk-line-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "75%",
+      "review_count": "8",
+      "source_url": "https://www.rottentomatoes.com/m/the_chalk_line",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-chalk-line-2022",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "56%",
+      "review_count": "100+",
+      "source_url": "https://www.rottentomatoes.com/m/the_chalk_line",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "fp-the-chalk-line-2022",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "64%",
+      "review_count": "414",
+      "source_url": "https://www.themoviedb.org/movie/960875",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "wikidata-Q117429496",
+      "platform": "Letterboxd",
+      "metric": "overall",
+      "display_value": "3.13/5",
+      "review_count": "318178",
+      "source_url": "https://letterboxd.com/film/hope-2026/",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "wikidata-Q117429496",
+      "platform": "Rotten Tomatoes",
+      "metric": "critics",
+      "display_value": "79%",
+      "review_count": "198",
+      "source_url": "https://www.rottentomatoes.com/m/hope_2026",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "wikidata-Q117429496",
+      "platform": "Rotten Tomatoes",
+      "metric": "audience",
+      "display_value": "77%",
+      "review_count": "1,000+ Verified",
+      "source_url": "https://www.rottentomatoes.com/m/hope_2026",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "title_id": "wikidata-Q117429496",
+      "platform": "TMDb",
+      "metric": "overall",
+      "display_value": "71%",
+      "review_count": "1126",
+      "source_url": "https://www.themoviedb.org/movie/1058424",
+      "source_method": "Site-direct",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "popularity_signals": [
+    {
+      "title_id": "fp-the-aura-2005",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "21930 ratings on the title-specific aggregate.",
+      "source_url": "https://letterboxd.com/film/the-aura/",
+      "evidence_on": "2026-12-26",
+      "methodology": "Self-selected platform sample.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-marshland-2014",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "35877 ratings on the title-specific aggregate.",
+      "source_url": "https://letterboxd.com/film/marshland/",
+      "evidence_on": "2026-12-26",
+      "methodology": "Self-selected platform sample.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-bad-sleep-well-1960",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "29848 ratings on the title-specific aggregate.",
+      "source_url": "https://letterboxd.com/film/the-bad-sleep-well/",
+      "evidence_on": "2026-12-26",
+      "methodology": "Self-selected platform sample.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-memories-of-matsuko-2006",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "20931 ratings on the title-specific aggregate.",
+      "source_url": "https://letterboxd.com/film/memories-of-matsuko/",
+      "evidence_on": "2026-12-26",
+      "methodology": "Self-selected platform sample.",
+      "confidence": "Medium"
+    },
+    {
+      "title_id": "fp-the-chalk-line-2022",
+      "signal_type": "reach",
+      "platform": "Letterboxd",
+      "evidence_status": "Partial evidence (ratings/votes only)",
+      "summary": "26288 ratings on the title-specific aggregate.",
+      "source_url": "https://letterboxd.com/film/the-chalk-line/",
+      "evidence_on": "2026-12-26",
+      "methodology": "Self-selected platform sample.",
+      "confidence": "Medium"
+    }
+  ]
+}
